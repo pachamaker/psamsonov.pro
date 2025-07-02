@@ -1,0 +1,177 @@
+baseURL = "https://psamsonov.pro"
+languageCode = 'en-us'
+title = 'Pavel Samsonov'
+
+relativeURLs = true
+canonifyURLs = true
+
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = false
+disableDefaultLanguageRedirect = false
+disableLanguages = []
+
+[languages]
+  [params]
+  profile_image = "/images/profile.jpeg"
+  telegram = "https://t.me/pachamaker"
+  linkedin = "https://www.linkedin.com/in/pesamsonov/"
+  linkedin_username = "pesamsonov"
+  github = "https://github.com/pachamaker"
+  github_username = "pachamaker"
+  email = "samsonov.p.e@gmail.com"
+  medium = "https://medium.com/@pachamaker"
+  blog = "https://whothelead.team"
+  
+
+  [languages.en]
+    baseURL = 'https://psamsonov.pro'
+    languageName = 'English'
+    weight = 1
+    contentDir = "content/en"
+
+    [languages.en.params]
+      resume = "/pavel_samsonov_resume.pdf"
+      name = "Pavel Samsonov"
+      location = "Moscow, Russia"
+      description = "Engineering Manager с опытом в Avito. Строю команды, расту сам, помогаю другим."
+      experience_title = "Experience"
+      skills_title = "What I worked with"
+      achievements_title = "Achievements:"
+      responsobilities_title = "My responsobilities:"
+
+      [[languages.en.params.experience]]
+        company = "Avito"
+        role = "Teamlead"
+        period = "Jul 2020 - now"
+        logo = "/images/avito.png"
+        description = "Engineering Manager in the Real Estate vertical"
+        achievements = [
+          "бла бла", 
+          "бла бла"
+        ]
+        responsibilities = [
+            "Led a cross-functional team (BE, FE, iOS, Android, QA)",
+            "Mentored 2 engineers to Tech Lead",
+            "Aligned team OKRs with unit roadmap",
+            "Redesigned real estate homepage across all platforms"
+        ]
+
+      [[languages.en.params.experience]]
+        company = "Avito"
+        role = "QA/SDET"
+        period = "Sep 2018 - Jun 2020"
+        logo = "/images/avito.png"
+        description = "QA/SDET in the Real Estate vertical"
+        achievements = [
+          "Писал автотесты на Kotlin, JS, Python, Golang.",
+          "Сопровождал релизы, CI/CD, Android-релиз.",
+          "Улучшал процессы качества и инфраструктуру."
+        ]
+
+      [[languages.en.params.experience]]
+        company = "Busfor"
+        role = "Lead QA Engineer"
+        period = "May 2017 - Sep 2018"
+        logo = "/images/busfor.png"
+        description = "Lead QA in startup"
+
+      [[languages.en.params.experience]]
+        company = "Lamoda Group"
+        role = "Senior QA Engineer"
+        period = "Aug 2015 - May 2017"
+        logo = "/images/lamoda.png"
+        description = "Improved my technical skills"
+
+      [[languages.en.params.experience]]
+        company = "Wikimart"
+        role = "QA Automation Engineer"
+        period = "Feb 2014 - Aug 2015"
+        logo = "/images/wikimart.png"
+        description = "Start of career"
+
+  [languages.ru]
+    baseURL = 'https://psamsonov.pro/ru'
+    languageName = 'Russian'
+    weight = 2
+    contentDir = "content/ru"
+
+    [languages.ru.params]
+      resume = "/pavel_samsonov_resume.pdf"
+      name = "Павел Самсонов"
+      location = "Москва, Россия"
+      description = "Engineering Manager с опытом в Avito. Строю команды, расту сам, помогаю другим."
+      experience_title = "Опыт работы"
+      skills_title = "С чем работал"
+      achievements_title = "Достижения:"
+      responsobilities_title = "Основные обязанности:"
+
+      [[languages.ru.params.experience]]
+        company = "Avito"
+        role = "Руководитель команды разработки"
+        period = "Июль 2020 - н.в."
+        logo = "/images/avito.png"
+        description = "Получит опыт руководства командой разработки в вертикали Недвижимость"
+        achievements = [
+          "бла бла", 
+          "бла бла"
+        ]
+        responsibilities = [
+            "Управлял кросс-функциональной командой в вертикали “Недвижимость”.",
+            "Собрал и передал 2 продуктовые команды новым лидерам.",
+            "Настроил OKR, roadmap, вырастил 2 техлидов.",
+            "Реорганизовал процессы дежурств и связал Discovery и Delivery.",
+            "Руководил редизайном главной страницы недвижимости."
+        ]
+
+      [[languages.ru.params.experience]]
+        company = "Avito"
+        role = "QA/SDET"
+        period = "Sep 2018 - Jun 2020"
+        logo = "/images/avito.png"
+        description = "Реализовал себя как QA/SDET в крупной компании"
+        achievements = [
+          "Писал автотесты на Kotlin, JS, Python, Golang.",
+          "Сопровождал релизы, CI/CD, Android-релиз.",
+          "Улучшал процессы качества и инфраструктуру."
+        ]
+
+      [[languages.ru.params.experience]]
+        company = "Busfor"
+        role = "Lead QA Engineer"
+        period = "May 2017 - Sep 2018"
+        logo = "/images/busfor.png"
+        description = "Получил опыт лидирования направления (QA) в стартапе"
+
+      [[languages.ru.params.experience]]
+        company = "Lamoda Group"
+        role = "Senior QA Engineer"
+        period = "Aug 2015 - May 2017"
+        logo = "/images/lamoda.png"
+        description = "Улучшил свои технические навыки"
+
+      [[languages.ru.params.experience]]
+        company = "Wikimart"
+        role = "QA Automation Engineer"
+        period = "Feb 2014 - Aug 2015"
+        logo = "/images/wikimart.png"
+        description = "Начало карьеры"
+
+# Taxonomy configuration
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+
+[[params.projects]]
+title = "Project Consectetur"
+description = "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam."
+tech = "Python, TensorFlow, Docker, Redis"
+image = "/images/projects/consectetur.png"
+link = "https://github.com/loremipsum/consectetur"
+
+[[params.projects]]
+title = "Adipiscing Platform"
+description = "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur."
+tech = "React, Node.js, MongoDB, AWS"
+image = "/images/projects/adipiscing.png"
+link = "https://github.com/loremipsum/adipiscing"

@@ -1,0 +1,13 @@
+<div class="language-switcher">
+  {{ range .Site.Languages }}
+    {{ if ne .Lang $.Site.Language.Lang }}
+      <a href="{{ .Lang | relLangURL }}" class="flag-link" title="{{ .LanguageName }}">
+        {{ if eq .Lang "en" }}
+          <span class="flag">🇺🇸</span>
+        {{ else if eq .Lang "ru" }}
+          <span class="flag">🇷🇺</span>
+        {{ end }}
+      </a>
+    {{ end }}
+  {{ end }}
+</div>
