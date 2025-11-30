@@ -1,7 +1,12 @@
 <div class="language-switcher">
+  {{ $defaultLang := (index (sort .Site.Languages "Weight" "asc") 0).Lang }}
   {{ range .Site.Languages }}
     {{ if ne .Lang $.Site.Language.Lang }}
-      <a href="{{ .Lang | relLangURL }}" class="flag-link" title="{{ .LanguageName }}">
+      {{ $target := "/" }}
+      {{ if ne .Lang $defaultLang }}
+        {{ $target = (printf "/%s/" .Lang) }}
+      {{ end }}
+      <a href="{{ $target | relURL }}" class="flag-link" title="{{ .LanguageName }}">
         {{ if eq .Lang "en" }}
           <span class="flag">🇺🇸</span>
         {{ else if eq .Lang "ru" }}
@@ -10,4 +15,34 @@
       </a>
     {{ end }}
   {{ end }}
+  <button
+    id="pdf-download"
+    class="pdf-button"
+    type="button"
+    title="Скачать резюме в PDF"
+    aria-label="Скачать резюме в PDF"
+    data-name="{{ .Site.Params.name }}"
+    data-description="{{ .Site.Params.description }}"
+    data-location="{{ .Site.Params.location }}"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M7 10v6a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-6"/>
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 4v10m0 0 3-3m-3 3-3-3"/>
+    </svg>
+  </button>
+  <button
+    id="share-button"
+    class="share-button"
+    type="button"
+    title="Поделиться страницей"
+    aria-label="Поделиться страницей"
+    data-share-url="{{ .Permalink }}"
+    data-share-title="{{ .Title }}"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/>
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 6 12 2 8 6"/>
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3v13"/>
+    </svg>
+  </button>
 </div>

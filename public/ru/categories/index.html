@@ -1,57 +1,38 @@
 <!DOCTYPE html>
 <html lang="ru" class="dark">
-    <head><script src="/ru/livereload.js?mindelay=10&amp;v=2&amp;port=1314&amp;path=ru/livereload" data-no-instant defer></script>
+    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=55005&amp;path=livereload" data-no-instant defer></script>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Categories</title>
         
         
-        <link rel="apple-touch-icon" sizes="180x180" href="http://localhost:1314/ru/favicon_io/apple-touch-icon.png">
-        <link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1314/ru/favicon_io/favicon-32x32.png">
-        <link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1314/ru/favicon_io/favicon-16x16.png">
-        <link rel="manifest" href="http://localhost:1314/ru/favicon_io/site.webmanifest">        
+        <link rel="apple-touch-icon" sizes="180x180" href="http://localhost:55005/images/profile.jpg">
+        <link rel="icon" type="image/jpeg" sizes="32x32" href="http://localhost:55005/images/profile.jpg">
+        <link rel="icon" type="image/jpeg" sizes="16x16" href="http://localhost:55005/images/profile.jpg">
+        <link rel="manifest" href="http://localhost:55005/images/profile.jpg">
+
+        
+        <meta property="og:title" content="Categories">
+        <meta property="og:description" content="Engineering Manager с опытом в bigtech. Строю команды, расту сам, помогаю другим.">
+        <meta property="og:url" content="http://localhost:55005/ru/categories/">
+        <meta property="og:type" content="website">
+        <meta property="og:image" content="http://localhost:55005/images/profile.jpg">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Categories">
+        <meta name="twitter:description" content="Engineering Manager с опытом в bigtech. Строю команды, расту сам, помогаю другим.">
+        <meta name="twitter:image" content="http://localhost:55005/images/profile.jpg">
+
+        
         <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
         <link rel="preload" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" as="style">
-        
-        
-        <style>
-            html, body {
-                background-color: #121212;
-                color: #f3f4f6;
-            }            
-            .border {
-                border-color: #374151;
-            }            
-            .carousel-item {
-                display: inline-block;
-                margin: 0 1rem;
-            }            
-            .flex {
-                display: flex;
-            }
-            .flex-col {
-                flex-direction: column;
-            }
-            
-            @media (min-width: 768px) {
-                .md\:flex-row {
-                    flex-direction: row;
-                }
-            }
-            
-            .tech-carousel {
-                overflow: hidden;
-                width: 100%;
-                padding: 1rem 0;
-            }
-            
-            .carousel-track {
-                white-space: nowrap;
-            }
-        </style>
+
         
         <script src="https://cdn.tailwindcss.com"></script>
-        <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+        <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+        
+        <link rel="stylesheet" href="../../css/language-switcher.min.e9aef1a85aa469d22334ebedb48e53dc81e999f5d7f08ef6d8ef2156d02d0ff0.css" integrity="sha256-6a7xqFqkadIjNOvttI5T3IHpmfXX8I722O8hVtAtD/A=">
+
         <script>
             
             if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
@@ -60,13 +41,19 @@
                 document.documentElement.classList.remove('dark');
             }
         </script>
+
         <style>
             :root {
                 color-scheme: dark;
             }
-            
+
+            html, body {
+                background-color: #121212;
+                color: #f3f4f6;
+            }
+
             body {
-                @apply bg-[#121212] text-gray-100;
+                font-family: 'Space Grotesk', sans-serif;
             }
 
             .tech-icon {
@@ -76,7 +63,12 @@
             .tech-icon:hover {
                 filter: none;
             }
-            
+
+            .text-xxl {
+                font-size: 2.25rem;
+                line-height: 2.75rem;
+            }
+
             @keyframes scroll {
                 0% {
                     transform: translateX(0);
@@ -85,31 +77,55 @@
                     transform: translateX(-100%);
                 }
             }
-            
+
             .tech-carousel {
                 width: 100%;
                 padding: 1rem 0;
+                overflow: hidden;
             }
-            
+
             .tech-track {
                 width: fit-content;
                 animation: scroll 20s linear infinite;
+                white-space: nowrap;
             }
-            
+
             .tech-track:hover {
                 animation-play-state: paused;
             }
-            
+
             .tech-slide {
                 float: left;
+            }
+
+            @media print {
+                * {
+                    -webkit-print-color-adjust: exact;
+                    print-color-adjust: exact;
+                }
+                .language-switcher,
+                header,
+                .pdf-button,
+                .share-button {
+                    display: none !important;
+                }
+                body {
+                    background: #121212;
+                }
+                main {
+                    padding: 0;
+                }
             }
         </style>
     </head>
     <body class="min-h-screen bg-[#121212] text-gray-100">
         <div class="language-switcher">
   
+  
     
-      <a href="../../en" class="flag-link" title="English">
+      
+      
+      <a href="../../" class="flag-link" title="English">
         
           <span class="flag">🇺🇸</span>
         
@@ -118,33 +134,43 @@
   
     
   
+  <button
+    id="pdf-download"
+    class="pdf-button"
+    type="button"
+    title="Скачать резюме в PDF"
+    aria-label="Скачать резюме в PDF"
+    data-name="Павел Самсонов"
+    data-description="Engineering Manager с опытом в bigtech. Строю команды, расту сам, помогаю другим."
+    data-location="Москва, Россия"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M7 10v6a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-6"/>
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 4v10m0 0 3-3m-3 3-3-3"/>
+    </svg>
+  </button>
+  <button
+    id="share-button"
+    class="share-button"
+    type="button"
+    title="Поделиться страницей"
+    aria-label="Поделиться страницей"
+    data-share-url="http://localhost:55005/ru/categories/"
+    data-share-title="Categories"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/>
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 6 12 2 8 6"/>
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3v13"/>
+    </svg>
+  </button>
 </div>
+
         
-<head>
-    
-    
-    
-    
-    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Space Grotesk', sans-serif;
-        }
-        .text-xxl {
-            font-size: 2.25rem;
-            line-height: 2.75rem;
-        }
-    </style>
-</head>
 <header class="py-6 relative">
     <div class="max-w-6xl mx-auto px-4">
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
             <div class="flex justify-between items-center">
-                <a href="http://localhost:1314/ru/" class="text-xxl font-bold text-white hover:text-gray-300 transition-colors duration-300">
-                    CV
-                </a>
-                
                 
             </div>            
             
@@ -177,27 +203,29 @@
     const mobileMenuClose = document.getElementById('mobile-menu-close');
     const mobileMenu = document.getElementById('mobile-menu');
 
-    function toggleMobileMenu() {
-        const isHidden = mobileMenu.classList.contains('hidden');
-        if (isHidden) {
-            mobileMenu.classList.remove('hidden');
-            document.body.style.overflow = 'hidden'; 
-        } else {
-            mobileMenu.classList.add('hidden');
-            document.body.style.overflow = ''; 
+    if (mobileMenuButton && mobileMenuClose && mobileMenu) {
+        function toggleMobileMenu() {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                document.body.style.overflow = 'hidden'; 
+            } else {
+                mobileMenu.classList.add('hidden');
+                document.body.style.overflow = ''; 
+            }
         }
-    }
 
-    mobileMenuButton.addEventListener('click', toggleMobileMenu);
-    mobileMenuClose.addEventListener('click', toggleMobileMenu);
+        mobileMenuButton.addEventListener('click', toggleMobileMenu);
+        mobileMenuClose.addEventListener('click', toggleMobileMenu);
 
-    
-    const mobileMenuLinks = mobileMenu.querySelectorAll('a');
-    mobileMenuLinks.forEach(link => {
-        link.addEventListener('click', () => {
-            toggleMobileMenu();
+        
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                toggleMobileMenu();
+            });
         });
-    });
+    }
 
     
     const themeToggleBtn = document.getElementById('theme-toggle');
@@ -237,6 +265,7 @@
         });
     }
 </script> 
+
         <main>
             
 <div class="container mx-auto px-4 py-12">
@@ -283,5 +312,40 @@
         width: 100%;
     }
 </style> 
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" referrerpolicy="no-referrer"></script>
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const pdfButton = document.getElementById('pdf-download');
+                const shareButton = document.getElementById('share-button');
+
+                if (pdfButton) {
+                    pdfButton.addEventListener('click', () => {
+                        
+                        window.print();
+                    });
+                }
+
+                if (shareButton) {
+                    shareButton.addEventListener('click', async () => {
+                        const shareUrl = shareButton.dataset.shareUrl || window.location.href;
+                        const shareTitle = shareButton.dataset.shareTitle || document.title;
+                        if (navigator.share) {
+                            try {
+                                await navigator.share({ title: shareTitle, url: shareUrl });
+                            } catch (e) {
+                                console.error('Share canceled or failed', e);
+                            }
+                        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                            try {
+                                await navigator.clipboard.writeText(shareUrl);
+                                alert('Ссылка скопирована в буфер обмена');
+                            } catch (e) {
+                                console.error('Copy failed', e);
+                            }
+                        }
+                    });
+                }
+            });
+        </script>
     </body>
-</html> 
+</html>

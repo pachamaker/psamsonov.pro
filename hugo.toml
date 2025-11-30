@@ -12,7 +12,7 @@ disableLanguages = []
 
 [languages]
   [params]
-  profile_image = "/images/profile.jpeg"
+  profile_image = "/images/profile.jpg"
   telegram = "https://t.me/pachamaker"
   linkedin = "https://www.linkedin.com/in/pesamsonov/"
   linkedin_username = "pesamsonov"
@@ -24,7 +24,6 @@ disableLanguages = []
   
 
   [languages.en]
-    baseURL = 'https://psamsonov.pro'
     languageName = 'English'
     weight = 1
     contentDir = "content/en"
@@ -33,39 +32,108 @@ disableLanguages = []
       resume = "/pavel_samsonov_resume.pdf"
       name = "Pavel Samsonov"
       location = "Moscow, Russia"
-      description = "Engineering Manager с опытом в Avito. Строю команды, расту сам, помогаю другим."
+      description = "Engineering Manager with bigtech background.\nI build teams, grow people, and ship products."
       experience_title = "Experience"
       skills_title = "What I worked with"
       achievements_title = "Achievements:"
-      responsobilities_title = "My responsobilities:"
+      responsibilities_title = "My responsibilities:"
+      usefulness_title = "How I help"
+      usefulness_intro = [
+        "Engineering manager with 5 years as Team Lead at Avito, 10+ years in IT. I build and grow cross‑functional teams, adapt processes to goals, focus on people growth and results, and ensure predictable delivery."
+      ]
+      usefulness_achievements = [
+        "Built two product teams from scratch: hired/onboarded, set goals, launched processes.",
+        "Grew 7 engineers to Senior, including 2 promotions to Tech Lead.",
+        "Led redesign of Avito Real Estate homepage across all platforms.",
+        "Closed the Domofond.ru project: helped hit business goals and freed support capacity.",
+        "Set up discovery & delivery flow with time-to-market tracking.",
+        "Launched 24/7 on-call in the cluster and reorganized QA on-calls."
+      ]
+      usefulness_values = [
+        "Systemic improvements over firefighting.",
+        "Long-term effects over short-term wins.",
+        "Trustful partnerships and product value first."
+      ]
+      projects_title = "Projects & cases"
+      [[languages.en.params.projects_sections]]
+        title = "Process optimisation"
+        [[languages.en.params.projects_sections.items]]
+          subtitle = "Reduced time-to-release from 10 to 3 days"
+          description = "Outlined the bottlenecks and rebuilt the delivery pipeline."
+        [[languages.en.params.projects_sections.items]]
+          subtitle = "Built distributed cross-functional team workflows"
+          description = "Aligned discovery/delivery and on-call with clear ownership."
+
+      [[languages.en.params.projects_sections]]
+        title = "Product launches"
+        [[languages.en.params.projects_sections.items]]
+          subtitle = "Launched Domofond.ru"
+          description = ""
+        [[languages.en.params.projects_sections.items]]
+          subtitle = "Personalised Avito Real Estate homepage"
+          description = ""
+        [[languages.en.params.projects_sections.items]]
+          subtitle = "Rebuilt real estate listing page"
+          description = ""
+
+      [[languages.en.params.projects_sections]]
+        title = "Pet projects"
+        [[languages.en.params.projects_sections.items]]
+          subtitle = "psamsonov.pro – CV website"
+          description = ""
+          link = ""
+        [[languages.en.params.projects_sections.items]]
+          subtitle = "AI bot for a Telegram group"
+          description = ""
+          link = ""
+
+      [[languages.en.params.skills]]
+        name = "Python"
+        icon_class = "devicon-python-plain text-2xl"
+
+      [[languages.en.params.skills]]
+        name = "Linux"
+        icon_class = "devicon-archlinux-plain text-2xl"
+
+      [[languages.en.params.skills]]
+        name = "Redis"
+        icon_class = "devicon-redis-plain"
+
+      [[languages.en.params.skills]]
+        name = "MySQL"
+        icon_class = "devicon-mysql-original"
+
+      [[languages.en.params.skills]]
+        name = "Docker"
+        icon_class = "devicon-docker-plain"
 
       [[languages.en.params.experience]]
         company = "Avito"
         role = "Teamlead"
         period = "Jul 2020 - now"
-        logo = "/images/avito.png"
-        description = "Engineering Manager in the Real Estate vertical"
-        achievements = [
-          "бла бла", 
-          "бла бла"
-        ]
-        responsibilities = [
-            "Led a cross-functional team (BE, FE, iOS, Android, QA)",
-            "Mentored 2 engineers to Tech Lead",
-            "Aligned team OKRs with unit roadmap",
-            "Redesigned real estate homepage across all platforms"
+        logo = "/images/avito.svg"
+        achievements = []
+        responsibilities_sections = [
+          { title = "People leadership", items = ["Hiring and onboarding engineers", "1:1s, performance reviews, PDPs"] },
+          { title = "Team leadership", items = ["Cross-functional team (BE, FE, iOS, Android, QA)", "Built and handed over 2 product teams", "Delegated key ownership areas"] },
+          { title = "Goal setting", items = ["Yearly/quarterly goals aligned with roadmap and unit metrics", "Focus via OKRs and sprint goals"] },
+          { title = "Process management", items = ["Discovery→Delivery flow with time-to-market measurement", "Retros on complex projects with process follow-up", "Project templates and governance"] },
+          { title = "Business expertise", items = ["Hitting targets on key business metrics"] },
+          { title = "Technical background", items = ["Ex Senior QA", "Read/fix code, write scripts and automation", "Logs, monitoring, CI/CD", "Join tech discussions and decisions"] }
         ]
 
       [[languages.en.params.experience]]
         company = "Avito"
         role = "QA/SDET"
         period = "Sep 2018 - Jun 2020"
-        logo = "/images/avito.png"
+        logo = "/images/avito.svg"
         description = "QA/SDET in the Real Estate vertical"
-        achievements = [
-          "Писал автотесты на Kotlin, JS, Python, Golang.",
-          "Сопровождал релизы, CI/CD, Android-релиз.",
-          "Улучшал процессы качества и инфраструктуру."
+        achievements = []
+        responsibilities_sections = [
+          { title = "Automation", items = ["Wrote tests in Kotlin, JS, Python, Go, PHP", "Covered the testing pyramid: unit, integration, API, e2e"] },
+          { title = "Infrastructure", items = ["Owned and improved CI/CD for the Domofond project"] },
+          { title = "Release management", items = ["Managed stable releases", "Release manager for the Domofond Android app in Google Play"] },
+          { title = "Quality", items = ["Tested features, prioritised bugs, and improved quality processes"] }
         ]
 
       [[languages.en.params.experience]]
@@ -90,7 +158,6 @@ disableLanguages = []
         description = "Start of career"
 
   [languages.ru]
-    baseURL = 'https://psamsonov.pro/ru'
     languageName = 'Russian'
     weight = 2
     contentDir = "content/ru"
@@ -99,28 +166,94 @@ disableLanguages = []
       resume = "/pavel_samsonov_resume.pdf"
       name = "Павел Самсонов"
       location = "Москва, Россия"
-      description = "Engineering Manager с опытом в Avito. Строю команды, расту сам, помогаю другим."
+      description = "Engineering Manager с опытом в bigtech. Строю команды, расту сам, помогаю другим."
       experience_title = "Опыт работы"
       skills_title = "С чем работал"
       achievements_title = "Достижения:"
-      responsobilities_title = "Основные обязанности:"
+      responsibilities_title = "Основные обязанности:"
+      usefulness_title = "Чем я полезен"
+      usefulness_intro = [
+        "Руководитель команды разработки (5 лет Team Lead в Авито; в IT больше 10 лет). Создаю и развиваю кросс-функциональные команды, адаптирую процессы под цели, фокусируюсь на росте людей и достижении результата. Строю команды вокруг доверия, осознанности и продуктовой ценности. Обеспечиваю предсказуемый delivery."
+      ]
+      usefulness_achievements = [
+        "Собрал 2 продуктовые команды с нуля: нанял и заонбордил людей, сформировал цели и запустил процессы.",
+        "Вырастил 7 инженеров до Senior, включая 2 кейса промо до Tech Lead.",
+        "Команда под моим руководством реализовала редизайн главной Авито Недвижимости на всех платформах.",
+        "Закрыл проект Domofond.ru: помог юниту достичь бизнес-целей и освободил ресурсы с поддержки проекта.",
+        "Построил процессы Discovery и Delivery с фокусом на сквозной поток поставки ценности и измерения time to market.",
+        "Запустил в кластере процесс дежурств 24x7 и реорганизовал дежурства QA."
+      ]
+      usefulness_values = [
+        "Фокус на системном улучшении, а не на тушении пожаров.",
+        "Долгосрочные эффекты важнее краткосрочного успеха.",
+        "Выстраивание доверительных партнёрских отношений."
+      ]
+      projects_title = "Проекты и кейсы"
+      [[languages.ru.params.projects_sections]]
+        title = "Оптимизировал процессы разработки"
+        [[languages.ru.params.projects_sections.items]]
+          subtitle = "Сократил time-to-release с 10 до 3 дней"
+          description = "Разобрал узкие места и перестроил пайплайн доставки."
+        [[languages.ru.params.projects_sections.items]]
+          subtitle = "Построил работу распределенной кросс-функциональной команды"
+          description = "Синхронизировал discovery/delivery и on-call с чёткими зонами ответственности."
+
+      [[languages.ru.params.projects_sections]]
+        title = "Запуски продуктов"
+        [[languages.ru.params.projects_sections.items]]
+          subtitle = "Запустил Domofond.ru"
+          description = ""
+        [[languages.ru.params.projects_sections.items]]
+          subtitle = "Персонализированная вертикальная главная Авито Недвижимости"
+          description = ""
+        [[languages.ru.params.projects_sections.items]]
+          subtitle = "Пересборка карточки объявления жилой недвижимости"
+          description = ""
+
+      [[languages.ru.params.projects_sections]]
+        title = "Пет-проекты"
+        [[languages.ru.params.projects_sections.items]]
+          subtitle = "psamsonov.pro – сайт-визитка"
+          description = ""
+          link = ""
+        [[languages.ru.params.projects_sections.items]]
+          subtitle = "AI бот для Telegram-группы"
+          description = ""
+          link = ""
+
+      [[languages.ru.params.skills]]
+        name = "Python"
+        icon_class = "devicon-python-plain text-2xl"
+
+      [[languages.ru.params.skills]]
+        name = "Linux"
+        icon_class = "devicon-archlinux-plain text-2xl"
+
+      [[languages.ru.params.skills]]
+        name = "Redis"
+        icon_class = "devicon-redis-plain"
+
+      [[languages.ru.params.skills]]
+        name = "MySQL"
+        icon_class = "devicon-mysql-original"
+
+      [[languages.ru.params.skills]]
+        name = "Docker"
+        icon_class = "devicon-docker-plain"
 
       [[languages.ru.params.experience]]
         company = "Avito"
         role = "Руководитель команды разработки"
         period = "Июль 2020 - н.в."
         logo = "/images/avito.png"
-        description = "Получит опыт руководства командой разработки в вертикали Недвижимость"
-        achievements = [
-          "бла бла", 
-          "бла бла"
-        ]
-        responsibilities = [
-            "Управлял кросс-функциональной командой в вертикали “Недвижимость”.",
-            "Собрал и передал 2 продуктовые команды новым лидерам.",
-            "Настроил OKR, roadmap, вырастил 2 техлидов.",
-            "Реорганизовал процессы дежурств и связал Discovery и Delivery.",
-            "Руководил редизайном главной страницы недвижимости."
+        achievements = []
+        responsibilities_sections = [
+          { title = "Руководство людьми", items = ["нанимал и онбордил инженеров, 1:1, performance review, работа с ИПР/PDP."] },
+          { title = "Руководство командами", items = ["управлял кросс-функциональной командой (BE, FE, iOS, Android, QA);", "собрал и передал 2 продуктовые команды новым лидерам;", "внедрил делегирование ключевых зон ответственности."] },
+          { title = "Целеполагание", items = ["формировал и реализовывал годовые и квартальные цели, синхронизированные с roadmap и метриками юнита;", "фокус через OKR и цели на спринт."] },
+          { title = "Управление процессами", items = ["улучшение взаимодействия Discovery и Delivery с фокусом на сквозную поставку ценности и измерение time to market;", "ретроспективы сложных проектов с адаптацией процессов;", "внедрение шаблонов и подходов к управлению проектами."] },
+          { title = "Бизнес-экспертиза", items = ["достижение целей по ключевым метрикам."] },
+          { title = "Техническая экспертиза", items = ["ex Senior QA;", "читаю/чиню код, пишу скрипты и автоматизацию;", "ориентируюсь в логах, мониторинге, CI/CD;", "участвую в техобсуждениях и принимаю решения."] }
         ]
 
       [[languages.ru.params.experience]]
@@ -129,10 +262,12 @@ disableLanguages = []
         period = "Sep 2018 - Jun 2020"
         logo = "/images/avito.png"
         description = "Реализовал себя как QA/SDET в крупной компании"
-        achievements = [
-          "Писал автотесты на Kotlin, JS, Python, Golang.",
-          "Сопровождал релизы, CI/CD, Android-релиз.",
-          "Улучшал процессы качества и инфраструктуру."
+        achievements = []
+        responsibilities_sections = [
+          { title = "Автоматизация", items = ["писал автотесты на Kotlin, JS, Python, Golang, PHP;", "покрывал на всех уровнях пирамиды тестирования (unit, integration, API, e2e)."] },
+          { title = "Инфраструктура", items = ["настраивал и развивал CI/CD проекта Domofond."] },
+          { title = "Релиз-менеджмент", items = ["сопровождал стабильные релизы;", "выполнял роль релиз-менеджера Android-приложения Domofond в Google Play;"] },
+          { title = "Качество", items = ["тестировал фичи, приоритизировал баги, улучшал процессы."] }
         ]
 
       [[languages.ru.params.experience]]
@@ -160,18 +295,3 @@ disableLanguages = []
 [taxonomies]
   category = "categories"
   tag = "tags"
-
-
-[[params.projects]]
-title = "Project Consectetur"
-description = "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam."
-tech = "Python, TensorFlow, Docker, Redis"
-image = "/images/projects/consectetur.png"
-link = "https://github.com/loremipsum/consectetur"
-
-[[params.projects]]
-title = "Adipiscing Platform"
-description = "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur."
-tech = "React, Node.js, MongoDB, AWS"
-image = "/images/projects/adipiscing.png"
-link = "https://github.com/loremipsum/adipiscing"
