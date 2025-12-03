@@ -9,6 +9,7 @@ defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = false
 disableDefaultLanguageRedirect = false
 disableLanguages = []
+disableKinds = ["taxonomy"]
 
 [params]
   profile_image = "/images/profile.svg"
@@ -298,7 +299,5 @@ disableLanguages = []
         logo = "/images/wikimart.svg"
         description = "Начал карьеру в роли QA Automation Engineer: писал автотесты, разбирался с кодом и фреймворками на разных языках, осваивал CI/CD и процессы релиза — эти знания стали фундаментом для дальнейшего роста."
 
-# Taxonomy configuration
+# Taxonomy configuration (disabled)
 [taxonomies]
-  category = "categories"
-  tag = "tags"
