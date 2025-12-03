@@ -37,17 +37,21 @@
         <meta name="twitter:title" content="{{ .Site.Params.site_title }}">
         <meta name="twitter:description" content="{{ with .Site.Params.meta_description }}{{ . }}{{ else }}{{ replace .Site.Params.description "\n" " " }}{{ end }}">
         <meta name="twitter:image" content="{{ "images/profile.svg" | absURL }}">
+        <link rel="preload" as="image" href="{{ "images/profile.svg" | absURL }}">
 
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+        <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
 
         <!-- Preloads -->
         <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
 
         <!-- External assets -->
         <script src="https://cdn.tailwindcss.com"></script>
-        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
         {{ $langCss := resources.Get "css/language-switcher.css" | minify | fingerprint }}
         <link rel="stylesheet" href="{{ $langCss.RelPermalink }}" integrity="{{ $langCss.Data.Integrity }}">
 
@@ -189,7 +193,6 @@
           ]
         }
         </script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" referrerpolicy="no-referrer"></script>
         <script>
             document.addEventListener('DOMContentLoaded', () => {
                 const pdfButton = document.getElementById('pdf-download');

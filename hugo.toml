@@ -19,7 +19,7 @@ disableLanguages = []
   github_username = "pachamaker"
   email = "samsonov.p.e@gmail.com"
   medium = "https://medium.com/@pachamaker"
-  blog = "https://whothelead.team"
+  #blog = "https://whothelead.team"
   site_title = "Pavel Samsonov — Engineering Manager"
   [[params.skills]]
     name = "Python"
@@ -29,7 +29,7 @@ disableLanguages = []
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg"
   [[params.skills]]
     name = "PHP"
-    icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-plain.svg"
+    icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
   [[params.skills]]
     name = "JavaScript"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
@@ -38,7 +38,7 @@ disableLanguages = []
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
   [[params.skills]]
     name = "CI/CD"
-    icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-line.svg"
+    icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg"
   [[params.skills]]
     name = "PostgreSQL"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
@@ -132,11 +132,12 @@ disableLanguages = []
         [[languages.en.params.projects_sections.items]]
           subtitle = "psamsonov.pro – CV website"
           description = ""
-          link = ""
+          link = { url = "https://github.com/pachamaker/psamsonov.pro", icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" }
+
         [[languages.en.params.projects_sections.items]]
           subtitle = "AI bot for a Telegram group"
           description = ""
-          link = ""
+          link = { url = "https://github.com/pachamaker/tg_bot_with_friends", icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" }
 
 
       [[languages.en.params.experience]]
@@ -236,27 +237,16 @@ disableLanguages = []
           description = "Синхронизировал discovery/delivery и on-call с чёткими зонами ответственности."
 
       [[languages.ru.params.projects_sections]]
-        title = "Запуски продуктов"
-        [[languages.ru.params.projects_sections.items]]
-          subtitle = "Запустил Domofond.ru"
-          description = ""
-        [[languages.ru.params.projects_sections.items]]
-          subtitle = "Персонализированная вертикальная главная Авито Недвижимости"
-          description = ""
-        [[languages.ru.params.projects_sections.items]]
-          subtitle = "Пересборка карточки объявления жилой недвижимости"
-          description = ""
-
-      [[languages.ru.params.projects_sections]]
         title = "Пет-проекты"
         [[languages.ru.params.projects_sections.items]]
           subtitle = "psamsonov.pro – сайт-визитка"
           description = ""
-          link = ""
+          link = { url = "https://github.com/pachamaker/psamsonov.pro", icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" }
+        
         [[languages.ru.params.projects_sections.items]]
           subtitle = "AI бот для Telegram-группы"
           description = ""
-          link = ""
+          link = { url = "https://github.com/pachamaker/tg_bot_with_friends", icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"}
 
       [[languages.ru.params.experience]]
         company = "Avito"
