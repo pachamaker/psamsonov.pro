@@ -21,6 +21,7 @@ disableLanguages = []
   email = "samsonov.p.e@gmail.com"
   medium = "https://medium.com/@pachamaker"
   blog = "https://whothelead.team"
+  site_title = "Pavel Samsonov — Engineering Manager"
   
 
   [languages.en]
@@ -33,11 +34,12 @@ disableLanguages = []
       name = "Pavel Samsonov"
       location = "Moscow, Russia"
       location_title = "Location"
+      meta_description = "Pavel Samsonov — Engineering Manager resume. Bigtech background, builds and grows cross-functional teams, delivery and process improvements."
       description = "Big‑tech Engineering Manager: I develop high‑performing teams, optimise processes and ship impactful products."
       experience_title = "Experience"
       skills_title = "Technologies"
-      achievements_title = "Achievements:"
-      responsibilities_title = "My responsibilities:"
+      achievements_title = "Achievements"
+      responsibilities_title = "My responsibilities"
       usefulness_title = "How I help"
       values_title = "Values"
       usefulness_achievements = [
@@ -56,7 +58,7 @@ disableLanguages = []
       education_title = "Education"
       [[languages.en.params.education]]
         institution = "Moscow Technical University of Communications and Informatics (MTUCI)"
-        degree = "Engineer, Software Engineer"
+        degree = "Software Engineer"
         period = "2008 - 2013"
       projects_title = "Projects & cases"
       [[languages.en.params.projects_sections]]
@@ -211,10 +213,11 @@ disableLanguages = []
       name = "Павел Самсонов"
       location = "Москва, Россия"
       location_title = "Локация"
+      meta_description = "Павел Самсонов — резюме инженерного менеджера. Bigtech опыт, построение кросс-функциональных команд, поставка и процессы."
       description = "Инженерный менеджер с опытом в крупных IT‑компаниях — формирую сплочённые команды, упрощаю процессы и создаю продукты, которые имеют значение."
       experience_title = "Опыт работы"
       skills_title = "Технологии"
-      achievements_title = "Достижения:"
+      achievements_title = "Достижения"
       responsibilities_title = "Основные обязанности:"
       usefulness_title = "Чем я полезен"
       values_title = "Мои ценности"
