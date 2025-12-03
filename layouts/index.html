@@ -148,21 +148,39 @@
     <section class="space-y-4">
         <h2 class="text-2xl font-semibold text-white">{{ . }}</h2>
         <div class="bg-[#181818] border border-gray-800 rounded-2xl p-6 tech-carousel overflow-hidden">
-            <div class="tech-track flex items-center gap-3">
-                {{ range seq 1 2 }}
+            <div class="tech-track pl-3">
+                <div class="tech-segment flex items-center gap-3">
                     {{ range $.Site.Params.skills }}
-                    <div class="flex items-center gap-2 px-3 py-2 bg-gray-900 rounded-lg border border-gray-800 whitespace-nowrap">
-                        {{ if .icon_svg }}
-                            <span class="w-6 h-6 flex items-center justify-center">{{
-                                .icon_svg | safeHTML
-                            }}</span>
-                        {{ else if .icon_class }}
-                            <i class="tech-icon {{ .icon_class }} text-2xl"></i>
-                        {{ end }}
+                    <div class="flex items-center gap-2 px-3 py-2 bg-gray-900 rounded-lg border border-gray-800 whitespace-nowrap min-h-[40px]">
+                    {{ if .icon_url }}
+                        <img src="{{ .icon_url }}" alt="{{ .name }}" class="w-6 h-6 object-contain" loading="lazy" width="24" height="24">
+                    {{ else if .icon_svg }}
+                        <span class="w-6 h-6 flex items-center justify-center inline-icon text-gray-200">{{
+                            .icon_svg | safeHTML
+                        }}</span>
+                    {{ else if .icon_class }}
+                        <i class="tech-icon {{ .icon_class }} text-2xl"></i>
+                    {{ end }}
                         <span class="text-gray-200 text-sm whitespace-nowrap">{{ .name }}</span>
                     </div>
                     {{ end }}
-                {{ end }}
+                </div>
+                <div class="tech-segment flex items-center gap-3">
+                    {{ range $.Site.Params.skills }}
+                    <div class="flex items-center gap-2 px-3 py-2 bg-gray-900 rounded-lg border border-gray-800 whitespace-nowrap min-h-[40px]">
+                    {{ if .icon_url }}
+                        <img src="{{ .icon_url }}" alt="{{ .name }}" class="w-6 h-6 object-contain" loading="lazy" width="24" height="24">
+                    {{ else if .icon_svg }}
+                        <span class="w-6 h-6 flex items-center justify-center inline-icon text-gray-200">{{
+                            .icon_svg | safeHTML
+                        }}</span>
+                    {{ else if .icon_class }}
+                        <i class="tech-icon {{ .icon_class }} text-2xl"></i>
+                    {{ end }}
+                        <span class="text-gray-200 text-sm whitespace-nowrap">{{ .name }}</span>
+                    </div>
+                    {{ end }}
+                </div>
             </div>
         </div>
     </section>
