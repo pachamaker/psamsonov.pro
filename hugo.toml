@@ -185,21 +185,21 @@ disableLanguages = []
         role = "Lead QA Engineer"
         period = "May 2017 - Sep 2018"
         logo = "/images/busfor.svg"
-        description = "Lead QA in startup"
+        description = "Joining the company as its first QA engineer, I established quality and continuous release processes, balanced manual and automated testing, and served as both a release engineer and QA lead, which let me work closely with the CTO and directly influence the development team."
 
       [[languages.en.params.experience]]
         company = "Lamoda Group"
         role = "Senior QA Engineer"
         period = "Aug 2015 - May 2017"
         logo = "/images/lamoda.svg"
-        description = "Improved my technical skills"
+        description = "I developed my Python skills, wrote web and API automation tests and immersed myself in infrastructure and CI/CD while working as part of the product team on both the website and the mobile application."
 
       [[languages.en.params.experience]]
         company = "Wikimart"
         role = "QA Automation Engineer"
         period = "Feb 2014 - Aug 2015"
         logo = "/images/wikimart.svg"
-        description = "Start of career"
+        description = "I began my career as a QA Automation Engineer: I wrote automated tests, explored code and frameworks in multiple languages and learned CI/CD and release processes—skills that became the foundation for my future growth."
 
   [languages.ru]
     languageName = 'Russian'
@@ -323,7 +323,7 @@ disableLanguages = []
 
       [[languages.ru.params.skills]]
         name = "Grafana"
-        icon_class = "devicon-grafana-original"
+        icon_class = "devicon-grafana-plain"
 
       [[languages.ru.params.skills]]
         name = "Jira"
@@ -363,21 +363,21 @@ disableLanguages = []
         role = "Lead QA Engineer"
         period = "Май 2017 - Сентябрь 2018"
         logo = "/images/busfor.svg"
-        description = "Получил опыт лидирования направления (QA) в стартапе"
+        description = "Придя первым QA в компанию, выстроил процессы качества и непрерывных релизов, совмещал ручное тестирование и автоматизацию, был релиз‑инженером и QA Lead, что позволило работать вместе с CTO и напрямую влиять на команду разработки."
 
       [[languages.ru.params.experience]]
         company = "Lamoda Group"
         role = "Senior QA Engineer"
         period = "Август 2015 - Май 2017"
         logo = "/images/lamoda.svg"
-        description = "Улучшил свои технические навыки"
+        description = "Развил компетенции в python, писал автотесты на web и API, погрузился в инфраструктурную часть и CI/CD. Работал в продуктовой команде над сайтом и мобильным приложением."
 
       [[languages.ru.params.experience]]
         company = "Wikimart"
         role = "QA Automation Engineer"
         period = "Февраль 2014 - Август 2015"
         logo = "/images/wikimart.svg"
-        description = "Начало карьеры"
+        description = "Начал карьеру в роли QA Automation Engineer: писал автотесты, разбирался с кодом и фреймворками на разных языках, осваивал CI/CD и процессы релиза — эти знания стали фундаментом для дальнейшего роста."
 
 # Taxonomy configuration
 [taxonomies]

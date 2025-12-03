@@ -1,1 +1,41 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url><loc>https://psamsonov.pro/categories/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://psamsonov.pro/ru/categories/"/><xhtml:link rel="alternate" hreflang="en" href="https://psamsonov.pro/categories/"/></url><url><loc>https://psamsonov.pro/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://psamsonov.pro/ru/"/><xhtml:link rel="alternate" hreflang="en" href="https://psamsonov.pro/"/></url><url><loc>https://psamsonov.pro/tags/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://psamsonov.pro/ru/tags/"/><xhtml:link rel="alternate" hreflang="en" href="https://psamsonov.pro/tags/"/></url></urlset>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>http://localhost:49353/categories/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="http://localhost:49353/ru/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:49353/categories/"
+                />
+  </url><url>
+    <loc>http://localhost:49353/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="http://localhost:49353/ru/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:49353/"
+                />
+  </url><url>
+    <loc>http://localhost:49353/tags/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="ru"
+                href="http://localhost:49353/ru/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:49353/tags/"
+                />
+  </url>
+</urlset>

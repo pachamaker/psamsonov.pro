@@ -6,10 +6,10 @@
         <title>{{ .Title }}</title>
         
         <!-- Favicon -->
-        <link rel="apple-touch-icon" sizes="180x180" href="{{ "images/profile.svg" | absURL }}">
-        <link rel="icon" type="image/svg+xml" sizes="32x32" href="{{ "images/profile.svg" | absURL }}">
-        <link rel="icon" type="image/svg+xml" sizes="16x16" href="{{ "images/profile.svg" | absURL }}">
-        <link rel="manifest" href="{{ "images/profile.svg" | absURL }}">
+        <link rel="apple-touch-icon" sizes="180x180" href="{{ "favicon.png" | absURL }}">
+        <link rel="icon" type="image/png" sizes="32x32" href="{{ "favicon.png" | absURL }}">
+        <link rel="icon" type="image/png" sizes="16x16" href="{{ "favicon.png" | absURL }}">
+        <link rel="shortcut icon" href="{{ "favicon.png" | absURL }}">
 
         <!-- Open Graph / Social -->
         <meta property="og:title" content="{{ .Title }}">
@@ -85,8 +85,9 @@
             }
 
             .tech-track {
-                width: fit-content;
-                animation: scroll 20s linear infinite;
+                display: inline-flex;
+                min-width: 200%;
+                animation: scroll 25s linear infinite;
                 white-space: nowrap;
             }
 
@@ -96,6 +97,11 @@
 
             .tech-slide {
                 float: left;
+            }
+
+            @keyframes scroll {
+                0% { transform: translateX(0); }
+                100% { transform: translateX(-50%); }
             }
 
             @media print {

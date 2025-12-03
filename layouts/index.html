@@ -147,19 +147,21 @@
     {{ with .Site.Params.skills_title }}
     <section class="space-y-4">
         <h2 class="text-2xl font-semibold text-white">{{ . }}</h2>
-        <div class="bg-[#181818] border border-gray-800 rounded-2xl p-6">
-            <div class="flex flex-wrap gap-4 items-center">
-                {{ range $.Site.Params.skills }}
-                <div class="flex items-center gap-2 px-3 py-2 bg-gray-900 rounded-lg border border-gray-800">
-                    {{ if .icon_svg }}
-                        <span class="w-6 h-6 flex items-center justify-center">{{
-                            .icon_svg | safeHTML
-                        }}</span>
-                    {{ else if .icon_class }}
-                        <i class="tech-icon {{ .icon_class }} text-2xl"></i>
+        <div class="bg-[#181818] border border-gray-800 rounded-2xl p-6 tech-carousel overflow-hidden">
+            <div class="tech-track flex items-center gap-3">
+                {{ range seq 1 2 }}
+                    {{ range $.Site.Params.skills }}
+                    <div class="flex items-center gap-2 px-3 py-2 bg-gray-900 rounded-lg border border-gray-800 whitespace-nowrap">
+                        {{ if .icon_svg }}
+                            <span class="w-6 h-6 flex items-center justify-center">{{
+                                .icon_svg | safeHTML
+                            }}</span>
+                        {{ else if .icon_class }}
+                            <i class="tech-icon {{ .icon_class }} text-2xl"></i>
+                        {{ end }}
+                        <span class="text-gray-200 text-sm whitespace-nowrap">{{ .name }}</span>
+                    </div>
                     {{ end }}
-                    <span class="text-gray-200 text-sm">{{ .name }}</span>
-                </div>
                 {{ end }}
             </div>
         </div>
@@ -202,7 +204,7 @@
         {{ if or (strings.Contains $titleLower "pet") (strings.Contains $titleLower "пет") }}
         <section class="space-y-4">
             <h2 class="text-2xl font-semibold text-white">{{ .title }}</h2>
-            <div class="space-y-3">
+            <div class="grid md:grid-cols-2 gap-3">
                 {{ range .items }}
                 <div class="bg-[#181818] border border-gray-800 rounded-2xl p-4 space-y-1">
                     <div class="flex items-center justify-between gap-2">
