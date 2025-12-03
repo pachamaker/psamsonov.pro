@@ -12,7 +12,7 @@ disableLanguages = []
 
 [languages]
   [params]
-  profile_image = "/images/profile.jpg"
+  profile_image = "/images/profile.svg"
   telegram = "https://t.me/pachamaker"
   linkedin = "https://www.linkedin.com/in/pesamsonov/"
   linkedin_username = "pesamsonov"
@@ -32,15 +32,14 @@ disableLanguages = []
       resume = "/pavel_samsonov_resume.pdf"
       name = "Pavel Samsonov"
       location = "Moscow, Russia"
-      description = "Engineering Manager with bigtech background.\nI build teams, grow people, and ship products."
+      location_title = "Location"
+      description = "Big‑tech Engineering Manager: I develop high‑performing teams, optimise processes and ship impactful products."
       experience_title = "Experience"
-      skills_title = "What I worked with"
+      skills_title = "Technologies"
       achievements_title = "Achievements:"
       responsibilities_title = "My responsibilities:"
       usefulness_title = "How I help"
-      usefulness_intro = [
-        "Engineering manager with 5 years as Team Lead at Avito, 10+ years in IT. I build and grow cross‑functional teams, adapt processes to goals, focus on people growth and results, and ensure predictable delivery."
-      ]
+      values_title = "Values"
       usefulness_achievements = [
         "Built two product teams from scratch: hired/onboarded, set goals, launched processes.",
         "Grew 7 engineers to Senior, including 2 promotions to Tech Lead.",
@@ -54,6 +53,11 @@ disableLanguages = []
         "Long-term effects over short-term wins.",
         "Trustful partnerships and product value first."
       ]
+      education_title = "Education"
+      [[languages.en.params.education]]
+        institution = "Moscow Technical University of Communications and Informatics (MTUCI)"
+        degree = "Engineer, Software Engineer"
+        period = "2008 - 2013"
       projects_title = "Projects & cases"
       [[languages.en.params.projects_sections]]
         title = "Process optimisation"
@@ -89,23 +93,63 @@ disableLanguages = []
 
       [[languages.en.params.skills]]
         name = "Python"
-        icon_class = "devicon-python-plain text-2xl"
+        icon_class = "devicon-python-plain"
 
       [[languages.en.params.skills]]
-        name = "Linux"
-        icon_class = "devicon-archlinux-plain text-2xl"
+        name = "Go"
+        icon_class = "devicon-go-plain"
+
+      [[languages.en.params.skills]]
+        name = "PHP"
+        icon_class = "devicon-php-plain"
+
+      [[languages.en.params.skills]]
+        name = "JavaScript"
+        icon_class = "devicon-javascript-plain"
+
+      [[languages.en.params.skills]]
+        name = "ReactJS"
+        icon_class = "devicon-react-original"
+
+      [[languages.en.params.skills]]
+        name = "CI/CD"
+        icon_class = "devicon-jenkins-plain"
+
+      [[languages.en.params.skills]]
+        name = "PostgreSQL"
+        icon_class = "devicon-postgresql-plain"
 
       [[languages.en.params.skills]]
         name = "Redis"
         icon_class = "devicon-redis-plain"
 
       [[languages.en.params.skills]]
-        name = "MySQL"
-        icon_class = "devicon-mysql-original"
+        name = "SQL"
+        icon_class = "devicon-mysql-plain"
 
       [[languages.en.params.skills]]
         name = "Docker"
         icon_class = "devicon-docker-plain"
+
+      [[languages.en.params.skills]]
+        name = "Kubernetes"
+        icon_class = "devicon-kubernetes-plain"
+
+      [[languages.en.params.skills]]
+        name = "Linux"
+        icon_class = "devicon-linux-plain"
+
+      [[languages.en.params.skills]]
+        name = "Git"
+        icon_class = "devicon-git-plain"
+
+      [[languages.en.params.skills]]
+        name = "Grafana"
+        icon_class = "devicon-grafana-plain"
+
+      [[languages.en.params.skills]]
+        name = "Jira"
+        icon_class = "devicon-jira-plain"
 
       [[languages.en.params.experience]]
         company = "Avito"
@@ -140,21 +184,21 @@ disableLanguages = []
         company = "Busfor"
         role = "Lead QA Engineer"
         period = "May 2017 - Sep 2018"
-        logo = "/images/busfor.png"
+        logo = "/images/busfor.svg"
         description = "Lead QA in startup"
 
       [[languages.en.params.experience]]
         company = "Lamoda Group"
         role = "Senior QA Engineer"
         period = "Aug 2015 - May 2017"
-        logo = "/images/lamoda.png"
+        logo = "/images/lamoda.svg"
         description = "Improved my technical skills"
 
       [[languages.en.params.experience]]
         company = "Wikimart"
         role = "QA Automation Engineer"
         period = "Feb 2014 - Aug 2015"
-        logo = "/images/wikimart.png"
+        logo = "/images/wikimart.svg"
         description = "Start of career"
 
   [languages.ru]
@@ -166,15 +210,14 @@ disableLanguages = []
       resume = "/pavel_samsonov_resume.pdf"
       name = "Павел Самсонов"
       location = "Москва, Россия"
-      description = "Engineering Manager с опытом в bigtech. Строю команды, расту сам, помогаю другим."
+      location_title = "Локация"
+      description = "Инженерный менеджер с опытом в крупных IT‑компаниях — формирую сплочённые команды, упрощаю процессы и создаю продукты, которые имеют значение."
       experience_title = "Опыт работы"
-      skills_title = "С чем работал"
+      skills_title = "Технологии"
       achievements_title = "Достижения:"
       responsibilities_title = "Основные обязанности:"
       usefulness_title = "Чем я полезен"
-      usefulness_intro = [
-        "Руководитель команды разработки (5 лет Team Lead в Авито; в IT больше 10 лет). Создаю и развиваю кросс-функциональные команды, адаптирую процессы под цели, фокусируюсь на росте людей и достижении результата. Строю команды вокруг доверия, осознанности и продуктовой ценности. Обеспечиваю предсказуемый delivery."
-      ]
+      values_title = "Мои ценности"
       usefulness_achievements = [
         "Собрал 2 продуктовые команды с нуля: нанял и заонбордил людей, сформировал цели и запустил процессы.",
         "Вырастил 7 инженеров до Senior, включая 2 кейса промо до Tech Lead.",
@@ -188,6 +231,11 @@ disableLanguages = []
         "Долгосрочные эффекты важнее краткосрочного успеха.",
         "Выстраивание доверительных партнёрских отношений."
       ]
+      education_title = "Образование"
+      [[languages.ru.params.education]]
+        institution = "Московский Технический Университет Связи и Информатики (МТУСИ)"
+        degree = "Инженер-программист"
+        period = "2008 - 2013"
       projects_title = "Проекты и кейсы"
       [[languages.ru.params.projects_sections]]
         title = "Оптимизировал процессы разработки"
@@ -223,29 +271,69 @@ disableLanguages = []
 
       [[languages.ru.params.skills]]
         name = "Python"
-        icon_class = "devicon-python-plain text-2xl"
+        icon_class = "devicon-python-plain"
 
       [[languages.ru.params.skills]]
-        name = "Linux"
-        icon_class = "devicon-archlinux-plain text-2xl"
+        name = "Go"
+        icon_class = "devicon-go-plain"
+
+      [[languages.ru.params.skills]]
+        name = "PHP"
+        icon_class = "devicon-php-plain"
+
+      [[languages.ru.params.skills]]
+        name = "JavaScript"
+        icon_class = "devicon-javascript-plain"
+
+      [[languages.ru.params.skills]]
+        name = "ReactJS"
+        icon_class = "devicon-react-original"
+
+      [[languages.ru.params.skills]]
+        name = "CI/CD"
+        icon_class = "devicon-jenkins-plain"
+
+      [[languages.ru.params.skills]]
+        name = "PostgreSQL"
+        icon_class = "devicon-postgresql-plain"
 
       [[languages.ru.params.skills]]
         name = "Redis"
         icon_class = "devicon-redis-plain"
 
       [[languages.ru.params.skills]]
-        name = "MySQL"
-        icon_class = "devicon-mysql-original"
+        name = "SQL"
+        icon_class = "devicon-mysql-plain"
 
       [[languages.ru.params.skills]]
         name = "Docker"
         icon_class = "devicon-docker-plain"
 
+      [[languages.ru.params.skills]]
+        name = "Kubernetes"
+        icon_class = "devicon-kubernetes-plain"
+
+      [[languages.ru.params.skills]]
+        name = "Linux"
+        icon_class = "devicon-linux-plain"
+
+      [[languages.ru.params.skills]]
+        name = "Git"
+        icon_class = "devicon-git-plain"
+
+      [[languages.ru.params.skills]]
+        name = "Grafana"
+        icon_class = "devicon-grafana-original"
+
+      [[languages.ru.params.skills]]
+        name = "Jira"
+        icon_class = "devicon-jira-plain"
+
       [[languages.ru.params.experience]]
         company = "Avito"
         role = "Руководитель команды разработки"
         period = "Июль 2020 - н.в."
-        logo = "/images/avito.png"
+        logo = "/images/avito.svg"
         achievements = []
         responsibilities_sections = [
           { title = "Руководство людьми", items = ["нанимал и онбордил инженеров, 1:1, performance review, работа с ИПР/PDP."] },
@@ -259,8 +347,8 @@ disableLanguages = []
       [[languages.ru.params.experience]]
         company = "Avito"
         role = "QA/SDET"
-        period = "Sep 2018 - Jun 2020"
-        logo = "/images/avito.png"
+        period = "Сентябрь 2018 - Июнь 2020"
+        logo = "/images/avito.svg"
         description = "Реализовал себя как QA/SDET в крупной компании"
         achievements = []
         responsibilities_sections = [
@@ -273,22 +361,22 @@ disableLanguages = []
       [[languages.ru.params.experience]]
         company = "Busfor"
         role = "Lead QA Engineer"
-        period = "May 2017 - Sep 2018"
-        logo = "/images/busfor.png"
+        period = "Май 2017 - Сентябрь 2018"
+        logo = "/images/busfor.svg"
         description = "Получил опыт лидирования направления (QA) в стартапе"
 
       [[languages.ru.params.experience]]
         company = "Lamoda Group"
         role = "Senior QA Engineer"
-        period = "Aug 2015 - May 2017"
-        logo = "/images/lamoda.png"
+        period = "Август 2015 - Май 2017"
+        logo = "/images/lamoda.svg"
         description = "Улучшил свои технические навыки"
 
       [[languages.ru.params.experience]]
         company = "Wikimart"
         role = "QA Automation Engineer"
-        period = "Feb 2014 - Aug 2015"
-        logo = "/images/wikimart.png"
+        period = "Февраль 2014 - Август 2015"
+        logo = "/images/wikimart.svg"
         description = "Начало карьеры"
 
 # Taxonomy configuration

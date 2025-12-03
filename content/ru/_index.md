@@ -1,3 +1,3 @@
 ---
-title: "CV Pavel Samsonov"
+title: "Pavel Samsonov – Engineering Manager"
 ---
