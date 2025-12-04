@@ -134,6 +134,52 @@
                 stroke: currentColor !important;
             }
 
+            /* Floating island */
+            .floating-island {
+                position: fixed;
+                left: 50%;
+                z-index: 50;
+                width: min(420px, 92%);
+                transform: translate(-50%, 150%);
+                opacity: 0;
+                transition: transform 0.45s ease, opacity 0.45s ease;
+                bottom: 18px;
+            }
+            @media (min-width: 768px) {
+                .floating-island {
+                    width: min(920px, 92%);
+                    bottom: auto;
+                    top: 18px;
+                    transform: translate(-50%, -150%);
+                }
+            }
+            .floating-island.visible {
+                transform: translate(-50%, 0);
+                opacity: 1;
+            }
+            .floating-shell {
+                background: rgba(24, 24, 28, 0.94);
+                border: 1px solid #2b2b33;
+                backdrop-filter: blur(10px);
+                border-radius: 9999px;
+                box-shadow: 0 15px 45px rgba(0,0,0,0.35);
+            }
+            .floating-cta {
+                background: #2563eb;
+                color: #fff;
+                border-radius: 9999px;
+                padding: 10px 18px;
+                font-weight: 700;
+                transition: all 0.2s ease;
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+            }
+            .floating-cta:hover {
+                background: #1d4ed8;
+                box-shadow: 0 0 20px rgba(37, 99, 235, 0.45);
+            }
+
             /* Markdown page styling */
             .markdown {
                 color: #e5e7eb;
@@ -188,6 +234,50 @@
     <body class="min-h-screen bg-[#121212] text-gray-100">
         {{ partial "language-switcher.html" . }}
         {{ partial "header" . }}
+        <div id="floating-island" class="floating-island">
+            <div class="floating-shell px-2.5 py-2 md:px-6 md:py-3 flex items-center justify-between gap-3 md:gap-4">
+                <div class="flex items-center gap-2 md:gap-4 pl-2 md:pl-0">
+                    <div class="hidden sm:flex w-9 h-9 md:w-10 md:h-10 rounded-full bg-blue-700/20 border border-gray-700 text-blue-200 font-semibold text-sm items-center justify-center uppercase">
+                        {{ $parts := split .Site.Params.name " " }}
+                        {{ $i1 := cond (ge (len $parts) 1) (substr (index $parts 0) 0 1) "" }}
+                        {{ $i2 := cond (ge (len $parts) 2) (substr (index $parts 1) 0 1) "" }}
+                        {{ printf "%s%s" $i1 $i2 }}
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-white font-semibold text-sm md:text-base leading-tight">{{ .Site.Params.name }}</span>
+                        <div class="flex items-center gap-1.5 text-xs text-gray-300 font-medium">
+                            <span class="md:hidden">EM</span>
+                            <span class="hidden md:inline">{{ (index (split .Site.Params.description "\n") 0) }}</span>
+                            <span class="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse ml-1"></span>
+                            <span class="text-green-400 text-[10px] uppercase font-bold tracking-wide hidden md:inline">
+                                {{ if eq .Site.Language.Lang "ru" }}Открыт к предложениям{{ else }}Open to offers{{ end }}
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2 md:gap-3">
+                    <div class="hidden md:flex items-center gap-2 pr-3 border-r border-gray-700/70">
+                        {{ with .Site.Params.telegram }}
+                        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-gray-800/80 hover:bg-blue-500/20 hover:text-blue-400 text-gray-200 flex items-center justify-center transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M9.987 14.201 9.8 17.46c.361 0 .518-.155.706-.341l1.698-1.62 3.518 2.58c.645.356 1.104.17 1.278-.6l2.317-10.92.002-.002c.205-.957-.346-1.33-.983-1.095L3.63 9.885c-.946.356-.932.868-.161 1.1l4.73 1.475 10.975-6.96c.516-.35.986-.156.6.194"/></svg>
+                        </a>
+                        {{ end }}
+                        {{ with .Site.Params.email }}
+                        <a href="mailto:{{ . }}" class="w-8 h-8 rounded-full bg-gray-800/80 hover:bg-emerald-500/20 hover:text-emerald-400 text-gray-200 flex items-center justify-center transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="m4 6 6.478 4.541a2 2 0 0 0 2.285 0L19.2 6M5 19h14a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1Z"/></svg>
+                        </a>
+                        {{ end }}
+                    </div>
+                    {{ $ctaText := cond (eq .Site.Language.Lang "ru") "Связаться" "Hire me" }}
+                    {{ with .Site.Params.email }}
+                    <a href="mailto:{{ . }}" class="floating-cta h-10 md:h-10 px-4 md:px-5 text-sm font-semibold">
+                        <span>{{ $ctaText }}</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M5 12h14m0 0-5-5m5 5-5 5"/></svg>
+                    </a>
+                    {{ end }}
+                </div>
+            </div>
+        </div>
         <main>
             {{ block "main" . }}{{ end }}
         </main>
@@ -223,6 +313,18 @@
         </script>
         <script>
             document.addEventListener('DOMContentLoaded', () => {
+                const island = document.getElementById('floating-island');
+                const toggleIsland = () => {
+                    if (!island) return;
+                    if (window.scrollY > 200) {
+                        island.classList.add('visible');
+                    } else {
+                        island.classList.remove('visible');
+                    }
+                };
+                toggleIsland();
+                window.addEventListener('scroll', toggleIsland, { passive: true });
+
                 const pdfButton = document.getElementById('pdf-download');
                 const shareButton = document.getElementById('share-button');
 

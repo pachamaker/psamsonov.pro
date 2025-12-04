@@ -3,8 +3,6 @@ title: "Manager README"
 url: "/readme"
 ---
 
-# Manager README
-
 ## Introduction (The "Why")
 
 > “I wrote this document to shorten the time we spend ‘getting used to each other’. It describes my principles, communication style, and what I value in engineers. It’s not a set of strict rules, but an operating manual for your manager.”
