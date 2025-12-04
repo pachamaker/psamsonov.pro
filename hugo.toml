@@ -22,51 +22,82 @@ disableKinds = ["taxonomy"]
   medium = "https://medium.com/@pachamaker"
   #blog = "https://whothelead.team"
   site_title = "Pavel Samsonov — Engineering Manager"
-  [[params.skills]]
+  [[params.skills_hard]]
     name = "Python"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
-  [[params.skills]]
+  [[params.skills_hard]]
     name = "Go"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg"
-  [[params.skills]]
+  [[params.skills_hard]]
     name = "PHP"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
-  [[params.skills]]
+  [[params.skills_hard]]
     name = "JavaScript"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-  [[params.skills]]
+  [[params.skills_hard]]
     name = "ReactJS"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
-  [[params.skills]]
+  [[params.skills_hard]]
     name = "CI/CD"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg"
-  [[params.skills]]
+  [[params.skills_hard]]
     name = "PostgreSQL"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
-  [[params.skills]]
+  [[params.skills_hard]]
     name = "Redis"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg"
-  [[params.skills]]
+  [[params.skills_hard]]
     name = "SQL"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
-  [[params.skills]]
+  [[params.skills_hard]]
     name = "Docker"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
-  [[params.skills]]
+  [[params.skills_hard]]
     name = "Kubernetes"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg"
-  [[params.skills]]
+  [[params.skills_hard]]
     name = "Linux"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"
-  [[params.skills]]
+  [[params.skills_hard]]
     name = "Git"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
-  [[params.skills]]
+  [[params.skills_hard]]
     name = "Grafana"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg"
-  [[params.skills]]
+  [[params.skills_hard]]
     name = "Jira"
     icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg"
+  [[params.skills_hard]]
+    name = "System Design"
+    emoji = "🧩"
+  [[params.skills_hard]]
+    name = "Microservices"
+    emoji = "🔹"
+
+  [[params.skills_soft]]
+    name = "Performance Review"
+    emoji = "🆙"
+  [[params.skills_soft]]
+    name = "PDP"
+    emoji = "🧑🏻‍🏫"
+  [[params.skills_soft]]
+    name = "1:1"
+    emoji = "🤝🏻"
+  [[params.skills_soft]]
+    name = "Capacity Planning"
+    emoji = "⚖️"
+  [[params.skills_soft]]
+    name = "Agile/Scrum/Kanban"
+    emoji = "🔄"
+  [[params.skills_soft]]
+    name = "OKR"
+    emoji = "🎯"
+  [[params.skills_soft]]
+    name = "DORA"
+    emoji = "📊"
+  [[params.skills_soft]]
+    name = "Time-to-Market"
+    emoji = "⏱️"
 
 [languages]
 
@@ -94,7 +125,8 @@ disableKinds = ["taxonomy"]
         "Russian, English (Intermediate)"
       ]
       experience_title = "Experience"
-      skills_title = "Technologies"
+      skills_title = "Skills & Technologies"
+      skills_subtitle = "Technical stack and management tools"
       achievements_title = "Achievements"
       responsibilities_title = "My responsibilities"
       usefulness_title = "How I help"
@@ -226,7 +258,8 @@ disableKinds = ["taxonomy"]
         "Русский, Английский (Intermediate)"
       ]
       experience_title = "Опыт работы"
-      skills_title = "Технологии"
+      skills_title = "Навыки и Технологии"
+      skills_subtitle = "Технический стэк и управленческие инструменты"
       achievements_title = "Достижения"
       responsibilities_title = "Основные обязанности:"
       usefulness_title = "Чем я полезен"

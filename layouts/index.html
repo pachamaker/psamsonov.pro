@@ -158,39 +158,40 @@
     <!-- Skills -->
     {{ with .Site.Params.skills_title }}
     <section class="space-y-4">
-        <h2 class="text-2xl font-semibold text-white">{{ . }}</h2>
-        <div class="bg-[#181818] border border-gray-800 rounded-2xl p-6 tech-carousel overflow-hidden">
-            <div class="tech-track pl-3">
-                <div class="tech-segment flex items-center gap-3">
-                    {{ range $.Site.Params.skills }}
-                    <div class="flex items-center gap-2 px-3 py-2 bg-gray-900 rounded-lg border border-gray-800 whitespace-nowrap min-h-[40px]">
-                    {{ if .icon_url }}
-                        <img src="{{ .icon_url }}" alt="{{ .name }}" class="w-6 h-6 object-contain" loading="lazy" width="24" height="24">
-                    {{ else if .icon_svg }}
-                        <span class="w-6 h-6 flex items-center justify-center inline-icon text-gray-200">{{
-                            .icon_svg | safeHTML
-                        }}</span>
-                    {{ else if .icon_class }}
-                        <i class="tech-icon {{ .icon_class }} text-2xl"></i>
-                    {{ end }}
-                        <span class="text-gray-200 text-sm whitespace-nowrap">{{ .name }}</span>
-                    </div>
+        <div class="space-y-1">
+            <h2 class="text-2xl font-semibold text-white">{{ . }}</h2>
+            {{ with $.Site.Params.skills_subtitle }}
+            <p class="text-sm text-gray-400">{{ . }}</p>
+            {{ end }}
+        </div>
+        <div class="bg-[#181818] border border-gray-800 rounded-2xl p-6 space-y-4 overflow-hidden">
+            <div class="skills-mask space-y-3">
+                <div class="flex w-max gap-3 animate-marquee hover:[animation-play-state:paused]">
+                    {{ range seq 2 }}
+                        {{ range $.Site.Params.skills_hard }}
+                        <div class="skill-pill px-4 py-2 rounded-lg flex items-center gap-2 select-none">
+                            {{ if .icon_url }}
+                                <img src="{{ .icon_url }}" alt="{{ .name }}" class="w-6 h-6 object-contain" loading="lazy" width="24" height="24">
+                            {{ else if .emoji }}
+                                <span class="text-lg">{{ .emoji }}</span>
+                            {{ end }}
+                            <span class="text-sm text-gray-100 whitespace-nowrap">{{ .name }}</span>
+                        </div>
+                        {{ end }}
                     {{ end }}
                 </div>
-                <div class="tech-segment flex items-center gap-3">
-                    {{ range $.Site.Params.skills }}
-                    <div class="flex items-center gap-2 px-3 py-2 bg-gray-900 rounded-lg border border-gray-800 whitespace-nowrap min-h-[40px]">
-                    {{ if .icon_url }}
-                        <img src="{{ .icon_url }}" alt="{{ .name }}" class="w-6 h-6 object-contain" loading="lazy" width="24" height="24">
-                    {{ else if .icon_svg }}
-                        <span class="w-6 h-6 flex items-center justify-center inline-icon text-gray-200">{{
-                            .icon_svg | safeHTML
-                        }}</span>
-                    {{ else if .icon_class }}
-                        <i class="tech-icon {{ .icon_class }} text-2xl"></i>
-                    {{ end }}
-                        <span class="text-gray-200 text-sm whitespace-nowrap">{{ .name }}</span>
-                    </div>
+                <div class="flex w-max gap-3 animate-marquee-reverse hover:[animation-play-state:paused]">
+                    {{ range seq 2 }}
+                        {{ range $.Site.Params.skills_soft }}
+                        <div class="skill-pill px-4 py-2 rounded-lg flex items-center gap-2 select-none">
+                            {{ if .icon_url }}
+                                <img src="{{ .icon_url }}" alt="{{ .name }}" class="w-6 h-6 object-contain" loading="lazy" width="24" height="24">
+                            {{ else if .emoji }}
+                                <span class="text-lg">{{ .emoji }}</span>
+                            {{ end }}
+                            <span class="text-sm text-gray-100 whitespace-nowrap">{{ .name }}</span>
+                        </div>
+                        {{ end }}
                     {{ end }}
                 </div>
             </div>
