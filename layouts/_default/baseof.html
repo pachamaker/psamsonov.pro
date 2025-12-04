@@ -53,7 +53,9 @@
         <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap">
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
         {{ $langCss := resources.Get "css/language-switcher.css" | minify | fingerprint }}
-        <link rel="stylesheet" href="{{ $langCss.RelPermalink }}" integrity="{{ $langCss.Data.Integrity }}">
+        <link rel="preload" href="{{ $langCss.RelPermalink }}" as="style" integrity="{{ $langCss.Data.Integrity }}">
+        <link rel="stylesheet" href="{{ $langCss.RelPermalink }}" integrity="{{ $langCss.Data.Integrity }}" media="print" onload="this.media='all'">
+        <noscript><link rel="stylesheet" href="{{ $langCss.RelPermalink }}" integrity="{{ $langCss.Data.Integrity }}"></noscript>
 
         <script>
             // Avoid FOUC on first paint
