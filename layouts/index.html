@@ -42,18 +42,26 @@
                 </div>
             </div>
             <div class="text-gray-200 leading-relaxed whitespace-pre-line">{{ .Site.Params.description }}</div>
+            {{ with .Site.Params.description_bullets }}
+            <ul class="text-sm text-gray-300 space-y-1 mt-1">
+                {{ range . }}
+                <li>• {{ . }}</li>
+                {{ end }}
+            </ul>
+            {{ end }}
             {{ with .Site.Params.badges }}
             <div class="flex flex-wrap gap-2">
                 {{ range . }}
-                <div class="inline-flex items-center gap-1.5 bg-gray-800 text-gray-100 px-2.5 py-1.5 rounded-md border border-gray-700 text-xs shadow-sm">
+                <div class="inline-flex items-center gap-1.5 bg-gray-800 text-gray-100 px-2 py-1 rounded border border-gray-700 text-xs shadow-sm">
                     {{/* optional emoji markers */}}
-                    {{ if in (lower .) "moscow" }}
+                    {{ $txt := lower . }}
+                    {{ if or (in $txt "moscow") (in $txt "моск") }}
                         <span class="text-sm">📍</span>
-                    {{ else if in (lower .) "remote" }}
+                    {{ else if or (in $txt "remote") (in $txt "удал") (in $txt "гибрид") }}
                         <span class="text-sm">🌐</span>
-                    {{ else if or (in (lower .) "mtuci") (in (lower .) "мтуси") }}
+                    {{ else if or (in $txt "mtuci") (in $txt "мтуси") }}
                         <span class="text-sm">🎓</span>
-                    {{ else if or (in (lower .) "russian") (in (lower .) "рус") }}
+                    {{ else if or (in $txt "russian") (in $txt "рус") (in $txt "англ") (in $txt "english") }}
                         <span class="text-sm">💬</span>
                     {{ end }}
                     <span class="whitespace-nowrap">{{ . }}</span>
@@ -61,6 +69,12 @@
                 {{ end }}
             </div>
             {{ end }}
+            <div class="mt-2">
+                <a href="{{ if eq .Site.Language.Lang "ru" }}{{ "/ru/readme" | relURL }}{{ else }}{{ "/readme" | relURL }}{{ end }}" class="inline-flex items-center gap-2 text-blue-400 hover:text-blue-300 text-sm font-semibold" target="_blank">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M7 7h10M7 12h6m-6 5h10"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z"/></svg>
+                    {{ if eq .Site.Language.Lang "ru" }}Прочитать мой "Manager README" →{{ else }}Read my "Manager README" →{{ end }}
+                </a>
+            </div>
         </div>
     </div>
 

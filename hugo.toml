@@ -81,7 +81,12 @@ disableKinds = ["taxonomy"]
       location = "Moscow, Russia"
       location_title = "Location"
       meta_description = "Pavel Samsonov — Engineering Manager resume. Bigtech background, builds and grows cross-functional teams, delivery and process improvements."
-      description = "Big‑tech Engineering Manager: I develop high‑performing teams, optimise processes and ship impactful products."
+      description = "Engineering Manager. I turn chaos into predictable delivery.\nI build autonomous teams where engineers grow, processes serve the business, not the other way around."
+      description_bullets = [
+        "10+ years in IT, 5 years in Engineering Management.",
+        "Led cross-functional teams of 8-15 (Backend, Mobile, Web, QA).",
+        "BigTech experience: built processes and products in PropTech and E-commerce (Avito)."
+      ]
       badges = [
         "Moscow (No relocate)",
         "Remote / Hybrid",
@@ -208,7 +213,12 @@ disableKinds = ["taxonomy"]
       location = "Москва, Россия"
       location_title = "Локация"
       meta_description = "Павел Самсонов — резюме инженерного менеджера. Bigtech опыт, построение кросс-функциональных команд, поставка и процессы."
-      description = "Инженерный менеджер с опытом в крупных IT‑компаниях — формирую сплочённые команды, упрощаю процессы и создаю продукты, которые имеют значение."
+      description = "Engineering Manager. Превращаю хаос в предсказуемый Delivery.\nСтрою автономные команды, где инженеры растут, процессы работают на бизнес, а не наоборот."
+      description_bullets = [
+        "10+ лет в IT, 5 лет в управлении разработкой (Engineering Management);",
+        "Управлял кросс-функциональными командами (8-15 человек: Backend, Mobile, Web, QA);",
+        "BigTech опыт: строил процессы и продукты в PropTech и E-commerce (Avito)."
+      ]
       badges = [
         "Москва (без релокации)",
         "Удаленно / Гибрид",
