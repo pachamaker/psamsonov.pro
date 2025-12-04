@@ -180,6 +180,34 @@
                 box-shadow: 0 0 20px rgba(37, 99, 235, 0.45);
             }
 
+            /* Accordion */
+            .accordion-case .accordion-body {
+                max-height: 0;
+                opacity: 0;
+                overflow: hidden;
+                transition: max-height 0.35s ease, opacity 0.3s ease, padding-top 0.2s ease, padding-bottom 0.2s ease;
+                padding-top: 0;
+                padding-bottom: 0;
+            }
+            .accordion-case.active .accordion-body {
+                max-height: 1200px;
+                opacity: 1;
+                padding-top: 0.25rem;
+                padding-bottom: 1.25rem;
+            }
+            .accordion-case .chevron-icon {
+                transition: transform 0.3s ease;
+            }
+            .accordion-case.active .chevron-icon {
+                transform: rotate(180deg);
+            }
+            .accordion-case .header-summary {
+                transition: opacity 0.2s ease;
+            }
+            .accordion-case.active .header-summary {
+                opacity: 0.7;
+            }
+
             /* Skills marquee */
             .skills-mask {
                 mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
@@ -359,6 +387,19 @@
 
                 const pdfButton = document.getElementById('pdf-download');
                 const shareButton = document.getElementById('share-button');
+                const accordions = document.querySelectorAll('.accordion-case');
+
+                accordions.forEach((item) => {
+                    const trigger = item.querySelector('.accordion-trigger');
+                    if (!trigger) return;
+                    trigger.addEventListener('click', () => {
+                        // allow single-open behavior
+                        accordions.forEach((el) => {
+                            if (el !== item) el.classList.remove('active');
+                        });
+                        item.classList.toggle('active');
+                    });
+                });
 
                 if (pdfButton) {
                     pdfButton.addEventListener('click', () => {
