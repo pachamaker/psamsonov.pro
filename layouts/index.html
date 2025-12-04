@@ -42,27 +42,25 @@
                 </div>
             </div>
             <div class="text-gray-200 leading-relaxed whitespace-pre-line">{{ .Site.Params.description }}</div>
-            {{ with .Site.Params.education }}
-            <div class="space-y-2">
-                <div class="text-sm uppercase tracking-wide text-gray-400">{{ $.Site.Params.education_title }}</div>
-                <div class="flex flex-col gap-1 text-gray-200 text-sm">
-                    {{ range . }}
-                    <div>
-                        <div class="text-gray-400">{{ .institution }}</div>
-                        {{ with .degree }}<div class="text-gray-500">{{ . }}</div>{{ end }}
-                        {{ with .period }}<div class="text-gray-500 text-xs">{{ . }}</div>{{ end }}
-                    </div>
+            {{ with .Site.Params.badges }}
+            <div class="flex flex-wrap gap-2">
+                {{ range . }}
+                <div class="inline-flex items-center gap-1.5 bg-gray-800 text-gray-100 px-2.5 py-1.5 rounded-md border border-gray-700 text-xs shadow-sm">
+                    {{/* optional emoji markers */}}
+                    {{ if in (lower .) "moscow" }}
+                        <span class="text-sm">📍</span>
+                    {{ else if in (lower .) "remote" }}
+                        <span class="text-sm">🌐</span>
+                    {{ else if or (in (lower .) "mtuci") (in (lower .) "мтуси") }}
+                        <span class="text-sm">🎓</span>
+                    {{ else if or (in (lower .) "russian") (in (lower .) "рус") }}
+                        <span class="text-sm">💬</span>
                     {{ end }}
+                    <span class="whitespace-nowrap">{{ . }}</span>
                 </div>
+                {{ end }}
             </div>
             {{ end }}
-            <div class="space-y-1">
-                <div class="text-sm uppercase tracking-wide text-gray-400">{{ .Site.Params.location_title }}</div>
-                <div class="flex items-center text-gray-500 gap-2 text-sm">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M12 20.5s7-4.5 7-10a7 7 0 1 0-14 0c0 5.5 7 10 7 10Z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M12 11a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"/></svg>
-                    <span>{{ .Site.Params.location }}</span>
-                </div>
-            </div>
         </div>
     </div>
 
