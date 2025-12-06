@@ -131,46 +131,40 @@ disableKinds = ["taxonomy"]
       usefulness_title = "My achievements"
       usefulness_subtitle = ""
       [[languages.en.params.usefulness_cases]]
-        title = "Team Building (Scaling & Culture)"
-        summary = "Built two cross-functional product teams from scratch: hiring, onboarding, processes."
-        challenge = "Business needed new product streams fast with no allocated resources and a high risk of long ramp-up, delaying time-to-market."
-        solution = "Owned end-to-end hiring for culture fit, designed a 2-week onboarding with buddy + docs + “First Commit Day”, and set transparent rituals (Scrum/Kanban) from day one."
-        result = "Two autonomous teams formed; early turnover dropped to 0%; productivity plateau reached by Q2."
-        icon = "🧑‍🤝‍🧑"
-      [[languages.en.params.usefulness_cases]]
-        title = "People Growth"
-        summary = "Grew 7 engineers to Senior and 2 to Tech Lead."
-        challenge = "High bus factor and risk of burnout for mid-level engineers without a clear growth track; needed more tech leadership without expensive external hires."
-        solution = "Introduced PDPs aligned with business goals, delegated Feature Lead roles with safe-to-fail environment, ran regular coaching and 1:1s focused on soft skills and architecture."
-        result = "7 engineers promoted to Senior, 2 to Tech Lead; knowledge-sharing culture built; team can drive complex initiatives without micromanagement."
-        icon = "📈"
-      [[languages.en.params.usefulness_cases]]
-        title = "Avito Real Estate Redesign"
-        summary = "Delivered the homepage redesign across Web/iOS/Android."
-        challenge = "Large-scale update for millions of users; risk to conversion/SEO; cross-platform coordination complexity could slip marketing deadlines."
-        solution = "Built a unified technical roadmap with milestones, ran a launch war-room, used phased rollout with real-time product/tech metrics monitoring."
-        result = "Launched on time on all platforms with no degradation of crash/latency or business KPIs."
+        title = "Team Building & Culture"
+        summary = "Building Autonomous Teams"
+        solution = "Built 3 cross-functional product teams from scratch to launch new streams (hiring, onboarding, processes)."
+        result = "Teams achieved full autonomy; 2 teams successfully handed over to newly minted Team Leads."
         icon = "🚀"
       [[languages.en.params.usefulness_cases]]
-        title = "Domofond.ru Sunset"
-        summary = "Managed shutdown of a large legacy platform."
-        challenge = "Risk of SEO loss, legal constraints, and team demotivation around a sunset project."
-        solution = "Planned seamless user migration, reframed goal as value transfer, set end-to-end analytics, coordinated legal/SEO/marketing."
-        result = "Soft closure on time; +1% buyers and +40K DAU flowed to core Avito; 100% engineering capacity freed for growth."
-        icon = "📦"
+        title = "People Management"
+        summary = "Developed 7 Senior Engineers & 2 Tech Leads"
+        solution = "Implemented PDPs aligned with business goals and delegated ownership via the Feature Lead role."
+        result = "Promoted 7 Senior Engineers and 2 Tech Leads internally. Achieved full team autonomy with zero micromanagement."
+        icon = "👥"
       [[languages.en.params.usefulness_cases]]
-        title = "Discovery & Delivery Flow"
-        summary = "Measured time-to-market and fused discovery with delivery."
-        challenge = "Gap between ideas and delivery; low transparency on why work took long; engineers joined too late causing rework."
-        solution = "Shift-left: engineers in discovery/grooming; introduced TTM tracking; built a Helicopter View dashboard for process health (cycle time, scope drop)."
-        result = "Transparency increased, bottlenecks exposed, practice scaled to neighboring teams (ULTRas)."
-        icon = "🔄"
+        title = "Delivery & Processes"
+        summary = "Discovery & Delivery Optimization (Time-to-Market)"
+        solution = "Implemented a 'Shift-left' approach: involved engineers in Discovery/Grooming and established TTM metrics."
+        result = "Reduced the gap between ideation and release; the practice was scaled to neighboring teams within the unit."
+        icon = "🛠"
+      [[languages.en.params.usefulness_cases]]
+        title = "Project Management"
+        summary = "Avito Real Estate Homepage Redesign & Personalization"
+        solution = "Managed the technical roadmap for a large-scale update serving millions of users."
+        result = "On-time release across all platforms (Web/iOS/Android)."
+        icon = "🚀"
+      [[languages.en.params.usefulness_cases]]
+        title = "Legacy & Migration"
+        summary = "Sunset of Domofond.ru Platform"
+        solution = "Planned a seamless migration of traffic and data, aligning with SEO, marketing, and legal requirements."
+        result = "Project closed on time. Secured a transfer of +40K DAU and +1% Buyers to the main platform. 100% of resources redirected to growth tasks."
+        icon = "📉"
       [[languages.en.params.usefulness_cases]]
         title = "Reliability & SRE"
-        summary = "Launched 24x7 on-call and reorganized QA."
-        challenge = "Production instability, hero culture, QA as end-of-sprint bottleneck; backend engineers afraid of on-call."
-        solution = "Created runbooks, formalized 24x7 rotation involving all engineers, moved QA to parallel testing with development."
-        result = "Availability stabilized (~99.95% NFR), reduced alert fatigue, MTTA dropped."
+        summary = "Reliability Improvement (Operational Excellence)"
+        solution = "Formalized the 24/7 on-call rotation process involving all backend engineers in the cluster."
+        result = "Established the operational foundation required to maintain cluster availability at the 99.9% level."
         icon = "🛡️"
       education_title = "Education"
       [[languages.en.params.education]]
@@ -232,14 +226,7 @@ disableKinds = ["taxonomy"]
         role = "QA/SDET"
         period = "Sep 2018 - Jun 2020"
         logo = "/images/avito.svg"
-        description = "QA/SDET in the Real Estate vertical"
-        achievements = []
-        responsibilities_sections = [
-          { title = "Automation", items = ["Wrote tests in Kotlin, JS, Python, Go, PHP", "Covered the testing pyramid: unit, integration, API, e2e"] },
-          { title = "Infrastructure", items = ["Owned and improved CI/CD for the Domofond project"] },
-          { title = "Release management", items = ["Managed stable releases", "Release manager for the Domofond Android app in Google Play"] },
-          { title = "Quality", items = ["Tested features, prioritised bugs, and improved quality processes"] }
-        ]
+        description = "Domofond (QA Automation & Release Lead): Built a comprehensive quality ecosystem using a various stack (Kotlin, JS, Python, Go, PHP) covering the entire test pyramid.\nTook ownership of CI/CD infrastructure and acted as the Android Release Manager, ensuring predictable delivery to Google Play and transparent QA processes for the product team."
 
       [[languages.en.params.experience]]
         company = "Busfor"
@@ -275,7 +262,7 @@ disableKinds = ["taxonomy"]
       meta_description = "Павел Самсонов — резюме инженерного менеджера. Bigtech опыт, построение кросс-функциональных команд, поставка и процессы."
       description = "Engineering Manager. Превращаю хаос в предсказуемый Delivery.\nСтрою автономные команды, где инженеры растут, процессы работают на бизнес, а не наоборот."
       description_bullets = [
-        "10+ лет в IT, 5 лет в управлении разработкой (Engineering Management);",
+        "10+ лет в IT, 5 лет в управлении разработкой;",
         "Управлял кросс-функциональными командами (8-15 человек: Backend, Mobile, Web, QA);",
         "BigTech опыт: строил процессы и продукты в PropTech и E-commerce (Avito)."
       ]
@@ -292,46 +279,40 @@ disableKinds = ["taxonomy"]
       usefulness_title = "Мои достижения"
       usefulness_subtitle = ""
       [[languages.ru.params.usefulness_cases]]
-        title = "Построение команд (Scaling & Culture)"
-        summary = "Собрал 2 кросс-функциональные продуктовые команды: найм, онбординг, процессы."
-        challenge = "Нужно быстро запустить новые продуктовые стримы без выделенных ресурсов и с риском долгой притирки, что тянуло Time-to-Market."
-        solution = "Взял end-to-end найм под culture fit, сделал онбординг на 2 недели (buddy, документация, First Commit Day), с первого дня ввёл прозрачные ритуалы Scrum/Kanban."
-        result = "Сформированы 2 автономные команды; ранняя текучесть 0%; продуктивность на плато уже ко 2 кварталу."
-        icon = "🧑‍🤝‍🧑"
-      [[languages.ru.params.usefulness_cases]]
-        title = "Развитие талантов (People Growth)"
-        summary = "Вырастил 7 Senior-инженеров и 2 Tech Lead’ов."
-        challenge = "Высокий bus factor и риск выгорания мидлов без понятного трека роста; нужно масштабировать лидеров без дорогого внешнего найма."
-        solution = "Внедрил PDP, синхронизированные с целями бизнеса; делегировал роль Feature Lead с правом на ошибку; регулярный коучинг и 1:1 с фокусом на soft skills и архитектуру."
-        result = "7 инженеров промо до Senior, 2 до Tech Lead; культура шеринга знаний, команда автономно ведёт сложные инициативы без микроменеджмента."
-        icon = "📈"
-      [[languages.ru.params.usefulness_cases]]
-        title = "Редизайн Авито Недвижимости"
-        summary = "Запустил редизайн главной страницы на Web/iOS/Android."
-        challenge = "Масштабное обновление для миллионов пользователей; риск просадить конверсию и SEO; сложная координация между платформами."
-        solution = "Построил единый technical roadmap с майлстоунами, запустил war-room на старт, применил поэтапную раскатку с мониторингом продуктовых и техметрик в реальном времени."
-        result = "Релиз в срок на всех платформах, без деградации crash/latency и бизнес-показателей."
+        title = "Team Building & Culture"
+        summary = "Построение автономных команд"
+        solution = "Сформировал с нуля 3 кросс-функциональные команды для запуска новых продуктовых стримов (найм, онбординг, процессы)."
+        result = "Команды выведены на автономную работу; 2 команды успешно переданы под управление новым Team Lead’ам."
         icon = "🚀"
       [[languages.ru.params.usefulness_cases]]
-        title = "Закрытие Domofond.ru"
-        summary = "Управлял мягким закрытием крупной legacy-платформы."
-        challenge = "Риски потери SEO-трафика, юридические ограничения и демотивация команды, работающей над sunset-проектом."
-        solution = "Спланировал бесшовную миграцию, сфокусировал на ценности перетока, настроил сквозную аналитику, координировал юристов/SEO/маркетинг."
-        result = "Проект закрыт вовремя; +1% Buyers и +40K DAU перетекли на основную платформу Авито; 100% ресурсов освобождены под рост."
-        icon = "📦"
+        title = "People Management"
+        summary = "Вырастил 7 Senior-инженеров и 2 Tech Lead’ов."
+        solution = "Внедрил PDP, синхронизированные с бизнес-целями, и делегировал ответственность через роль Feature Lead."
+        result = "Вырастил 7 Senior-инженеров и 2 Tech Lead’ов внутри команды. Полная автономность команды без микроменеджмента."
+        icon = "👥"
       [[languages.ru.params.usefulness_cases]]
-        title = "Процессы Discovery & Delivery"
-        summary = "Внедрил измерение Time-to-Market и связал Discovery с Delivery."
-        challenge = "Разрыв между идеями и разработкой, нет прозрачности сроков; инженеры подключались слишком поздно, рос объём переделок."
-        solution = "Shift-left: инженеры в Discovery/груминге; запустил замер TTM; сделал дашборд “Helicopter View” (cycle time, scope drop) для здоровья процессов."
-        result = "Прозрачность сроков выросла, найдены и убраны bottlenecks; практика масштабирована на соседние команды (ULTRas)."
-        icon = "🔄"
+        title = "Delivery & Processes"
+        summary = "Оптимизация Discovery & Delivery (Time-to-Market)"
+        solution = "Реализовал Shift-left подход: вовлек инженеров в Discovery и груминг, внедрил метрики TTM."
+        result = "Сократил разрыв между идеей и релизом, практика масштабирована на соседние команды юнита."
+        icon = "🛠"
       [[languages.ru.params.usefulness_cases]]
-        title = "Надежность и SRE"
-        summary = "Запустил 24×7 дежурства и перестроил QA."
-        challenge = "Нестабильный прод, hero culture, QA как узкое горлышко; бэкендеры боялись дежурств."
-        solution = "Создал runbooks, формализовал ротацию 24×7 с участием всех инженеров, сдвинул тестирование параллельно разработке."
-        result = "Стабилизация доступности (~99.95% NFR), снижение алерт-фатиг, MTTA сократился."
+        title = "Project Management"
+        summary = "Редизайн и персонализация главной Авито Недвижимости (Web/iOS/Android)"
+        solution = "Управлял техническим roadmap'ом масштабного обновления для миллионов пользователей."
+        result = "Релиз в срок на всех платформах."
+        icon = "🚀"
+      [[languages.ru.params.usefulness_cases]]
+        title = "Legacy & Migration"
+        summary = "Закрытие платформы Domofond.ru"
+        solution = "Спланировал бесшовную миграцию трафика и данных, учитывая SEO, маркетинговые и юридические аспекты."
+        result = "Проект закрыт вовремя. Обеспечил переток +40K DAU и +1% Buyers на основную платформу. 100% ресурсов команды перенаправлены на задачи роста."
+        icon = "📉"
+      [[languages.ru.params.usefulness_cases]]
+        title = "Reliability & SRE"
+        summary = "Повышение надежности (Operational Excellence)"
+        solution = "Формализовал процесс дежурств 24×7 с участием всех инженеров кластера."
+        result = "Выстроил процессный фундамент, необходимый для обеспечения стабильности кластера на уровне 99.9"
         icon = "🛡️"
       education_title = "Образование"
       [[languages.ru.params.education]]
@@ -380,14 +361,7 @@ disableKinds = ["taxonomy"]
         role = "QA/SDET"
         period = "Сентябрь 2018 - Июнь 2020"
         logo = "/images/avito.svg"
-        description = "Реализовал себя как QA/SDET в крупной компании"
-        achievements = []
-        responsibilities_sections = [
-          { title = "Автоматизация", items = ["писал автотесты на Kotlin, JS, Python, Golang, PHP;", "покрывал на всех уровнях пирамиды тестирования (unit, integration, API, e2e)."] },
-          { title = "Инфраструктура", items = ["настраивал и развивал CI/CD проекта Domofond."] },
-          { title = "Релиз-менеджмент", items = ["сопровождал стабильные релизы;", "выполнял роль релиз-менеджера Android-приложения Domofond в Google Play;"] },
-          { title = "Качество", items = ["тестировал фичи, приоритизировал баги, улучшал процессы."] }
-        ]
+        description = "Domofond (QA Automation & Release Lead): Выстроил экосистему качества, работая с разным стеком (Kotlin, JS, Python, Go, PHP) и покрывая автотестами все уровни пирамиды.\nВзял на себя владение инфраструктурой CI/CD и роль релиз-менеджера Android-приложения, обеспечив предсказуемость поставок в Google Play и прозрачность процессов QA для продуктовой команды."
 
       [[languages.ru.params.experience]]
         company = "Busfor"
