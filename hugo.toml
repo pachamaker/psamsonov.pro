@@ -119,10 +119,9 @@ disableKinds = ["taxonomy"]
         "BigTech experience: built processes and products in PropTech and E-commerce (Avito)."
       ]
       badges = [
-        "Moscow (No relocate)",
+        "Moscow",
         "Remote / Hybrid",
-        "MTUCI '13 (Software Engineer)",
-        "Russian, English (Intermediate)"
+        "MTUCI '13 (Software Engineer)"
       ]
       experience_title = "Experience"
       skills_title = "Skills & Technologies"
@@ -281,10 +280,9 @@ disableKinds = ["taxonomy"]
         "BigTech опыт: строил процессы и продукты в PropTech и E-commerce (Avito)."
       ]
       badges = [
-        "Москва (без релокации)",
+        "Москва",
         "Удаленно / Гибрид",
-        "МТУСИ '13 (Инженер‑программист)",
-        "Русский, Английский (Intermediate)"
+        "МТУСИ '13 (Инженер‑программист)"
       ]
       experience_title = "Опыт работы"
       skills_title = "Навыки и Технологии"

@@ -328,7 +328,7 @@
                         </a>
                         {{ end }}
                     </div>
-                    {{ $ctaText := cond (eq .Site.Language.Lang "ru") "Связаться" "Hire me" }}
+                    {{ $ctaText := cond (eq .Site.Language.Lang "ru") "Связаться" "Contact me" }}
                     {{ with .Site.Params.email }}
                     <a href="mailto:{{ . }}" class="floating-cta h-10 md:h-10 px-4 md:px-5 text-sm font-semibold">
                         <span>{{ $ctaText }}</span>

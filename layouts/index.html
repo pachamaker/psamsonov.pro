@@ -1,5 +1,5 @@
 {{ define "main" }}
-<section class="max-w-6xl mx-auto px-4 pb-16 space-y-12">
+<section class="max-w-4xl mx-auto px-4 pb-16 space-y-12">
     <!-- Hero -->
     <div class="bg-[#181818] border border-gray-800 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row gap-6 items-center shadow-lg">
         <div class="w-28 h-28 md:w-32 md:h-32 rounded-full overflow-hidden flex-shrink-0 border border-gray-700">
@@ -7,7 +7,7 @@
         </div>
         <div class="flex-1 w-full space-y-3">
             <div class="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
-                <h1 class="text-3xl md:text-4xl font-extrabold text-white">{{ .Site.Params.name }}</h1>
+                <h1 class="text-3xl md:text-3xl font-extrabold text-white">{{ .Site.Params.name }}</h1>
                 <div class="flex justify-start md:justify-end gap-2 flex-wrap">
                     {{ with .Site.Params.telegram }}
                     <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="p-2 bg-gray-800 rounded-md hover:bg-gray-700 transition">
@@ -82,7 +82,7 @@
     {{ with .Site.Params.usefulness_title }}
     <section class="space-y-4">
         <div class="space-y-1">
-            <h2 class="text-2xl font-semibold text-white">{{ . }}</h2>
+            <h2 class="text-xl font-semibold text-white">{{ . }}</h2>
             {{ with $.Site.Params.usefulness_subtitle }}<p class="text-sm text-gray-400">{{ . }}</p>{{ end }}
         </div>
         <div class="space-y-3">
@@ -91,7 +91,7 @@
                 <button class="w-full text-left p-4 md:p-5 flex items-start gap-3 md:gap-4 accordion-trigger">
                     <div class="w-11 h-11 md:w-12 md:h-12 rounded-xl flex items-center justify-center bg-gray-800 text-blue-300 text-lg flex-shrink-0">{{ with .icon }}{{ . }}{{ else }}💡{{ end }}</div>
                     <div class="flex-1 min-w-0">
-                        <h3 class="text-lg font-semibold text-white">{{ .title }}</h3>
+                        <h3 class="text-md font-semibold text-white">{{ .title }}</h3>
                         <p class="text-sm text-gray-300 mt-1 header-summary">{{ .summary }}</p>
                     </div>
                     <span class="text-gray-500 transition-transform duration-300 chevron-icon mt-1"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="m6 9 6 6 6-6"/></svg></span>
@@ -128,7 +128,7 @@
     <!-- Experience -->
     {{ with .Site.Params.experience_title }}
     <section class="space-y-4">
-        <h2 class="text-2xl font-semibold text-white">{{ . }}</h2>
+        <h2 class="text-xl font-semibold text-white">{{ . }}</h2>
         <div class="space-y-4">
             {{ range $.Site.Params.experience }}
             {{ $exp := . }}
@@ -140,10 +140,10 @@
                     <div class="text-gray-300 font-semibold text-lg">{{ $exp.company }}</div>
                 </div>
                 <div class="flex items-baseline justify-between flex-wrap gap-2">
-                    <h3 class="text-xl font-bold text-white">{{ $exp.role }}</h3>
+                    <h3 class="text-l font-bold text-white">{{ $exp.role }}</h3>
                     <div class="text-sm text-gray-400">{{ $exp.period }}</div>
                 </div>
-                {{ with $exp.description }}<p class="text-gray-300">{{ . }}</p>{{ end }}
+                {{ with $exp.description }}<p class="text-gray-300 text-sm">{{ . }}</p>{{ end }}
                 {{ with $exp.achievements }}
                 <div>
                     <h4 class="text-sm uppercase tracking-wide text-gray-400 mb-1">{{ $.Site.Params.achievements_title }}</h4>
@@ -174,7 +174,7 @@
     {{ with .Site.Params.skills_title }}
     <section class="space-y-4">
         <div class="space-y-1">
-            <h2 class="text-2xl font-semibold text-white">{{ . }}</h2>
+            <h2 class="text-xl font-semibold text-white">{{ . }}</h2>
             {{ with $.Site.Params.skills_subtitle }}
             <p class="text-sm text-gray-400">{{ . }}</p>
             {{ end }}
@@ -217,7 +217,7 @@
     <!-- Projects -->
     {{ with .Site.Params.projects_title }}
     <section class="space-y-4">
-        <h2 class="text-2xl font-semibold text-white">{{ . }}</h2>
+        <h2 class="text-xl font-semibold text-white">{{ . }}</h2>
         <div class="space-y-4">
             {{ range $.Site.Params.projects_sections }}
             <div class="bg-[#181818] border border-gray-800 rounded-2xl p-6 space-y-3">
@@ -255,12 +255,12 @@
         {{ $titleLower := lower .title }}
         {{ if or (strings.Contains $titleLower "pet") (strings.Contains $titleLower "пет") }}
         <section class="space-y-4">
-            <h2 class="text-2xl font-semibold text-white">{{ .title }}</h2>
+            <h2 class="text-xl font-semibold text-white">{{ .title }}</h2>
             <div class="grid md:grid-cols-2 gap-3">
                 {{ range .items }}
                 <div class="bg-[#181818] border border-gray-800 rounded-2xl p-4 space-y-1">
                         <div class="flex items-center justify-between gap-2">
-                            <h3 class="text-lg font-semibold text-white">{{ .subtitle }}</h3>
+                            <h3 class="text-md font-semibold text-white">{{ .subtitle }}</h3>
                             {{ with .link }}
                                 {{ if ne . "" }}
                                     {{ if and (reflect.IsMap .) (.icon_url) (.url) }}
