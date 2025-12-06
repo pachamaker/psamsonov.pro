@@ -19,7 +19,7 @@ url: "/readme"
 ## 2. Communication Style
 
 - **If it’s not written, it doesn’t exist.** Every meeting ends with Summary / Action Items; agreements are captured in Jira/Confluence.
-- **Radical transparency.** I share context top-down as openly as possible and expect the same: if there’s a risk to miss the sprint — say it immediately, not at the demo. “Bad news should travel fast.”
+- **Radical transparency.** I share context top-down as openly as possible and expect the same: if there’s a risk to miss the sprint — say it immediately, not at the demo.
 - **Asynchronous first.** I respect flow state. Message me without expecting an instant reply. If it’s urgent — call.
 
 ## 3. Meetings and 1:1s
