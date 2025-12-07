@@ -1,6 +1,6 @@
 ---
 title: "Manager README"
-url: "/readme"
+url: "/en/readme"
 ---
 
 ## Introduction (The "Why")
