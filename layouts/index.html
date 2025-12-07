@@ -52,7 +52,7 @@
             {{ with .Site.Params.badges }}
             <div class="flex flex-wrap gap-2">
                 {{ range . }}
-                <div class="inline-flex items-center gap-1.5 bg-gray-800 text-gray-100 px-2 py-1 rounded border border-gray-700 text-xs shadow-sm">
+                <div class="badge-pill inline-flex items-center gap-1.5 bg-gray-800 text-gray-100 px-2 py-1 rounded border border-gray-700 text-xs shadow-sm">
                     {{/* optional emoji markers */}}
                     {{ $txt := lower . }}
                     {{ if or (in $txt "moscow") (in $txt "моск") }}
@@ -181,7 +181,7 @@
                             {{ else if .emoji }}
                                 <span class="text-lg">{{ .emoji }}</span>
                             {{ end }}
-                            <span class="text-sm text-gray-100 whitespace-nowrap">{{ .name }}</span>
+                            <span class="text-sm light:text-black-100 dark:text-white-100 whitespace-nowrap">{{ .name }}</span>
                         </div>
                         {{ end }}
                     {{ end }}
@@ -195,7 +195,7 @@
                             {{ else if .emoji }}
                                 <span class="text-lg">{{ .emoji }}</span>
                             {{ end }}
-                            <span class="text-sm text-gray-100 whitespace-nowrap">{{ .name }}</span>
+                            <span class="text-sm light:text-black-100 dark:text-white-100 whitespace-nowrap">{{ .name }}</span>
                         </div>
                         {{ end }}
                     {{ end }}

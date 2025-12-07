@@ -57,11 +57,19 @@
         <link rel="stylesheet" href="{{ $langCss.RelPermalink }}" integrity="{{ $langCss.Data.Integrity }}" media="print" onload="this.media='all'">
         <noscript><link rel="stylesheet" href="{{ $langCss.RelPermalink }}" integrity="{{ $langCss.Data.Integrity }}"></noscript>
 
+        {{ $customCSS := resources.Get "css/custom.css" | minify | fingerprint }}
+        <link rel="stylesheet" href="{{ $customCSS.RelPermalink }}" integrity="{{ $customCSS.Data.Integrity }}">
+
         <script>
-            // Avoid FOUC on first paint
-            if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            // Avoid FOUC on first paint (default dark)
+            const _prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            const _storedTheme = localStorage.getItem('color-theme');
+            const _shouldDark = !_storedTheme ? _prefersDark : _storedTheme === 'dark';
+            if (_shouldDark) {
                 document.documentElement.classList.add('dark');
+                document.documentElement.classList.remove('light');
             } else {
+                document.documentElement.classList.add('light');
                 document.documentElement.classList.remove('dark');
             }
         </script>
@@ -318,12 +326,12 @@
                 <div class="flex items-center gap-2 md:gap-3">
                     <div class="hidden md:flex items-center gap-2 pr-3 border-r border-gray-700/70">
                         {{ with .Site.Params.telegram }}
-                        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-gray-800/80 hover:bg-blue-500/20 hover:text-blue-400 text-gray-200 flex items-center justify-center transition-colors">
+                        <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-white-800/80 hover:bg-blue-500/20 hover:text-blue-400 text-gray-200 flex items-center justify-center transition-colors">
                             <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M9.987 14.201 9.8 17.46c.361 0 .518-.155.706-.341l1.698-1.62 3.518 2.58c.645.356 1.104.17 1.278-.6l2.317-10.92.002-.002c.205-.957-.346-1.33-.983-1.095L3.63 9.885c-.946.356-.932.868-.161 1.1l4.73 1.475 10.975-6.96c.516-.35.986-.156.6.194"/></svg>
                         </a>
                         {{ end }}
                         {{ with .Site.Params.email }}
-                        <a href="mailto:{{ . }}" class="w-8 h-8 rounded-full bg-gray-800/80 hover:bg-emerald-500/20 hover:text-emerald-400 text-gray-200 flex items-center justify-center transition-colors">
+                        <a href="mailto:{{ . }}" class="w-8 h-8 rounded-full bg-white-800/80 hover:bg-emerald-500/20 hover:text-emerald-400 text-gray-200 flex items-center justify-center transition-colors">
                             <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="m4 6 6.478 4.541a2 2 0 0 0 2.285 0L19.2 6M5 19h14a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1Z"/></svg>
                         </a>
                         {{ end }}
@@ -431,4 +439,38 @@
             });
         </script>
     </body>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const toggle = document.getElementById('theme-toggle');
+            if (!toggle) return;
+            const html = document.documentElement;
+            const moon = toggle.querySelector('[data-theme-icon="moon"]');
+            const sun = toggle.querySelector('[data-theme-icon="sun"]');
+
+            const applyTheme = (mode) => {
+                if (mode === 'light') {
+                    html.classList.remove('dark');
+                    html.classList.add('light');
+                    localStorage.setItem('color-theme', 'light');
+                    moon?.classList.remove('hidden');
+                    sun?.classList.add('hidden');
+                } else {
+                    html.classList.add('dark');
+                    html.classList.remove('light');
+                    localStorage.setItem('color-theme', 'dark');
+                    moon?.classList.add('hidden');
+                    sun?.classList.remove('hidden');
+                }
+            };
+
+            const stored = localStorage.getItem('color-theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            applyTheme(stored ? stored : (prefersDark ? 'dark' : 'light'));
+
+            toggle.addEventListener('click', () => {
+                const isDark = html.classList.contains('dark');
+                applyTheme(isDark ? 'light' : 'dark');
+            });
+        });
+    </script>
 </html>

@@ -45,4 +45,19 @@
       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3v13"/>
     </svg>
   </button>
+  <button
+    id="theme-toggle"
+    class="theme-button"
+    type="button"
+    title="{{ if eq .Site.Language.Lang "ru" }}Сменить тему{{ else }}Toggle theme{{ end }}"
+    aria-label="{{ if eq .Site.Language.Lang "ru" }}Сменить тему{{ else }}Toggle theme{{ end }}"
+  >
+    <svg data-theme-icon="moon" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M21 12.79A9 9 0 0 1 11.21 3 7 7 0 1 0 21 12.79Z"/>
+    </svg>
+    <svg data-theme-icon="sun" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <circle cx="12" cy="12" r="4"></circle>
+      <path d="M12 2v2m0 16v2m10-10h-2M4 12H2m15.364-7.364-1.414 1.414M6.05 17.95l-1.414 1.414m0-13.828L6.05 6.05m12.728 12.728-1.414-1.414"/>
+    </svg>
+  </button>
 </div>
