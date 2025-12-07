@@ -1,12 +1,28 @@
 <div class="language-switcher">
-  {{ $defaultLang := (index (sort .Site.Languages "Weight" "asc") 0).Lang }}
+  {{ $currentLang := $.Site.Language.Lang }}
   {{ range .Site.Languages }}
-    {{ if ne .Lang $.Site.Language.Lang }}
-      {{ $target := "/" }}
-      {{ if ne .Lang $defaultLang }}
-        {{ $target = (printf "/%s/" .Lang) }}
+    {{ if ne .Lang $currentLang }}
+      {{ $target := "" }}
+      {{ if $.IsHome }}
+        {{ $homeTrans := index (where $.Site.Home.AllTranslations "Lang" .Lang) 0 }}
+        {{ if $homeTrans }}
+          {{ $target = $homeTrans.RelPermalink }}
+        {{ else }}
+          {{ $defaultHome := $.Site.Home }}
+          {{ $target = (printf "/%s/" .Lang) | relURL }}
+          {{ if eq .Lang $defaultHome.Lang }}
+            {{ $target = $defaultHome.RelPermalink }}
+          {{ end }}
+        {{ end }}
+      {{ else }}
+        {{ $t := index (where $.Page.Translations "Lang" .Lang) 0 }}
+        {{ if $t }}
+          {{ $target = $t.RelPermalink }}
+        {{ else }}
+          {{ $target = (printf "/%s/" .Lang) | relURL }}
+        {{ end }}
       {{ end }}
-      <a href="{{ $target | relURL }}" class="flag-link" title="{{ .LanguageName }}">
+      <a href="{{ $target }}" class="flag-link" title="{{ .LanguageName }}">
         {{ if eq .Lang "en" }}
           <span class="flag">🇺🇸</span>
         {{ else if eq .Lang "ru" }}
