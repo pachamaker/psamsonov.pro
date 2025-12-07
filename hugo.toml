@@ -5,7 +5,7 @@ title = 'Pavel Samsonov'
 relativeURLs = true
 canonifyURLs = true
 
-defaultContentLanguage = 'en'
+defaultContentLanguage = 'ru'
 defaultContentLanguageInSubdir = false
 disableDefaultLanguageRedirect = false
 disableLanguages = []
@@ -103,7 +103,7 @@ disableKinds = ["taxonomy"]
 
   [languages.en]
     languageName = 'English'
-    weight = 1
+    weight = 2
     contentDir = "content/en"
 
     [languages.en.params]
@@ -251,7 +251,7 @@ disableKinds = ["taxonomy"]
 
   [languages.ru]
     languageName = 'Russian'
-    weight = 2
+    weight = 1
     contentDir = "content/ru"
 
     [languages.ru.params]
