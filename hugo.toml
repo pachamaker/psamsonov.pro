@@ -205,6 +205,232 @@ disableKinds = ["taxonomy"]
           description = ""
           link = { url = "https://github.com/pachamaker/tg_bot_with_friends", icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" }
 
+      [[languages.en.params.base]]
+        testimonials_title = "Testimonials"
+        testimonials_subtitle = "Feedback collected during 2023–2025 performance reviews"
+        testimonials_modal_title = "All testimonials"
+        testimonials_prev_label = "Previous testimonial"
+        testimonials_next_label = "Next testimonial"
+        testimonials_hint_label = "Click to open all testimonials"
+        testimonials_close_label = "Close"
+        testimonials_close_modal_label = "Close modal"
+
+      [[languages.en.params.testimonials]]
+        quote = "Pasha took a systematic approach to analyzing the problem... It's great that we always have artifacts and recommendations we can refer back to at any time."
+        author = "Anton"
+        role = "Team Lead"
+        tag = "#SystemThinking"
+        type = "process"
+
+      [[languages.en.params.testimonials]]
+        quote = "He avoided building a 'cargo cult,' instead creating a lightweight template and minimum rules for project management. Uncertainty has decreased... finally, everything lives in one place."
+        author = "Nikita"
+        role = "Senior Engineer"
+        tag = "#ProcessEfficiency"
+        type = "process"
+
+      [[languages.en.params.testimonials]]
+        quote = "Pasha doesn't just handle operations; he actively works on process quality and team atmosphere."
+        author = "Dmitry"
+        role = "Head of Development"
+        tag = "#Quality"
+        type = "process"
+
+      [[languages.en.params.testimonials]]
+        quote = "Pasha's work is maximally transparent. He keeps the team informed about process changes. After meetings, he always documents the information—there is always an artifact."
+        author = "Vladislav"
+        role = "Engineer"
+        tag = "#Transparency"
+        type = "process"
+
+      [[languages.en.params.testimonials]]
+        quote = "Pasha arrived with a fully thought-out hypothesis and implementation framework; all I had to do was put 'peg A into hole B' and reap the benefits."
+        author = "Egor"
+        role = "Team Lead"
+        tag = "#Frameworks"
+        type = "process"
+
+      [[languages.en.params.testimonials]]
+        quote = "He introduced rotation for meeting facilitation and reduced the bus factor. He is actively working to reduce meeting volume and context switching."
+        author = "Vladislav"
+        role = "Engineer"
+        tag = "#OperationalExcellence"
+        type = "process"
+
+      [[languages.en.params.testimonials]]
+        quote = "He seamlessly migrated the unit to a new Jira project, accounting for key use cases and nuances. The current setup is more convenient than the old one used across the vertical."
+        author = "Anton"
+        role = "Team Lead"
+        tag = "#ChangeManagement"
+        type = "process"
+
+      [[languages.en.params.testimonials]]
+        quote = "Thanks to Pasha, every daily standup now starts with Sprint Goals. The team's focus has improved."
+        author = "Gleb"
+        role = "Engineer"
+        tag = "#ScrumFocus"
+        type = "process"
+      
+      [[languages.en.params.testimonials]]
+        quote = "There are no 'stupid questions' in his team—everyone can voice their opinion. He acts as a coach whenever something is unclear or new."
+        author = "Nikita"
+        role = "Senior Engineer"
+        tag = "#PsychologicalSafety"
+        type = "people"
+
+      [[languages.en.params.testimonials]]
+        quote = "Pasha identifies engineers' growth areas. He shares valuable feedback on development plans and always delivers constructive feedback during 1:1s."
+        author = "Gleb"
+        role = "Engineer"
+        tag = "#Feedback"
+        type = "people"
+
+      [[languages.en.params.testimonials]]
+        quote = "He is incredibly helpful as a mentor. As soon as I was 'ready,' he let me swim on my own. Thanks to this, I felt a greater sense of responsibility for the results."
+        author = "Ilya"
+        role = "Senior Engineer"
+        tag = "#Mentorship"
+        type = "people"
+
+      [[languages.en.params.testimonials]]
+        quote = "He actively participates in team development. He helped me get into the engineer development course. Before that, he secured a budget for external training."
+        author = "Vladislav"
+        role = "Engineer"
+        tag = "#LearningCulture"
+        type = "people"
+
+      [[languages.en.params.testimonials]]
+        quote = "He ensures the team executes most tasks independently, without his direct involvement. He delegates decision-making responsibility."
+        author = "Matvey"
+        role = "Senior Engineer"
+        tag = "#Autonomy"
+        type = "people"
+
+      [[languages.en.params.testimonials]]
+        quote = "He isn't afraid to share responsibility within the team. This motivates us and helps set ambitious goals for other engineers."
+        author = "Nikita"
+        role = "Engineer"
+        tag = "#Motivation"
+        type = "people"
+
+      [[languages.en.params.testimonials]]
+        quote = "He helped build a detailed roadmap for my development and held a series of meetings to review milestones."
+        author = "Dmitry"
+        role = "Engineer"
+        tag = "#PDP"
+        type = "people"
+      
+      [[languages.en.params.testimonials]]
+        quote = "I believe this [Time-to-Market] initiative will allow us to multiply our development speed and deliver value to our users more frequently."
+        author = "Evgeny"
+        role = "Lead Product Manager"
+        tag = "#TimeToMarket"
+        type = "product"
+
+      [[languages.en.params.testimonials]]
+        quote = "Adding a Team Lead to Discovery PBRs made it possible to groom tasks before we start solutioning, which saves time."
+        author = "Nurmukhammed"
+        role = "Product Manager"
+        tag = "#Discovery"
+        type = "product"
+
+      [[languages.en.params.testimonials]]
+        quote = "The project is complex and risky due to external dependencies. However, I believe that despite the lack of immediate outcome, the strategic decision was correct, and that is to Pasha's credit."
+        author = "Nikita"
+        role = "Senior Engineer"
+        tag = "#Strategy"
+        type = "product"
+
+      [[languages.en.params.testimonials]]
+        quote = "Pasha is an excellent specialist who manages various processes while multitasking, always ready to help and provide information promptly and structurally."
+        author = "Daria"
+        role = "Marketing Manager"
+        tag = "#Operations"
+        type = "product"
+
+      [[languages.en.params.testimonials]]
+        quote = "Pasha focuses the engineering team specifically on product goals."
+        author = "Nikita"
+        role = "Senior Engineer"
+        tag = "#ProductFocus"
+        type = "product"
+
+      [[languages.en.params.testimonials]]
+        quote = "Pasha proactively proposed two tests that weren't originally planned in Discovery. These tests proved effective and brought a systematic approach to the workstream."
+        author = "Anastasia"
+        role = "Senior Analyst"
+        tag = "#Proactivity"
+        type = "product"
+
+      [[languages.en.params.testimonials]]
+        quote = "We successfully launched the marketing special project with 'Moscow Through the Engineer's Eyes' on time and in the agreed format. It was my first time working so closely with engineering, and it was a successful experience."
+        author = "Oksana"
+        role = "Senior Marketing Manager"
+        tag = "#CrossFuncDelivery"
+        type = "product"
+
+      [[languages.en.params.testimonials]]
+        quote = "The icebreaker proposed by Pasha helped grow the target metric for layout requests. And considering its simple implementation, the idea is 🔥."
+        author = "Vladislav"
+        role = "Engineer"
+        tag = "#IdeaGeneration"
+        type = "product"
+      
+      [[languages.en.params.testimonials]]
+        quote = "I genuinely envy your calmness and level-headedness in moments when plans crumble and things go wrong."
+        author = "Victor"
+        role = "Senior Designer"
+        tag = "#CalmLeadership"
+        type = "reliability"
+
+      [[languages.en.params.testimonials]]
+        quote = "He won't leave you in trouble; he helps and explains. Even if he can't solve the problem himself, he always finds a way—reaching out to other teams or finding resources."
+        author = "Ilya"
+        role = "Senior Engineer"
+        tag = "#Support"
+        type = "reliability"
+
+      [[languages.en.params.testimonials]]
+        quote = "Pasha is an excellent and reliable leader who creates and maintains a healthy team atmosphere. The team grows noticeably under his leadership."
+        author = "Anastasia"
+        role = "Senior Analyst"
+        tag = "#TeamHealth"
+        type = "reliability"
+
+      [[languages.en.params.testimonials]]
+        quote = "Pasha always expresses his opinion concisely and confidently; he doesn't waste words. You can come to him not only for management advice but also for QA expertise."
+        author = "Alexey"
+        role = "Team Lead"
+        tag = "#Expertise"
+        type = "reliability"
+
+      [[languages.en.params.testimonials]]
+        quote = "Easy, simple, and laid-back. If he facilitates a meeting, he always gets to the core of the matter and helps others do the same."
+        author = "Vladislav"
+        role = "Engineer"
+        tag = "#Facilitation"
+        type = "reliability"
+
+      [[languages.en.params.testimonials]]
+        quote = "Interacting with Pasha has always been simple and productive. It's clear he plays for the team—not just his own zone, but the entire unit."
+        author = "Nurmukhammed"
+        role = "Product Manager"
+        tag = "#Collaboration"
+        type = "reliability"
+
+      [[languages.en.params.testimonials]]
+        quote = "Pavel strictly monitors the team's execution of tasks, stopping potential scope creep after estimation."
+        author = "Dmitry"
+        role = "Engineer"
+        tag = "#Discipline"
+        type = "reliability"
+
+      [[languages.en.params.testimonials]]
+        quote = "It is evident that Pasha tries hard and roots for the team and projects with all his heart. His proposed ideas and solutions genuinely solve team pain points."
+        author = "Evgeny"
+        role = "Engineer"
+        tag = "#Empathy"
+        type = "reliability"
 
       [[languages.en.params.experience]]
         company = "Avito"
@@ -335,6 +561,233 @@ disableKinds = ["taxonomy"]
           subtitle = "psamsonov.pro – сайт-визитка"
           description = ""
           link = { url = "https://github.com/pachamaker/psamsonov.pro", icon_url = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" }
+
+      [[languages.ru.params.base]]
+        testimonials_title = "Что говорят коллеги"
+        testimonials_subtitle = "Отзывы за 2023–2025, собранные по итогам performance reviews"
+        testimonials_modal_title = "Все отзывы"
+        testimonials_prev_label = "Предыдущий отзыв"
+        testimonials_next_label = "Следующий отзыв"
+        testimonials_hint_label = "Нажмите, чтобы открыть все"
+        testimonials_close_label = "Закрыть"
+        testimonials_close_modal_label = "Закрыть окно"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Паша системно подошел к анализу проблемы... Круто, что всегда есть артефакты и рекомендации, к которым можно вернуться в любой момент."
+        author = "Антон"
+        role = "Team Lead"
+        tag = "#SystemThinking"
+        type = "process"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Не стал строить карго-культ, а сделал минимум правил и легковесный шаблон для управления проектом. Уменьшилась неопределённость... наконец всё оседает в одном месте."
+        author = "Никита"
+        role = "Senior Engineer"
+        tag = "#ProcessEfficiency"
+        type = "process"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Паша не просто держит операционку, но и активно работает с качеством процессов, командной атмосферой."
+        author = "Дмитрий"
+        role = "Head of Development"
+        tag = "#Quality"
+        type = "process"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Работа Паши максимально прозрачна. Информирует команду о изменениях в процессах. После встреч всегда фиксирует полученную информацию, всегда есть артефакт."
+        author = "Владислав"
+        role = "Engineer"
+        tag = "#Transparency"
+        type = "process"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Паша пришел с максимально продуманной гипотезой и фреймворком для ее реализации, мне осталось вставить деталь А в отверстие Б и получить профиты."
+        author = "Егор"
+        role = "Team Lead"
+        tag = "#Frameworks"
+        type = "process"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Ввел ротации при ведении командных встреч, уменьшил бас-фактор. Ведет работу по уменьшению количества встреч и переключений контекста."
+        author = "Владислав"
+        role = "Engineer"
+        tag = "#OperationalExcellence"
+        type = "process"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Бесшовно перевел юнит на новый проект в Jira, учел основные кейсы и нюансы. Текущий проект стал удобнее, чем старый на всю вертикаль."
+        author = "Антон"
+        role = "Team Lead"
+        tag = "#ChangeManagement"
+        type = "process"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Благодаря Паше каждый дейли в команде начинается в первую очередь с целей спринта. В команде улучшился фокус."
+        author = "Глеб"
+        role = "Engineer"
+        tag = "#ScrumFocus"
+        type = "process"
+      
+      [[languages.ru.params.testimonials]]
+        quote = "В его команде нет глупых вопросов — каждый может высказать своё мнение. Выступает коучем, где непонятно и что-то новое."
+        author = "Никита"
+        role = "Senior Engineer"
+        tag = "#PsychologicalSafety"
+        type = "people"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Паша видит зоны роста инженеров. Делится ценным фидбеком по плану развития. Всегда доносит конструктивную обратную связь на 1-1."
+        author = "Глеб"
+        role = "Engineer"
+        tag = "#Feedback"
+        type = "people"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Очень помогает в обучении в роли наставника. Как только я стал 'готов', он отпустил меня в свободное плавание. Благодаря этому почувствовал большую ответственность за результат."
+        author = "Илья"
+        role = "Senior Engineer"
+        tag = "#Mentorship"
+        type = "people"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Активно участвует в развитии команды. Мне помог стать участником курса развития инженеров. До этого помог получить бюджет для прохождения внешнего обучения."
+        author = "Владислав"
+        role = "Engineer"
+        tag = "#LearningCulture"
+        type = "people"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Делает так, чтобы команда выполняла большую часть задач самостоятельно, без его непосредственного участия. Делегирует ответственность за принятие решений."
+        author = "Матвей"
+        role = "Senior Engineer"
+        tag = "#Autonomy"
+        type = "people"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Не боится делиться ответсвенностью в команде. Это мотивирует и помогает ставить амбициозные цели перед другими инженерами."
+        author = "Никита"
+        role = "Engineer"
+        tag = "#Motivation"
+        type = "people"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Помог построить подробный роадмап моего развития и провел ряд встреч для проверки майлстоунов."
+        author = "Дмитрий"
+        role = "Engineer"
+        tag = "#PDP"
+        type = "people"
+      
+      [[languages.ru.params.testimonials]]
+        quote = "Считаю, что данная инициатива [Time-to-Market] позволит нам кратно увеличить скорость разработки и чаще доносить ценность для наших пользователей."
+        author = "Евгений"
+        role = "Lead Product Manager"
+        tag = "#TimeToMarket"
+        type = "product"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Благодаря добавлению тимлида на Дискавери PBR появилась возможность грумить задачи до того как мы приступим к продумыванию решений, что позволяет экономить время."
+        author = "Нурмухаммед"
+        role = "Product Manager"
+        tag = "#Discovery"
+        type = "product"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Проект сложный, потому что есть внешняя зависимость и от этого рисковый. Но я считаю, что несмотря на отсутствие outcome — стратегически принято верное решение, и это заслуга Паши."
+        author = "Никита"
+        role = "Senior Engineer"
+        tag = "#Strategy"
+        type = "product"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Паша отличный специалист, управляющий различными процессами в режиме многозадачности, всегда готовый помочь и предоставить информацию оперативно и структурно."
+        author = "Дарья"
+        role = "Marketing Manager"
+        tag = "#Operations"
+        type = "product"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Паша фокусирует команду разработки именно на продуктовых целях."
+        author = "Никита"
+        role = "Senior Engineer"
+        tag = "#ProductFocus"
+        type = "product"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Паша проактивно предложил два теста, которые изначально не были предусмотрены дискавери. Эти тесты оказались эффективными и внесли системность в проработку стрима."
+        author = "Анастасия"
+        role = "Senior Analyst"
+        tag = "#Proactivity"
+        type = "product"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Мы смогли запустить спецпроект маркетинга с Москва Глазами Инженера в оговоренных формате и сроках. Я впервые так плотно работала с командой разработки и этот опыт был успешным."
+        author = "Оксана"
+        role = "Senior Marketing Manager"
+        tag = "#CrossFuncDelivery"
+        type = "product"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Предложенный Пашей icebreaker помог вырастить целевую метрику по запросу планировок. А если учесть ее простую реализацию, то это идея 🔥"
+        author = "Владислав"
+        role = "Engineer"
+        tag = "#IdeaGeneration"
+        type = "product"
+      
+      [[languages.ru.params.testimonials]]
+        quote = "Я по-доброму завидую твоему спокойствию и рассудительности в моменты, когда планы рушатся и что-то идет не так."
+        author = "Виктор"
+        role = "Senior Designer"
+        tag = "#CalmLeadership"
+        type = "reliability"
+
+      [[languages.ru.params.testimonials]]
+        quote = "В беде не оставит, поможет и пояснит. Всегда, даже если не может сам решить проблему, найдет пути решения, сходит в смежные команды, найдет ресурс."
+        author = "Илья"
+        role = "Senior Engineer"
+        tag = "#Support"
+        type = "reliability"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Паша отличный и надёжный руководитель, который создает и поддерживает здоровую атмосферу в команде. Под его руководством команда заметно растёт."
+        author = "Анастасия"
+        role = "Senior Analyst"
+        tag = "#TeamHealth"
+        type = "reliability"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Паша высказывает свое мнение всегда ёмко и уверенно, не бросает слов на ветер. К нему можно прийти не только насчёт менеджерского совета, но и для экспертизы в QA."
+        author = "Алексей"
+        role = "Team Lead"
+        tag = "#Expertise"
+        type = "reliability"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Легко, просто, непринужденно. Если фасилитирует встречу, всегда докопается до сути и помогает делать то же самое другим."
+        author = "Владислав"
+        role = "Engineer"
+        tag = "#Facilitation"
+        type = "reliability"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Взаимодействие с Пашей всегда было простым и продуктивным. Видно, что он играет на команду не только своей зоны, но и всего юнита."
+        author = "Нурмухаммед"
+        role = "Product Manager"
+        tag = "#Collaboration"
+        type = "reliability"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Павел строго контролирует выполнение командой поставленных задач, останавливая потенциальные увеличение требований после оценки."
+        author = "Дмитрий"
+        role = "Engineer"
+        tag = "#Discipline"
+        type = "reliability"
+
+      [[languages.ru.params.testimonials]]
+        quote = "Заметно, что Павел старается и всей душой болеет за команду и проекты. Предложенные идеи и решения действительно решают некоторые командные боли."
+        author = "Евгений"
+        role = "Engineer"
+        tag = "#Empathy"
+        type = "reliability"
         
         [[languages.ru.params.projects_sections.items]]
           subtitle = "AI бот для Telegram-группы"
