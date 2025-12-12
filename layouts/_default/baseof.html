@@ -305,7 +305,7 @@
         <div id="floating-island" class="floating-island">
             <div class="floating-shell px-2.5 py-2 md:px-6 md:py-3 flex items-center justify-between gap-3 md:gap-4">
                 <div class="flex items-center gap-2 md:gap-4 pl-2 md:pl-0">
-                    <div class="hidden sm:flex w-9 h-9 md:w-10 md:h-10 rounded-full bg-blue-700/20 border border-gray-700 text-blue-200 font-semibold text-sm items-center justify-center uppercase">
+                    <div class="floating-initials hidden sm:flex w-9 h-9 md:w-10 md:h-10 rounded-full bg-blue-700/20 border border-gray-700 font-semibold text-sm items-center justify-center uppercase">
                         {{ $parts := split .Site.Params.name " " }}
                         {{ $i1 := cond (ge (len $parts) 1) (substr (index $parts 0) 0 1) "" }}
                         {{ $i2 := cond (ge (len $parts) 2) (substr (index $parts 1) 0 1) "" }}

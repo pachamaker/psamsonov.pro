@@ -76,6 +76,16 @@ html.light .badge-pill {
   height: 16px;
 }
 
+/* Testimonials modal overlay blur */
+.testimonial-modal-overlay {
+  background: rgba(18, 18, 18, 0.92);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+html.light .testimonial-modal-overlay {
+  background: rgba(247, 248, 251, 0.92);
+}
+
 /* Tighter headings for a more compact layout */
 h2,
 .text-2xl {
@@ -246,6 +256,20 @@ html.light .floating-shell a {
 }
 html.light .floating-shell .floating-cta {
   color: #ffffff !important;
+}
+
+.floating-initials {
+  color: #bfdbfe;
+}
+html.light .floating-initials {
+  color: #1f3a8a;
+}
+
+.testimonial-modal-open .floating-shell {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
 }
 
 .text-black-100 {
