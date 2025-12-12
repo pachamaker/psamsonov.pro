@@ -1,0 +1,91 @@
+.testimonial-modal-overlay {
+  background: rgba(18, 18, 18, 0.92);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.testimonial-surface {
+  border-radius: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: radial-gradient(circle at 20% 0%, rgba(59, 130, 246, 0.08), transparent 55%), rgba(12, 13, 17, 0.92);
+  padding: 1.4rem;
+  transition: background 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+@media (min-width: 768px) {
+  .testimonial-surface {
+    padding: 2rem;
+  }
+}
+
+.testimonial-shell {
+  border-radius: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(10, 11, 16, 0.85);
+  padding: 1rem;
+  transition: background 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.testimonial-glass {
+  background: rgba(24, 24, 28, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(18px);
+  transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-tag-process {
+  color: #60a5fa;
+  background: rgba(59, 130, 246, 0.12);
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+.testimonial-tag-people {
+  color: #c084fc;
+  background: rgba(168, 85, 247, 0.12);
+  border-color: rgba(168, 85, 247, 0.35);
+}
+
+.testimonial-tag-product {
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.12);
+  border-color: rgba(16, 185, 129, 0.35);
+}
+
+.testimonial-tag-reliability {
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.12);
+  border-color: rgba(245, 158, 11, 0.35);
+}
+
+.testimonial-modal-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.testimonial-modal-scroll::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+.testimonial-modal-scroll::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+@keyframes testimonialFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-testimonial-fade {
+  animation: testimonialFadeIn 0.35s ease;
+}
+
+.testimonial-hint {
+  transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}

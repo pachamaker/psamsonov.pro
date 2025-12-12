@@ -1,0 +1,18 @@
+@media print {
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .language-switcher,
+  header,
+  .pdf-button,
+  .share-button {
+    display: none !important;
+  }
+  body {
+    background: #121212;
+  }
+  main {
+    padding: 0;
+  }
+}

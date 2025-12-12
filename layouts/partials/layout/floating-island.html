@@ -1,0 +1,44 @@
+<div id="floating-island" class="floating-island">
+    {{ $profile := partial "context/profile.html" . }}
+    <div class="floating-shell px-2.5 py-2 md:px-6 md:py-3 flex items-center justify-between gap-3 md:gap-4">
+        <div class="flex items-center gap-2 md:gap-4 pl-2 md:pl-0">
+            <div class="floating-initials hidden sm:flex w-9 h-9 md:w-10 md:h-10 rounded-full bg-blue-700/20 border border-gray-700 font-semibold text-sm items-center justify-center uppercase">
+                {{ $profile.initials }}
+            </div>
+            <div class="flex flex-col w-full">
+                <span class="text-white font-semibold text-sm md:text-base leading-tight">{{ $profile.name }}</span>
+                <div class="flex flex-col gap-1 md:flex-row md:items-start md:justify-between md:gap-3">
+                    <div class="flex items-center gap-1.5 text-xs text-gray-300 font-medium md:flex-1 min-w-0 pr-4 whitespace-normal leading-tight">
+                        <span class="md:hidden">EM</span>
+                        <span class="hidden md:inline">{{ $profile.descriptionFirstLine }}</span>
+                        <span class="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse md:hidden"></span>
+                    </div>
+                    <div class="floating-status hidden md:flex items-center gap-1.5 text-green-400 text-[10px] uppercase font-bold tracking-wide whitespace-nowrap flex-shrink-0 self-start">
+                        <span class="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse"></span>
+                        <span>{{ if eq .Site.Language.Lang "ru" }}Открыт к предложениям{{ else }}Open to offers{{ end }}</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="flex items-center gap-2 md:gap-3">
+            <div class="hidden md:flex items-center gap-2 pr-3 border-r border-gray-700/70">
+                {{ range $profile.socialLinks }}
+                    {{- $link := . -}}
+                    {{ if or (eq $link.name "telegram") (eq $link.name "email") }}
+                    {{ $linkClass := cond (eq $link.name "telegram") "w-8 h-8 rounded-full bg-white-800/80 hover:bg-blue-500/20 hover:text-blue-400 text-gray-200 flex items-center justify-center transition-colors" "w-8 h-8 rounded-full bg-white-800/80 hover:bg-emerald-500/20 hover:text-emerald-400 text-gray-200 flex items-center justify-center transition-colors" }}
+                    <a href="{{ $link.href }}" class="{{ $linkClass }}" target="_blank" rel="noopener noreferrer" aria-label="{{ $link.name }}">
+                        {{ partial "components/social-icon.html" (dict "name" $link.name) }}
+                    </a>
+                    {{ end }}
+                {{ end }}
+            </div>
+            {{ $ctaText := cond (eq .Site.Language.Lang "ru") "Связаться" "Contact me" }}
+            {{ with .Site.Params.email }}
+            <a href="mailto:{{ . }}" class="floating-cta h-10 md:h-10 px-4 md:px-5 text-sm font-semibold">
+                <span>{{ $ctaText }}</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M5 12h14m0 0-5-5m5 5-5 5"/></svg>
+            </a>
+            {{ end }}
+        </div>
+    </div>
+</div>

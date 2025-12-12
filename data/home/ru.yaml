@@ -1,0 +1,345 @@
+description: |-
+  Engineering Manager. Превращаю хаос в предсказуемый Delivery.
+  Строю автономные команды, где инженеры растут, процессы работают на бизнес, а не наоборот.
+description_bullets:
+  - "10+ лет в IT, 5 лет в управлении разработкой;"
+  - "Управлял кросс-функциональными командами (8-15 человек: Backend, Mobile, Web, QA);"
+  - "BigTech опыт: строил процессы и продукты в PropTech и E-commerce (Avito)."
+badges:
+  - Москва
+  - Удаленно / Гибрид
+  - МТУСИ '13 (Инженер‑программист)
+location: Москва, Россия
+skills:
+  hard:
+    - name: Python
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg
+    - name: Go
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg
+    - name: PHP
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg
+    - name: JavaScript
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg
+    - name: ReactJS
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg
+    - name: CI/CD
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg
+    - name: PostgreSQL
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg
+    - name: Redis
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg
+    - name: SQL
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg
+    - name: Docker
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg
+    - name: Kubernetes
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg
+    - name: Linux
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg
+    - name: Git
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg
+    - name: Grafana
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg
+    - name: Jira
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg
+    - name: System Design
+      emoji: "🧩"
+    - name: Microservices
+      emoji: "🔹"
+  soft:
+    - name: Performance Review
+      emoji: "🆙"
+    - name: PDP
+      emoji: "🧑🏻‍🏫"
+    - name: 1:1
+      emoji: "🤝🏻"
+    - name: Capacity Planning
+      emoji: "⚖️"
+    - name: Agile/Scrum/Kanban
+      emoji: "🔄"
+    - name: OKR
+      emoji: "🎯"
+    - name: DORA
+      emoji: "📊"
+    - name: Time-to-Market
+      emoji: "⏱️"
+usefulness_cases:
+  - title: Team Building & Culture
+    summary: Построение автономных команд
+    solution: |-
+      Сформировал с нуля 3 кросс-функциональные команды для запуска новых продуктовых стримов (найм, онбординг, процессы).
+    result: Команды выведены на автономную работу; 2 команды успешно переданы под управление новым Team Lead’ам.
+    icon: "🚀"
+  - title: People Management
+    summary: Вырастил 7 Senior-инженеров и 2 Tech Lead’ов.
+    solution: |-
+      Внедрил PDP, синхронизированные с бизнес-целями, и делегировал ответственность через роль Feature Lead.
+    result: Вырастил 7 Senior-инженеров и 2 Tech Lead’ов внутри команды. Полная автономность команды без микроменеджмента.
+    icon: "👥"
+  - title: Delivery & Processes
+    summary: Оптимизация Discovery & Delivery (Time-to-Market)
+    solution: |-
+      Реализовал Shift-left подход: вовлек инженеров в Discovery и груминг, внедрил метрики TTM.
+    result: Сократил разрыв между идеей и релизом, практика масштабирована на соседние команды юнита.
+    icon: "🛠"
+  - title: Project Management
+    summary: Редизайн и персонализация главной Авито Недвижимости (Web/iOS/Android)
+    solution: |-
+      Управлял техническим roadmap'ом масштабного обновления для миллионов пользователей.
+    result: Релиз в срок на всех платформах.
+    icon: "🚀"
+  - title: Legacy & Migration
+    summary: Закрытие платформы Domofond.ru
+    solution: |-
+      Спланировал бесшовную миграцию трафика и данных, учитывая SEO, маркетинговые и юридические аспекты.
+    result: Проект закрыт вовремя. Обеспечил переток +40K DAU и +1% Buyers на основную платформу. 100% ресурсов команды перенаправлены на задачи роста.
+    icon: "📉"
+  - title: Reliability & SRE
+    summary: Повышение надежности (Operational Excellence)
+    solution: |-
+      Формализовал процесс дежурств 24×7 с участием всех инженеров кластера.
+    result: Выстроил процессный фундамент, необходимый для обеспечения стабильности кластера на уровне 99.9
+    icon: "🛡️"
+projects_sections:
+  - title: Оптимизировал процессы разработки
+    items:
+      - subtitle: Сократил time-to-release с 10 до 3 дней
+        description: Разобрал узкие места и перестроил пайплайн доставки.
+      - subtitle: Построил работу распределенной кросс-функциональной команды
+        description: Синхронизировал discovery/delivery и on-call с чёткими зонами ответственности.
+  - title: Пет-проекты
+    items:
+      - subtitle: psamsonov.pro – сайт-визитка
+        description: ""
+        link:
+          url: https://github.com/pachamaker/psamsonov.pro
+          icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg
+      - subtitle: AI бот для Telegram-группы
+        description: ""
+        link:
+          url: https://github.com/pachamaker/tg_bot_with_friends
+          icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg
+experience:
+  - company: Avito
+    role: Руководитель команды разработки
+    period: Июль 2020 - н.в.
+    logo: /images/avito.svg
+    achievements: []
+    responsibilities_sections:
+      - title: Руководство людьми
+        items:
+          - нанимал и онбордил инженеров, 1:1, performance review, работа с ИПР/PDP.
+      - title: Руководство командами
+        items:
+          - управлял кросс-функциональной командой (BE, FE, iOS, Android, QA);
+          - собрал и передал 2 продуктовые команды новым лидерам;
+          - внедрил делегирование ключевых зон ответственности.
+      - title: Целеполагание
+        items:
+          - формировал и реализовывал годовые и квартальные цели, синхронизированные с roadmap и метриками юнита;
+          - фокус через OKR и цели на спринт.
+      - title: Управление процессами
+        items:
+          - улучшение взаимодействия Discovery и Delivery с фокусом на сквозную поставку ценности и измерение time to market;
+          - ретроспективы сложных проектов с адаптацией процессов;
+          - внедрение шаблонов и подходов к управлению проектами.
+      - title: Бизнес-экспертиза
+        items:
+          - достижение целей по ключевым метрикам.
+      - title: Техническая экспертиза
+        items:
+          - ex Senior QA;
+          - читаю/чиню код, пишу скрипты и автоматизацию;
+          - ориентируюсь в логах, мониторинге, CI/CD;
+          - участвую в техобсуждениях и принимаю решения.
+  - company: Avito
+    role: QA/SDET
+    period: Сентябрь 2018 - Июнь 2020
+    logo: /images/avito.svg
+    description: |-
+      Domofond (QA Automation & Release Lead): Выстроил экосистему качества, работая с разным стеком (Kotlin, JS, Python, Go, PHP) и покрывая автотестами все уровни пирамиды.
+      Взял на себя владение инфраструктурой CI/CD и роль релиз-менеджера Android-приложения, обеспечив предсказуемость поставок в Google Play и прозрачность процессов QA для продуктовой команды.
+  - company: Busfor
+    role: Lead QA Engineer
+    period: Май 2017 - Сентябрь 2018
+    logo: /images/busfor.svg
+    description: |-
+      Придя первым QA в компанию, выстроил процессы качества и непрерывных релизов, совмещал ручное тестирование и автоматизацию, был релиз‑инженером и QA Lead, что позволило работать вместе с CTO и напрямую влиять на команду разработки.
+  - company: Lamoda Group
+    role: Senior QA Engineer
+    period: Август 2015 - Май 2017
+    logo: /images/lamoda.svg
+    description: |-
+      Развил компетенции в python, писал автотесты на web и API, погрузился в инфраструктурную часть и CI/CD. Работал в продуктовой команде над сайтом и мобильным приложением.
+  - company: Wikimart
+    role: QA Automation Engineer
+    period: Февраль 2014 - Август 2015
+    logo: /images/wikimart.svg
+    description: |-
+      Начал карьеру в роли QA Automation Engineer: писал автотесты, разбирался с кодом и фреймворками на разных языках, осваивал CI/CD и процессы релиза — эти знания стали фундаментом для дальнейшего роста.
+testimonials:
+  meta:
+    title: Что говорят коллеги
+    subtitle: "Отзывы за 2023–2025, собранные по итогам performance reviews"
+    modal_title: Все отзывы
+    prev_label: Предыдущий отзыв
+    next_label: Следующий отзыв
+    hint_label: Нажмите, чтобы открыть все
+    close_label: Закрыть
+    close_modal_label: Закрыть окно
+  items:
+    - quote: "Паша системно подошел к анализу проблемы... Круто, что всегда есть артефакты и рекомендации, к которым можно вернуться в любой момент."
+      author: Антон
+      role: Team Lead
+      tag: "#SystemThinking"
+      type: process
+    - quote: "Не стал строить карго-культ, а сделал минимум правил и легковесный шаблон для управления проектом. Уменьшилась неопределённость... наконец всё оседает в одном месте."
+      author: Никита
+      role: Senior Engineer
+      tag: "#ProcessEfficiency"
+      type: process
+    - quote: "Паша не просто держит операционку, но и активно работает с качеством процессов, командной атмосферой."
+      author: Дмитрий
+      role: Head of Development
+      tag: "#Quality"
+      type: process
+    - quote: "Работа Паши максимально прозрачна. Информирует команду о изменениях в процессах. После встреч всегда фиксирует полученную информацию, всегда есть артефакт."
+      author: Владислав
+      role: Engineer
+      tag: "#Transparency"
+      type: process
+    - quote: "Паша пришел с максимально продуманной гипотезой и фреймворком для ее реализации, мне осталось вставить деталь А в отверстие Б и получить профиты."
+      author: Егор
+      role: Team Lead
+      tag: "#Frameworks"
+      type: process
+    - quote: "Ввел ротации при ведении командных встреч, уменьшил бас-фактор. Ведет работу по уменьшению количества встреч и переключений контекста."
+      author: Владислав
+      role: Engineer
+      tag: "#OperationalExcellence"
+      type: process
+    - quote: "Бесшовно перевел юнит на новый проект в Jira, учел основные кейсы и нюансы. Текущий проект стал удобнее, чем старый на всю вертикаль."
+      author: Антон
+      role: Team Lead
+      tag: "#ChangeManagement"
+      type: process
+    - quote: "Благодаря Паше каждый дейли в команде начинается в первую очередь с целей спринта. В команде улучшился фокус."
+      author: Глеб
+      role: Engineer
+      tag: "#ScrumFocus"
+      type: process
+    - quote: "В его команде нет глупых вопросов — каждый может высказать своё мнение. Выступает коучем, где непонятно и что-то новое."
+      author: Никита
+      role: Senior Engineer
+      tag: "#PsychologicalSafety"
+      type: people
+    - quote: "Паша видит зоны роста инженеров. Делится ценным фидбеком по плану развития. Всегда доносит конструктивную обратную связь на 1-1."
+      author: Глеб
+      role: Engineer
+      tag: "#Feedback"
+      type: people
+    - quote: "Очень помогает в обучении в роли наставника. Как только я стал 'готов', он отпустил меня в свободное плавание. Благодаря этому почувствовал большую ответственность за результат."
+      author: Илья
+      role: Senior Engineer
+      tag: "#Mentorship"
+      type: people
+    - quote: "Активно участвует в развитии команды. Мне помог стать участником курса развития инженеров. До этого помог получить бюджет для прохождения внешнего обучения."
+      author: Владислав
+      role: Engineer
+      tag: "#LearningCulture"
+      type: people
+    - quote: "Делает так, чтобы команда выполняла большую часть задач самостоятельно, без его непосредственного участия. Делегирует ответственность за принятие решений."
+      author: Матвей
+      role: Senior Engineer
+      tag: "#Autonomy"
+      type: people
+    - quote: "Не боится делиться ответственностью в команде. Это мотивирует и помогает ставить амбициозные цели перед другими инженерами."
+      author: Никита
+      role: Engineer
+      tag: "#Motivation"
+      type: people
+    - quote: "Помог построить подробный роадмап моего развития и провел ряд встреч для проверки майлстоунов."
+      author: Дмитрий
+      role: Engineer
+      tag: "#PDP"
+      type: people
+    - quote: "Считаю, что данная инициатива [Time-to-Market] позволит нам кратно увеличить скорость разработки и чаще доносить ценность для наших пользователей."
+      author: Евгений
+      role: Lead Product Manager
+      tag: "#TimeToMarket"
+      type: product
+    - quote: "Благодаря добавлению тимлида на Дискавери PBR появилась возможность грумить задачи до того как мы приступим к продумыванию решений, что позволяет экономить время."
+      author: Нурмухаммед
+      role: Product Manager
+      tag: "#Discovery"
+      type: product
+    - quote: "Проект сложный, потому что есть внешняя зависимость и от этого рисковый. Но я считаю, что несмотря на отсутствие outcome — стратегически принято верное решение, и это заслуга Паши."
+      author: Никита
+      role: Senior Engineer
+      tag: "#Strategy"
+      type: product
+    - quote: "Паша отличный специалист, управляющий различными процессами в режиме многозадачности, всегда готовый помочь и предоставить информацию оперативно и структурно."
+      author: Дарья
+      role: Marketing Manager
+      tag: "#Operations"
+      type: product
+    - quote: "Паша фокусирует команду разработки именно на продуктовых целях."
+      author: Никита
+      role: Senior Engineer
+      tag: "#ProductFocus"
+      type: product
+    - quote: "Паша проактивно предложил два теста, которые изначально не были предусмотрены дискавери. Эти тесты оказались эффективными и внесли системность в проработку стрима."
+      author: Анастасия
+      role: Senior Analyst
+      tag: "#Proactivity"
+      type: product
+    - quote: "Мы смогли запустить спецпроект маркетинга с Москва Глазами Инженера в оговоренных формате и сроках. Я впервые так плотно работала с командой разработки и этот опыт был успешным."
+      author: Оксана
+      role: Senior Marketing Manager
+      tag: "#CrossFuncDelivery"
+      type: product
+    - quote: "Предложенный Пашей icebreaker помог вырастить целевую метрику по запросу планировок. А если учесть ее простую реализацию, то это идея 🔥"
+      author: Владислав
+      role: Engineer
+      tag: "#IdeaGeneration"
+      type: product
+    - quote: "Я по-доброму завидую твоему спокойствию и рассудительности в моменты, когда планы рушатся и что-то идет не так."
+      author: Виктор
+      role: Senior Designer
+      tag: "#CalmLeadership"
+      type: reliability
+    - quote: "В беде не оставит, поможет и пояснит. Всегда, даже если не может сам решить проблему, найдет пути решения, сходит в смежные команды, найдет ресурс."
+      author: Илья
+      role: Senior Engineer
+      tag: "#Support"
+      type: reliability
+    - quote: "Паша отличный и надёжный руководитель, который создает и поддерживает здоровую атмосферу в команде. Под его руководством команда заметно растёт."
+      author: Анастасия
+      role: Senior Analyst
+      tag: "#TeamHealth"
+      type: reliability
+    - quote: "Паша высказывает свое мнение всегда ёмко и уверенно, не бросает слов на ветер. К нему можно прийти не только насчёт менеджерского совета, но и для экспертизы в QA."
+      author: Алексей
+      role: Team Lead
+      tag: "#Expertise"
+      type: reliability
+    - quote: "Легко, просто, непринужденно. Если фасилитирует встречу, всегда докопается до сути и помогает делать то же самое другим."
+      author: Владислав
+      role: Engineer
+      tag: "#Facilitation"
+      type: reliability
+    - quote: "Взаимодействие с Пашей всегда было простым и продуктивным. Видно, что он играет на команду не только своей зоны, но и всего юнита."
+      author: Нурмухаммед
+      role: Product Manager
+      tag: "#Collaboration"
+      type: reliability
+    - quote: "Павел строго контролирует выполнение командой поставленных задач, останавливая потенциальные увеличение требований после оценки."
+      author: Дмитрий
+      role: Engineer
+      tag: "#Discipline"
+      type: reliability
+    - quote: "Заметно, что Павел старается и всей душой болеет за команду и проекты. Предложенные идеи и решения действительно решают некоторые командные боли."
+      author: Евгений
+      role: Engineer
+      tag: "#Empathy"
+      type: reliability

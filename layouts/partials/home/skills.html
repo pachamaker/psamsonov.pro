@@ -1,0 +1,43 @@
+{{ $homeData := partial "context/home-data.html" . }}
+{{ with .Site.Params.skills_title }}
+<section class="space-y-4">
+    <div class="space-y-1">
+        <h2 class="text-xl font-semibold text-white">{{ . }}</h2>
+        {{ with $.Site.Params.skills_subtitle }}
+        <p class="text-sm text-gray-400">{{ . }}</p>
+        {{ end }}
+    </div>
+    <div class="bg-[#181818] border border-gray-800 rounded-2xl p-6 space-y-4 overflow-hidden">
+        <div class="skills-mask space-y-3">
+            <div class="flex w-max gap-3 animate-marquee hover:[animation-play-state:paused]">
+                {{ range seq 2 }}
+                    {{ range $homeData.skills.hard }}
+                    <div class="skill-pill px-4 py-2 rounded-lg flex items-center gap-2 select-none">
+                        {{ if .icon_url }}
+                            <img src="{{ .icon_url }}" alt="{{ .name }}" class="w-6 h-6 object-contain" loading="lazy" width="24" height="24">
+                        {{ else if .emoji }}
+                            <span class="text-lg">{{ .emoji }}</span>
+                        {{ end }}
+                        <span class="text-sm light:text-black-100 dark:text-white-100 whitespace-nowrap">{{ .name }}</span>
+                    </div>
+                    {{ end }}
+                {{ end }}
+            </div>
+            <div class="flex w-max gap-3 animate-marquee-reverse hover:[animation-play-state:paused]">
+                {{ range seq 2 }}
+                    {{ range $homeData.skills.soft }}
+                    <div class="skill-pill px-4 py-2 rounded-lg flex items-center gap-2 select-none">
+                        {{ if .icon_url }}
+                            <img src="{{ .icon_url }}" alt="{{ .name }}" class="w-6 h-6 object-contain" loading="lazy" width="24" height="24">
+                        {{ else if .emoji }}
+                            <span class="text-lg">{{ .emoji }}</span>
+                        {{ end }}
+                        <span class="text-sm light:text-black-100 dark:text-white-100 whitespace-nowrap">{{ .name }}</span>
+                    </div>
+                    {{ end }}
+                {{ end }}
+            </div>
+        </div>
+    </div>
+</section>
+{{ end }}

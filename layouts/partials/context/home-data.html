@@ -1,0 +1,4 @@
+{{- $lang := .Site.Language.Lang -}}
+{{- $homeData := index .Site.Data.home $lang -}}
+{{- if not $homeData }}{{ $homeData = dict }}{{ end -}}
+{{- return $homeData -}}

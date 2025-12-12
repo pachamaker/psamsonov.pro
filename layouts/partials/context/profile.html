@@ -1,0 +1,34 @@
+{{- $homeData := partial "context/home-data.html" . -}}
+{{- $name := default "" .Site.Params.name -}}
+{{- $parts := split $name " " -}}
+{{- $i1 := cond (ge (len $parts) 1) (substr (index $parts 0) 0 1) "" -}}
+{{- $i2 := cond (ge (len $parts) 2) (substr (index $parts 1) 0 1) "" -}}
+{{- $initials := printf "%s%s" $i1 $i2 -}}
+
+{{- $description := default (default "" .Site.Params.description) $homeData.description -}}
+{{- $descLines := split $description "\n" -}}
+{{- $firstLine := "" -}}
+{{- if gt (len $descLines) 0 }}{{ $firstLine = index $descLines 0 }}{{ end -}}
+
+{{- $descriptionBullets := default (slice) $homeData.description_bullets -}}
+{{- $badges := default (slice) $homeData.badges -}}
+{{- $location := default (default "" .Site.Params.location) $homeData.location -}}
+
+{{- $links := slice -}}
+{{- with .Site.Params.telegram }}{{ $links = $links | append (dict "name" "telegram" "href" .) }}{{ end -}}
+{{- with .Site.Params.email }}{{ $links = $links | append (dict "name" "email" "href" (printf "mailto:%s" .)) }}{{ end -}}
+{{- with .Site.Params.github }}{{ $links = $links | append (dict "name" "github" "href" .) }}{{ end -}}
+{{- with .Site.Params.linkedin }}{{ $links = $links | append (dict "name" "linkedin" "href" .) }}{{ end -}}
+{{- with .Site.Params.medium }}{{ $links = $links | append (dict "name" "medium" "href" .) }}{{ end -}}
+{{- with .Site.Params.blog }}{{ $links = $links | append (dict "name" "blog" "href" .) }}{{ end -}}
+
+{{- return (dict
+    "name" $name
+    "initials" $initials
+    "description" $description
+    "descriptionFirstLine" $firstLine
+    "descriptionBullets" $descriptionBullets
+    "badges" $badges
+    "location" $location
+    "socialLinks" $links
+) -}}

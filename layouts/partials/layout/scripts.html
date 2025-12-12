@@ -1,0 +1,7 @@
+{{ $jsFiles := slice (resources.Get "js/header.js") (resources.Get "js/theme-toggle.js") (resources.Get "js/ui.js") }}
+{{ $mainJS := $jsFiles | resources.Concat "js/main.js" | minify | fingerprint }}
+<script src="{{ $mainJS.RelPermalink }}" defer integrity="{{ $mainJS.Data.Integrity }}"></script>
+{{ if .IsHome }}
+    {{ $testimonialsJS := resources.Get "js/testimonials.js" | minify | fingerprint }}
+    <script src="{{ $testimonialsJS.RelPermalink }}" defer integrity="{{ $testimonialsJS.Data.Integrity }}"></script>
+{{ end }}

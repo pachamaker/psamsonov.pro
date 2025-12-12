@@ -1,0 +1,37 @@
+{{ $homeData := partial "context/home-data.html" . }}
+{{ with .Site.Params.usefulness_title }}
+<section class="space-y-4">
+    <div class="space-y-1">
+        <h2 class="text-xl font-semibold text-white">{{ . }}</h2>
+        {{ with $.Site.Params.usefulness_subtitle }}<p class="text-sm text-gray-400">{{ . }}</p>{{ end }}
+    </div>
+    <div class="space-y-3">
+        {{ range $homeData.usefulness_cases }}
+        <div class="accordion-case bg-[#181818] border border-gray-800 rounded-2xl overflow-hidden transition-all duration-200">
+            <button class="w-full text-left p-4 md:p-5 flex items-start gap-3 md:gap-4 accordion-trigger">
+                <div class="w-11 h-11 md:w-12 md:h-12 rounded-xl flex items-center justify-center bg-gray-800 text-blue-300 text-lg flex-shrink-0">{{ with .icon }}{{ . }}{{ else }}💡{{ end }}</div>
+                <div class="flex-1 min-w-0">
+                    <h3 class="text-md font-semibold text-white">{{ .title }}</h3>
+                    <p class="text-sm text-gray-300 mt-1 header-summary">{{ .summary }}</p>
+                </div>
+                <span class="text-gray-500 transition-transform duration-300 chevron-icon mt-1"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+            <div class="accordion-body px-4 md:px-6 pb-5 space-y-4">
+                <div class="flex gap-3">
+                    <div class="space-y-1">
+                        <p class="text-gray-300 text-sm leading-relaxed">{{ .solution }}</p>
+                    </div>
+                </div>
+                <div class="flex gap-3">
+                    <div class="mt-0.5 text-emerald-400">📈</div>
+                    <div class="space-y-1">
+                        <strong class="text-gray-100 block">Outcome</strong>
+                        <p class="text-gray-300 text-sm leading-relaxed">{{ .result }}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {{ end }}
+    </div>
+</section>
+{{ end }}

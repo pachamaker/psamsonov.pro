@@ -1,8 +1,17 @@
 {{ define "main" }}
+{{ $fileBase := "" }}
+{{ with .File }}
+  {{ $fileBase = lower .BaseFileName }}
+{{ end }}
+{{ if eq $fileBase "" }}
+  {{ $fileBase = lower (.File.TranslationBaseName | default "") }}
+{{ end }}
+{{ $permalink := lower .RelPermalink }}
+{{ $isReadme := or (eq $fileBase "readme") (strings.HasSuffix $permalink "/readme/") }}
 <section class="max-w-4xl mx-auto px-4 py-12">
-  <article class="bg-[#181818] border border-gray-800 rounded-2xl p-6 md:p-8">
-    <h1 class="text-3xl md:text-4xl font-extrabold text-white mb-4">{{ .Title }}</h1>
-    <div class="markdown">
+  <article {{ if $isReadme }}data-page="readme"{{ end }} class="{{ if $isReadme }}bg-white text-gray-900 border border-gray-100 shadow-2xl shadow-black/5 rounded-3xl p-6 md:p-10 dark:bg-[#181818] dark:text-gray-100 dark:border-gray-800 dark:shadow-black/40{{ else }}bg-[#181818] border border-gray-800 rounded-2xl p-6 md:p-8 text-white{{ end }}">
+    <h1 class="text-3xl md:text-4xl font-extrabold {{ if $isReadme }}text-gray-900 dark:text-gray-100{{ else }}text-white{{ end }} mb-4">{{ .Title }}</h1>
+    <div class="markdown {{ if $isReadme }}markdown-readme{{ end }}">
       {{ .Content }}
     </div>
   </article>

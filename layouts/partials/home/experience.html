@@ -1,0 +1,46 @@
+{{ $homeData := partial "context/home-data.html" . }}
+{{ with .Site.Params.experience_title }}
+<section class="space-y-4">
+    <h2 class="text-xl font-semibold text-white">{{ . }}</h2>
+    <div class="space-y-4">
+        {{ range $homeData.experience }}
+        {{ $exp := . }}
+        <div class="bg-[#181818] border border-gray-800 rounded-2xl p-6 space-y-3 shadow">
+            <div class="flex items-center justify-between gap-3 flex-wrap">
+                <div class="flex items-center gap-3">
+                    {{ with $exp.logo }}
+                    <img src="{{ . | absURL }}" alt="{{ $exp.company }}" class="h-8 w-8 object-contain rounded-md bg-gray-900 border border-gray-800" loading="lazy" width="32" height="32">
+                    {{ end }}
+                    <div class="text-gray-300 font-semibold text-lg">{{ $exp.company }}</div>
+                </div>
+                {{ with $exp.period }}
+                <div class="text-sm text-gray-400 font-medium whitespace-nowrap">{{ . }}</div>
+                {{ end }}
+            </div>
+            <h3 class="text-l font-bold text-white">{{ $exp.role }}</h3>
+            {{ with $exp.description }}<p class="text-gray-300 text-sm">{{ . }}</p>{{ end }}
+            {{ with $exp.achievements }}
+            <div>
+                <h4 class="text-sm uppercase tracking-wide text-gray-400 mb-1">{{ $.Site.Params.achievements_title }}</h4>
+                <ul class="list-disc list-inside space-y-1 text-gray-200">
+                    {{ range . }}<li>{{ . }}</li>{{ end }}
+                </ul>
+            </div>
+            {{ end }}
+            {{ with $exp.responsibilities_sections }}
+            <div class="grid md:grid-cols-2 gap-4">
+                {{ range . }}
+                <div class="bg-gray-900/60 rounded-xl border border-gray-800 p-4 space-y-2">
+                    <h5 class="text-base font-semibold text-white">{{ .title }}</h5>
+                    <ul class="list-disc list-inside space-y-1 text-gray-200 text-sm">
+                        {{ range .items }}<li>{{ . }}</li>{{ end }}
+                    </ul>
+                </div>
+                {{ end }}
+            </div>
+            {{ end }}
+        </div>
+        {{ end }}
+    </div>
+</section>
+{{ end }}

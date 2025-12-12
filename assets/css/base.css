@@ -1,0 +1,130 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+}
+
+html,
+body {
+  background-color: #121212;
+  color: #f3f4f6;
+}
+
+.tech-icon {
+  filter: grayscale(100%) brightness(200%);
+  transition: all 0.3s ease;
+}
+
+.tech-icon:hover {
+  filter: none;
+}
+
+.text-xxl {
+  font-size: 2.25rem;
+  line-height: 2.75rem;
+}
+
+.tech-carousel {
+  width: 100%;
+  padding: 1rem 0;
+  overflow: hidden;
+}
+
+.tech-track {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  animation: scroll 25s linear infinite;
+  white-space: nowrap;
+  width: max-content;
+}
+
+.tech-track:hover {
+  animation-play-state: paused;
+}
+
+.tech-slide {
+  float: left;
+}
+
+.inline-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.inline-icon svg * {
+  fill: currentColor !important;
+  stroke: currentColor !important;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-marquee,
+.animate-marquee-reverse {
+  animation-duration: 28s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.animate-marquee {
+  animation-name: marquee;
+}
+
+.animate-marquee-reverse {
+  animation-name: marquee-reverse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-marquee-reverse {
+    animation: none;
+  }
+}
+
+.animated-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.animated-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -1px;
+  left: 0;
+  background-color: #ffffff;
+  transition: width 0.3s ease-in-out;
+}
+
+.animated-link:hover::after {
+  width: 100%;
+}

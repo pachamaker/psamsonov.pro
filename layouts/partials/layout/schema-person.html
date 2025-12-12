@@ -1,0 +1,40 @@
+{{- $profile := partial "context/profile.html" . -}}
+{{- $homeData := partial "context/home-data.html" . -}}
+{{- $jobTitle := default "" $profile.descriptionFirstLine -}}
+{{- if not $jobTitle }}{{ $jobTitle = $profile.description }}{{ end -}}
+{{- $location := $profile.location -}}
+{{- $experience := default (slice) $homeData.experience -}}
+{{- $currentCompany := "" -}}
+{{- if gt (len $experience) 0 -}}
+  {{- with index $experience 0 -}}
+    {{- $currentCompany = default "" .company -}}
+  {{- end -}}
+{{- end -}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "{{ $profile.name | htmlEscape }}",
+  "jobTitle": "{{ $jobTitle | htmlEscape }}",
+  "url": "{{ .Permalink }}",
+  "image": "{{ "images/profile.svg" | absURL }}",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "{{ $location | htmlEscape }}"
+  },
+  "worksFor": {
+    "@type": "Organization",
+    "name": "{{ $currentCompany | htmlEscape }}"
+  },
+  "sameAs": [
+    {{- $links := slice -}}
+    {{- with .Site.Params.telegram }}{{ $links = $links | append . }}{{ end -}}
+    {{- with .Site.Params.linkedin }}{{ $links = $links | append . }}{{ end -}}
+    {{- with .Site.Params.github }}{{ $links = $links | append . }}{{ end -}}
+    {{- with .Site.Params.medium }}{{ $links = $links | append . }}{{ end -}}
+    {{- with .Site.Params.blog }}{{ $links = $links | append . }}{{ end -}}
+    {{- with .Site.Params.email }}{{ $links = $links | append (printf "mailto:%s" .) }}{{ end -}}
+    {{- range $index, $link := $links -}}{{ if gt $index 0 }},{{ end }}"{{ $link }}"{{ end -}}
+  ]
+}
+</script>

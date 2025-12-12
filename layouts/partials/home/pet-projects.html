@@ -1,0 +1,31 @@
+{{ $homeData := partial "context/home-data.html" . }}
+{{ $petSections := where $homeData.projects_sections "title" "!=" "" }}
+{{ range $petSections }}
+    {{ $titleLower := lower .title }}
+    {{ if or (strings.Contains $titleLower "pet") (strings.Contains $titleLower "пет") }}
+    <section class="space-y-4">
+        <h2 class="text-xl font-semibold text-white">{{ .title }}</h2>
+        <div class="grid md:grid-cols-2 gap-3">
+            {{ range .items }}
+            <div class="bg-[#181818] border border-gray-800 rounded-2xl p-4 space-y-1">
+                <div class="flex items-center justify-between gap-2">
+                    <h3 class="text-md font-semibold text-white">{{ .subtitle }}</h3>
+                    {{ with .link }}
+                        {{ if ne . "" }}
+                            {{ if and (reflect.IsMap .) (.icon_url) (.url) }}
+                                <a href="{{ .url }}" class="inline-flex items-center justify-center rounded bg-white px-2 py-1" target="_blank" rel="noopener noreferrer">
+                                    <img src="{{ .icon_url }}" alt="Link" class="h-5 w-5 object-contain" loading="lazy">
+                                </a>
+                            {{ else }}
+                                <a href="{{ . }}" class="text-sm text-blue-400 hover:text-blue-300 underline" target="_blank" rel="noopener noreferrer">Link</a>
+                            {{ end }}
+                        {{ end }}
+                    {{ end }}
+                </div>
+                {{ with .description }}<p class="text-gray-300 text-sm">{{ . }}</p>{{ end }}
+            </div>
+            {{ end }}
+        </div>
+    </section>
+    {{ end }}
+{{ end }}

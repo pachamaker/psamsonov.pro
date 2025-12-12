@@ -9,13 +9,14 @@
 - Локально: `hugo server --baseURL "http://localhost:1313/" --disableFastRender` (если нужно видеть абсолютные ссылки без localhost в sitemap — собирай продакшн-командой выше).
 
 ## Где лежат данные
-- `hugo.toml` — все тексты/списки для секций, профайл, соцсети, опыт, навыки, проекты; разделено по языкам в блоках `[languages.en.params]` и `[languages.ru.params]`.
+- `data/home/en.yaml`, `data/home/ru.yaml` — контент секций: описание, бейджи, навыки, usefulness-cases, проекты, опыт, отзывы, тексты модалок.
+- `hugo.toml` — глобальные настройки и ссылки (контакты, favicon, baseURL) + языковые строки интерфейса: заголовки секций, описание для meta, путь к PDF.
 - `content/en/_index.md`, `content/ru/_index.md` — корневые страницы для маршрутов `/` и `/ru`.
 - Логотипы/аватар и образование: `static/images/` (profile.svg и логотипы компаний в SVG; образование задаётся в `hugo.toml`).
 
 ## Кастомизация блоков
-- Хиро и соцсети: правь параметры в `hugo.toml` (`profile_image`, `description`, ссылки).
-- Опыт, проекты, навыки: списки в `hugo.toml` (`experience`, `projects_sections`, `skills`).
+- Хиро и соцсети: тексты/бейджи редактируются в `data/home/<lang>.yaml`, ссылки и аватар — в `hugo.toml`.
+- Опыт, проекты, навыки, отзывы, usefulness-cases: редактируются в `data/home/<lang>.yaml`.
 - Переключатель языка + PDF/Share: `layouts/partials/language-switcher.html`, стили `assets/css/language-switcher.css`.
 - Основной шаблон страницы: `layouts/index.html`; общий каркас/метатеги: `layouts/_default/baseof.html`.
 

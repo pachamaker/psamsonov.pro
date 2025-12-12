@@ -1,0 +1,354 @@
+description: |-
+  Engineering Manager. I turn chaos into predictable delivery.
+  I build autonomous teams where engineers grow, processes serve the business, not the other way around.
+description_bullets:
+  - "10+ years in IT, 5 years in Engineering Management."
+  - "Led cross-functional teams of 8-15 (Backend, Mobile, Web, QA)."
+  - "BigTech experience: built processes and products in PropTech and E-commerce (Avito)."
+badges:
+  - Moscow
+  - Remote / Hybrid
+  - MTUCI '13 (Software Engineer)
+location: Moscow, Russia
+skills:
+  hard:
+    - name: Python
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg
+    - name: Go
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg
+    - name: PHP
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg
+    - name: JavaScript
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg
+    - name: ReactJS
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg
+    - name: CI/CD
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg
+    - name: PostgreSQL
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg
+    - name: Redis
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg
+    - name: SQL
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg
+    - name: Docker
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg
+    - name: Kubernetes
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg
+    - name: Linux
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg
+    - name: Git
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg
+    - name: Grafana
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg
+    - name: Jira
+      icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg
+    - name: System Design
+      emoji: "🧩"
+    - name: Microservices
+      emoji: "🔹"
+  soft:
+    - name: Performance Review
+      emoji: "🆙"
+    - name: PDP
+      emoji: "🧑🏻‍🏫"
+    - name: 1:1
+      emoji: "🤝🏻"
+    - name: Capacity Planning
+      emoji: "⚖️"
+    - name: Agile/Scrum/Kanban
+      emoji: "🔄"
+    - name: OKR
+      emoji: "🎯"
+    - name: DORA
+      emoji: "📊"
+    - name: Time-to-Market
+      emoji: "⏱️"
+usefulness_cases:
+  - title: Team Building & Culture
+    summary: Building Autonomous Teams
+    solution: |-
+      Built 3 cross-functional product teams from scratch to launch new streams (hiring, onboarding, processes).
+    result: Teams achieved full autonomy; 2 teams successfully handed over to newly minted Team Leads.
+    icon: "🚀"
+  - title: People Management
+    summary: Developed 7 Senior Engineers & 2 Tech Leads
+    solution: |-
+      Implemented PDPs aligned with business goals and delegated ownership via the Feature Lead role.
+    result: Promoted 7 Senior Engineers and 2 Tech Leads internally. Achieved full team autonomy with zero micromanagement.
+    icon: "👥"
+  - title: Delivery & Processes
+    summary: Discovery & Delivery Optimization (Time-to-Market)
+    solution: |-
+      Implemented a 'Shift-left' approach: involved engineers in Discovery/Grooming and established TTM metrics.
+    result: Reduced the gap between ideation and release; the practice was scaled to neighboring teams within the unit.
+    icon: "🛠"
+  - title: Project Management
+    summary: Avito Real Estate Homepage Redesign & Personalization
+    solution: |-
+      Managed the technical roadmap for a large-scale update serving millions of users.
+    result: On-time release across all platforms (Web/iOS/Android).
+    icon: "🚀"
+  - title: Legacy & Migration
+    summary: Sunset of Domofond.ru Platform
+    solution: |-
+      Planned a seamless migration of traffic and data, aligning with SEO, marketing, and legal requirements.
+    result: Project closed on time. Secured a transfer of +40K DAU and +1% Buyers to the main platform. 100% of resources redirected to growth tasks.
+    icon: "📉"
+  - title: Reliability & SRE
+    summary: Reliability Improvement (Operational Excellence)
+    solution: |-
+      Formalized the 24/7 on-call rotation process involving all backend engineers in the cluster.
+    result: Established the operational foundation required to maintain cluster availability at the 99.9% level.
+    icon: "🛡️"
+projects_sections:
+  - title: Process optimisation
+    items:
+      - subtitle: Reduced time-to-release from 10 to 3 days
+        description: Outlined the bottlenecks and rebuilt the delivery pipeline.
+      - subtitle: Built distributed cross-functional team workflows
+        description: Aligned discovery/delivery and on-call with clear ownership.
+  - title: Product launches
+    items:
+      - subtitle: Launched Domofond.ru
+        description: ""
+      - subtitle: Personalised Avito Real Estate homepage
+        description: ""
+      - subtitle: Rebuilt real estate listing page
+        description: ""
+  - title: Pet projects
+    items:
+      - subtitle: psamsonov.pro – CV website
+        description: ""
+        link:
+          url: https://github.com/pachamaker/psamsonov.pro
+          icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg
+      - subtitle: AI bot for a Telegram group
+        description: ""
+        link:
+          url: https://github.com/pachamaker/tg_bot_with_friends
+          icon_url: https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg
+experience:
+  - company: Avito
+    role: Teamlead
+    period: Jul 2020 - now
+    logo: /images/avito.svg
+    achievements: []
+    responsibilities_sections:
+      - title: People leadership
+        items:
+          - Hiring and onboarding engineers
+          - "1:1s, performance reviews, PDPs"
+      - title: Team leadership
+        items:
+          - Cross-functional team (BE, FE, iOS, Android, QA)
+          - Built and handed over 2 product teams
+          - Delegated key ownership areas
+      - title: Goal setting
+        items:
+          - Yearly/quarterly goals aligned with roadmap and unit metrics
+          - Focus via OKRs and sprint goals
+      - title: Process management
+        items:
+          - "Discovery→Delivery flow with time-to-market measurement"
+          - Retros on complex projects with process follow-up
+          - Project templates and governance
+      - title: Business expertise
+        items:
+          - Hitting targets on key business metrics
+      - title: Technical background
+        items:
+          - Ex Senior QA
+          - Read/fix code, write scripts and automation
+          - Logs, monitoring, CI/CD
+          - Join tech discussions and decisions
+  - company: Avito
+    role: QA/SDET
+    period: Sep 2018 - Jun 2020
+    logo: /images/avito.svg
+    description: |-
+      Domofond (QA Automation & Release Lead): Built a comprehensive quality ecosystem using a various stack (Kotlin, JS, Python, Go, PHP) covering the entire test pyramid.
+      Took ownership of CI/CD infrastructure and acted as the Android Release Manager, ensuring predictable delivery to Google Play and transparent QA processes for the product team.
+  - company: Busfor
+    role: Lead QA Engineer
+    period: May 2017 - Sep 2018
+    logo: /images/busfor.svg
+    description: |-
+      Joining the company as its first QA engineer, I established quality and continuous release processes, balanced manual and automated testing, and served as both a release engineer and QA lead, which let me work closely with the CTO and directly influence the development team.
+  - company: Lamoda Group
+    role: Senior QA Engineer
+    period: Aug 2015 - May 2017
+    logo: /images/lamoda.svg
+    description: |-
+      I developed my Python skills, wrote web and API automation tests and immersed myself in infrastructure and CI/CD while working as part of the product team on both the website and the mobile application.
+  - company: Wikimart
+    role: QA Automation Engineer
+    period: Feb 2014 - Aug 2015
+    logo: /images/wikimart.svg
+    description: |-
+      I began my career as a QA Automation Engineer: I wrote automated tests, explored code and frameworks in multiple languages and learned CI/CD and release processes—skills that became the foundation for my future growth.
+testimonials:
+  meta:
+    title: Testimonials
+    subtitle: Feedback collected during 2023–2025 performance reviews
+    modal_title: All testimonials
+    prev_label: Previous testimonial
+    next_label: Next testimonial
+    hint_label: Click to open all testimonials
+    close_label: Close
+    close_modal_label: Close modal
+  items:
+    - quote: "Pasha took a systematic approach to analyzing the problem... It's great that we always have artifacts and recommendations we can refer back to at any time."
+      author: Anton
+      role: Team Lead
+      tag: "#SystemThinking"
+      type: process
+    - quote: "He avoided building a 'cargo cult,' instead creating a lightweight template and minimum rules for project management. Uncertainty has decreased... finally, everything lives in one place."
+      author: Nikita
+      role: Senior Engineer
+      tag: "#ProcessEfficiency"
+      type: process
+    - quote: "Pasha doesn't just handle operations; he actively works on process quality and team atmosphere."
+      author: Dmitry
+      role: Head of Development
+      tag: "#Quality"
+      type: process
+    - quote: "Pasha's work is maximally transparent. He keeps the team informed about process changes. After meetings, he always documents the information—there is always an artifact."
+      author: Vladislav
+      role: Engineer
+      tag: "#Transparency"
+      type: process
+    - quote: "Pasha arrived with a fully thought-out hypothesis and implementation framework; all I had to do was put 'peg A into hole B' and reap the benefits."
+      author: Egor
+      role: Team Lead
+      tag: "#Frameworks"
+      type: process
+    - quote: "He introduced rotation for meeting facilitation and reduced the bus factor. He is actively working to reduce meeting volume and context switching."
+      author: Vladislav
+      role: Engineer
+      tag: "#OperationalExcellence"
+      type: process
+    - quote: "He seamlessly migrated the unit to a new Jira project, accounting for key use cases and nuances. The current setup is more convenient than the old one used across the vertical."
+      author: Anton
+      role: Team Lead
+      tag: "#ChangeManagement"
+      type: process
+    - quote: "Thanks to Pasha, every daily standup now starts with Sprint Goals. The team's focus has improved."
+      author: Gleb
+      role: Engineer
+      tag: "#ScrumFocus"
+      type: process
+    - quote: "There are no 'stupid questions' in his team—everyone can voice their opinion. He acts as a coach whenever something is unclear or new."
+      author: Nikita
+      role: Senior Engineer
+      tag: "#PsychologicalSafety"
+      type: people
+    - quote: "Pasha identifies engineers' growth areas. He shares valuable feedback on development plans and always delivers constructive feedback during 1:1s."
+      author: Gleb
+      role: Engineer
+      tag: "#Feedback"
+      type: people
+    - quote: "He is incredibly helpful as a mentor. As soon as I was 'ready,' he let me swim on my own. Thanks to this, I felt a greater sense of responsibility for the results."
+      author: Ilya
+      role: Senior Engineer
+      tag: "#Mentorship"
+      type: people
+    - quote: "He actively participates in team development. He helped me get into the engineer development course. Before that, he secured a budget for external training."
+      author: Vladislav
+      role: Engineer
+      tag: "#LearningCulture"
+      type: people
+    - quote: "He ensures the team executes most tasks independently, without his direct involvement. He delegates decision-making responsibility."
+      author: Matvey
+      role: Senior Engineer
+      tag: "#Autonomy"
+      type: people
+    - quote: "He isn't afraid to share responsibility within the team. This motivates us and helps set ambitious goals for other engineers."
+      author: Nikita
+      role: Engineer
+      tag: "#Motivation"
+      type: people
+    - quote: "He helped build a detailed roadmap for my development and held a series of meetings to review milestones."
+      author: Dmitry
+      role: Engineer
+      tag: "#PDP"
+      type: people
+    - quote: "I believe this [Time-to-Market] initiative will allow us to multiply our development speed and deliver value to our users more frequently."
+      author: Evgeny
+      role: Lead Product Manager
+      tag: "#TimeToMarket"
+      type: product
+    - quote: "Adding a Team Lead to Discovery PBRs made it possible to groom tasks before we start solutioning, which saves time."
+      author: Nurmukhammed
+      role: Product Manager
+      tag: "#Discovery"
+      type: product
+    - quote: "The project is complex and risky due to external dependencies. However, I believe that despite the lack of immediate outcome, the strategic decision was correct, and that is to Pasha's credit."
+      author: Nikita
+      role: Senior Engineer
+      tag: "#Strategy"
+      type: product
+    - quote: "Pasha is an excellent specialist who manages various processes while multitasking, always ready to help and provide information promptly and structurally."
+      author: Daria
+      role: Marketing Manager
+      tag: "#Operations"
+      type: product
+    - quote: "Pasha focuses the engineering team specifically on product goals."
+      author: Nikita
+      role: Senior Engineer
+      tag: "#ProductFocus"
+      type: product
+    - quote: "Pasha proactively proposed two tests that weren't originally planned in Discovery. These tests proved effective and brought a systematic approach to the workstream."
+      author: Anastasia
+      role: Senior Analyst
+      tag: "#Proactivity"
+      type: product
+    - quote: "We successfully launched the marketing special project with 'Moscow Through the Engineer's Eyes' on time and in the agreed format. It was my first time working so closely with engineering, and it was a successful experience."
+      author: Oksana
+      role: Senior Marketing Manager
+      tag: "#CrossFuncDelivery"
+      type: product
+    - quote: "The icebreaker proposed by Pasha helped grow the target metric for layout requests. And considering its simple implementation, the idea is 🔥."
+      author: Vladislav
+      role: Engineer
+      tag: "#IdeaGeneration"
+      type: product
+    - quote: "I genuinely envy your calmness and level-headedness in moments when plans crumble and things go wrong."
+      author: Victor
+      role: Senior Designer
+      tag: "#CalmLeadership"
+      type: reliability
+    - quote: "He won't leave you in trouble; he helps and explains. Even if he can't solve the problem himself, he always finds a way—reaching out to other teams or finding resources."
+      author: Ilya
+      role: Senior Engineer
+      tag: "#Support"
+      type: reliability
+    - quote: "Pasha is an excellent and reliable leader who creates and maintains a healthy team atmosphere. The team grows noticeably under his leadership."
+      author: Anastasia
+      role: Senior Analyst
+      tag: "#TeamHealth"
+      type: reliability
+    - quote: "Pasha always expresses his opinion concisely and confidently; he doesn't waste words. You can come to him not only for management advice but also for QA expertise."
+      author: Alexey
+      role: Team Lead
+      tag: "#Expertise"
+      type: reliability
+    - quote: "Easy, simple, and laid-back. If he facilitates a meeting, he always gets to the core of the matter and helps others do the same."
+      author: Vladislav
+      role: Engineer
+      tag: "#Facilitation"
+      type: reliability
+    - quote: "Interacting with Pasha has always been simple and productive. It's clear he plays for the team—not just his own zone, but the entire unit."
+      author: Nurmukhammed
+      role: Product Manager
+      tag: "#Collaboration"
+      type: reliability
+    - quote: "Pavel strictly monitors the team's execution of tasks, stopping potential scope creep after estimation."
+      author: Dmitry
+      role: Engineer
+      tag: "#Discipline"
+      type: reliability
+    - quote: "It is evident that Pasha tries hard and roots for the team and projects with all his heart. His proposed ideas and solutions genuinely solve team pain points."
+      author: Evgeny
+      role: Engineer
+      tag: "#Empathy"
+      type: reliability
