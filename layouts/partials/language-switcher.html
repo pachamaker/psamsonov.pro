@@ -28,7 +28,7 @@
           {{ $target = (printf "/%s/" .Lang) | relURL }}
         {{ end }}
       {{ end }}
-      <a href="{{ $target }}" class="flag-link" title="{{ .LanguageName }}">
+      <a href="{{ $target }}" class="flag-link" title="{{ .LanguageName }}" aria-label="{{ .LanguageName }}">
         {{ if eq .Lang "en" }}
           <span class="flag">🇺🇸</span>
         {{ else if eq .Lang "ru" }}
