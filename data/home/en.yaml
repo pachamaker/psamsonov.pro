@@ -1,3 +1,4 @@
+name: "Pavel Samsonov"
 description: |-
   Engineering Manager. I turn chaos into predictable delivery.
   I build autonomous teams where engineers grow, processes serve the business, not the other way around.
@@ -6,9 +7,12 @@ description_bullets:
   - "Led cross-functional teams of 8-15 (Backend, Mobile, Web, QA)."
   - "BigTech experience: built processes and products in PropTech and E-commerce (Avito)."
 badges:
-  - Moscow
-  - Remote / Hybrid
-  - MTUCI '13 (Software Engineer)
+  - label: Moscow
+    icon: "📍"
+  - label: Remote / Hybrid
+    icon: "🌐"
+  - label: "MTUCI '13 (Software Engineer)"
+    icon: "🎓"
 location: Moscow, Russia
 skills:
   hard:
@@ -134,33 +138,26 @@ experience:
     logo: /images/avito.svg
     achievements: []
     responsibilities_sections:
-      - title: People leadership
+      - title: People Management
         items:
-          - Hiring and onboarding engineers
-          - "1:1s, performance reviews, PDPs"
-      - title: Team leadership
+          Hiring & Onboarding: managing the full recruitment cycle and ensuring seamless onboarding for new hires.
+          Talent Development: conducting regular 1:1s and Performance Reviews, creating Personal Development Plans (PDP).
+          Growing Leaders: mentoring engineers and preparing them for senior roles to support organizational scaling.
+      - title: Process Management & Delivery
         items:
-          - Cross-functional team (BE, FE, iOS, Android, QA)
-          - Built and handed over 2 product teams
-          - Delegated key ownership areas
-      - title: Goal setting
+          Time-to-Market: aligning Discovery and Delivery phases to ensure predictable and rapid value delivery.
+          Workflow Optimization: adapting team processes, implementing best practices, and eliminating inefficiencies.
+          Scaling Teams: forming new product squads, defining areas of responsibility, and delegating management.
+      - title: Goal Setting
         items:
-          - Yearly/quarterly goals aligned with roadmap and unit metrics
-          - Focus via OKRs and sprint goals
-      - title: Process management
+          Strategic Planning: defining quarterly OKRs and synchronizing the technical backlog with the product roadmap.
+          Metrics Focus: driving team KPIs by prioritizing tasks based on business value.
+          Transparency: making the development process clear, transparent, and predictable for stakeholders.
+      - title: Technical Expertise
         items:
-          - "Discovery→Delivery flow with time-to-market measurement"
-          - Retros on complex projects with process follow-up
-          - Project templates and governance
-      - title: Business expertise
-        items:
-          - Hitting targets on key business metrics
-      - title: Technical background
-        items:
-          - Ex Senior QA
-          - Read/fix code, write scripts and automation
-          - Logs, monitoring, CI/CD
-          - Join tech discussions and decisions
+          Solution Validation: participating in technical and architectural discussions, leveraging a Senior QA background.
+          Hands-on Approach: navigating the codebase, writing automation scripts, and working with logs and monitoring tools.
+          Quality Assurance: upholding engineering culture and personally ensuring release stability and reliability.
   - company: Avito
     role: QA/SDET
     period: Sep 2018 - Jun 2020

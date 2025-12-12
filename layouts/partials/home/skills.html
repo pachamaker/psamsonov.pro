@@ -1,9 +1,14 @@
 {{ $homeData := partial "context/home-data.html" . }}
-{{ with .Site.Params.skills_title }}
+{{ $ui := partial "context/ui-labels.html" . }}
+{{ $sections := default (dict) $ui.sections }}
+{{ $skillsLabels := default (dict) (index $sections "skills") }}
+{{ $skillsTitle := default "" $skillsLabels.title }}
+{{ $skillsSubtitle := default "" $skillsLabels.subtitle }}
+{{ with $skillsTitle }}
 <section class="space-y-4">
     <div class="space-y-1">
         <h2 class="text-xl font-semibold text-white">{{ . }}</h2>
-        {{ with $.Site.Params.skills_subtitle }}
+        {{ with $skillsSubtitle }}
         <p class="text-sm text-gray-400">{{ . }}</p>
         {{ end }}
     </div>

@@ -12,15 +12,6 @@ disableLanguages = []
 disableKinds = ["taxonomy"]
 
 [params]
-  profile_image = "/images/profile.svg"
-  telegram = "https://t.me/pachamaker"
-  linkedin = "https://www.linkedin.com/in/pesamsonov/"
-  linkedin_username = "pesamsonov"
-  github = "https://github.com/pachamaker"
-  github_username = "pachamaker"
-  email = "samsonov.p.e@gmail.com"
-  medium = "https://medium.com/@pachamaker"
-  #blog = "https://whothelead.team"
   site_title = "Pavel Samsonov — Engineering Manager"
 
 [languages]
@@ -30,45 +21,7 @@ disableKinds = ["taxonomy"]
     weight = 2
     contentDir = "content/en"
 
-    [languages.en.params]
-      resume = "/pavel_samsonov_resume.pdf"
-      name = "Pavel Samsonov"
-      location_title = "Location"
-      meta_description = "Pavel Samsonov — Engineering Manager resume. Bigtech background, builds and grows cross-functional teams, delivery and process improvements."
-      experience_title = "Experience"
-      skills_title = "Skills & Technologies"
-      skills_subtitle = "Technical stack and management tools"
-      achievements_title = "Achievements"
-      responsibilities_title = "My responsibilities"
-      usefulness_title = "My achievements"
-      usefulness_subtitle = ""
-      education_title = "Education"
-      [[languages.en.params.education]]
-        institution = "Moscow Technical University of Communications and Informatics (MTUCI)"
-        degree = "Software Engineer"
-        period = "2008 - 2013"
-      projects_title = "Projects & cases"
-
   [languages.ru]
     languageName = 'Russian'
     weight = 1
     contentDir = "content/ru"
-
-    [languages.ru.params]
-      resume = "/pavel_samsonov_resume.pdf"
-      name = "Павел Самсонов"
-      location_title = "Локация"
-      meta_description = "Павел Самсонов — резюме инженерного менеджера. Bigtech опыт, построение кросс-функциональных команд, поставка и процессы."
-      experience_title = "Опыт работы"
-      skills_title = "Навыки и Технологии"
-      skills_subtitle = "Технический стэк и управленческие инструменты"
-      achievements_title = "Достижения"
-      responsibilities_title = "Основные обязанности:"
-      usefulness_title = "Мои достижения"
-      usefulness_subtitle = ""
-      education_title = "Образование"
-      [[languages.ru.params.education]]
-        institution = "Московский Технический Университет Связи и Информатики (МТУСИ)"
-        degree = "Инженер-программист"
-        period = "2008 - 2013"
-      projects_title = "Проекты и кейсы"

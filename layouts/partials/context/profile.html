@@ -1,26 +1,53 @@
 {{- $homeData := partial "context/home-data.html" . -}}
-{{- $name := default "" .Site.Params.name -}}
+{{- $profileData := default (dict) .Site.Data.profile -}}
+{{- $name := default "" $homeData.name -}}
 {{- $parts := split $name " " -}}
 {{- $i1 := cond (ge (len $parts) 1) (substr (index $parts 0) 0 1) "" -}}
 {{- $i2 := cond (ge (len $parts) 2) (substr (index $parts 1) 0 1) "" -}}
 {{- $initials := printf "%s%s" $i1 $i2 -}}
 
-{{- $description := default (default "" .Site.Params.description) $homeData.description -}}
+{{- $description := default "" $homeData.description -}}
 {{- $descLines := split $description "\n" -}}
 {{- $firstLine := "" -}}
 {{- if gt (len $descLines) 0 }}{{ $firstLine = index $descLines 0 }}{{ end -}}
 
 {{- $descriptionBullets := default (slice) $homeData.description_bullets -}}
-{{- $badges := default (slice) $homeData.badges -}}
-{{- $location := default (default "" .Site.Params.location) $homeData.location -}}
+{{- $rawBadges := default (slice) $homeData.badges -}}
+{{- $badges := slice -}}
+{{- range $badge := $rawBadges -}}
+    {{- $label := "" -}}
+    {{- $icon := "" -}}
+    {{- if reflect.IsMap $badge -}}
+        {{- $label = default "" (or (index $badge "label") (index $badge "text") (index $badge "title")) -}}
+        {{- $icon = default "" (index $badge "icon") -}}
+    {{- else -}}
+        {{- $label = printf "%v" $badge -}}
+    {{- end -}}
+    {{- if $label -}}
+        {{- $badges = $badges | append (dict "label" $label "icon" $icon) -}}
+    {{- end -}}
+{{- end -}}
+{{- $location := default "" $homeData.location -}}
 
+{{- $contacts := default (dict) (index $profileData "contacts") -}}
+{{- $email := default "" (index $contacts "email") -}}
+{{- $profileImage := default "/images/profile.svg" (index $profileData "image") -}}
+{{- $rawLinks := default (slice) (index $profileData "links") -}}
 {{- $links := slice -}}
-{{- with .Site.Params.telegram }}{{ $links = $links | append (dict "name" "telegram" "href" .) }}{{ end -}}
-{{- with .Site.Params.email }}{{ $links = $links | append (dict "name" "email" "href" (printf "mailto:%s" .)) }}{{ end -}}
-{{- with .Site.Params.github }}{{ $links = $links | append (dict "name" "github" "href" .) }}{{ end -}}
-{{- with .Site.Params.linkedin }}{{ $links = $links | append (dict "name" "linkedin" "href" .) }}{{ end -}}
-{{- with .Site.Params.medium }}{{ $links = $links | append (dict "name" "medium" "href" .) }}{{ end -}}
-{{- with .Site.Params.blog }}{{ $links = $links | append (dict "name" "blog" "href" .) }}{{ end -}}
+{{- $sameAs := slice -}}
+{{- range $rawLinks -}}
+    {{- $linkName := lower (default "" (index . "name")) -}}
+    {{- $href := default "" (index . "href") -}}
+    {{- if and $linkName $href -}}
+        {{- $links = $links | append (dict "name" $linkName "href" $href) -}}
+        {{- if not (eq $linkName "email") -}}
+            {{- $sameAs = $sameAs | append $href -}}
+        {{- end -}}
+    {{- end -}}
+{{- end -}}
+{{- if and $email (not (where $links "name" "email")) -}}
+    {{- $links = $links | append (dict "name" "email" "href" (printf "mailto:%s" $email)) -}}
+{{- end -}}
 
 {{- return (dict
     "name" $name
@@ -30,5 +57,8 @@
     "descriptionBullets" $descriptionBullets
     "badges" $badges
     "location" $location
+    "email" $email
+    "image" $profileImage
     "socialLinks" $links
+    "sameAs" $sameAs
 ) -}}

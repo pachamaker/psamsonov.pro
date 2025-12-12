@@ -1,0 +1,33 @@
+links:
+  manager_readme:
+    url: "/ru/readme"
+    label: "Прочитать мой \"Manager README\" →"
+
+sections:
+  skills:
+    title: "Навыки и Технологии"
+    subtitle: "Технический стек и управленческие инструменты"
+  usefulness:
+    title: "Мои достижения"
+    subtitle: ""
+  experience:
+    title: "Опыт работы"
+    achievements_title: "Достижения"
+
+floating_bar:
+  status_label: "Открыт к предложениям"
+  cta_label: "Связаться"
+
+theme:
+  toggle_label: "Сменить тему"
+
+actions:
+  pdf_button:
+    title: "Скачать резюме в PDF"
+    aria: "Скачать резюме в PDF"
+  share_button:
+    title: "Поделиться страницей"
+    aria: "Поделиться страницей"
+
+meta:
+  description: "Павел Самсонов — резюме инженерного менеджера. Bigtech опыт, построение кросс-функциональных команд, поставка и процессы."

@@ -1,0 +1,14 @@
+image: "/images/profile.svg"
+contacts:
+  email: "samsonov.p.e@gmail.com"
+links:
+  - name: "telegram"
+    href: "https://t.me/pachamaker"
+  - name: "email"
+    href: "mailto:samsonov.p.e@gmail.com"
+  - name: "github"
+    href: "https://github.com/pachamaker"
+  - name: "linkedin"
+    href: "https://www.linkedin.com/in/pesamsonov/"
+  - name: "medium"
+    href: "https://medium.com/@pachamaker"

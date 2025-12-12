@@ -1,0 +1,33 @@
+links:
+  manager_readme:
+    url: "/readme"
+    label: "Read my \"Manager README\" →"
+
+sections:
+  skills:
+    title: "Skills & Technologies"
+    subtitle: "Technical stack and management tools"
+  usefulness:
+    title: "My achievements"
+    subtitle: ""
+  experience:
+    title: "Experience"
+    achievements_title: "Achievements"
+
+floating_bar:
+  status_label: "Open to offers"
+  cta_label: "Contact me"
+
+theme:
+  toggle_label: "Toggle theme"
+
+actions:
+  pdf_button:
+    title: "Download CV in PDF"
+    aria: "Download CV in PDF"
+  share_button:
+    title: "Share page"
+    aria: "Share page"
+
+meta:
+  description: "Pavel Samsonov — Engineering Manager resume. Bigtech background, builds and grows cross-functional teams, delivery and process improvements."

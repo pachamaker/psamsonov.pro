@@ -1,5 +1,10 @@
 {{ $homeData := partial "context/home-data.html" . }}
-{{ with .Site.Params.experience_title }}
+{{ $ui := partial "context/ui-labels.html" . }}
+{{ $sections := default (dict) $ui.sections }}
+{{ $experienceLabels := default (dict) (index $sections "experience") }}
+{{ $experienceTitle := default "" $experienceLabels.title }}
+{{ $achievementsTitle := default "" $experienceLabels.achievements_title }}
+{{ with $experienceTitle }}
 <section class="space-y-4">
     <h2 class="text-xl font-semibold text-white">{{ . }}</h2>
     <div class="space-y-4">
@@ -21,7 +26,7 @@
             {{ with $exp.description }}<p class="text-gray-300 text-sm">{{ . }}</p>{{ end }}
             {{ with $exp.achievements }}
             <div>
-                <h4 class="text-sm uppercase tracking-wide text-gray-400 mb-1">{{ $.Site.Params.achievements_title }}</h4>
+                <h4 class="text-sm uppercase tracking-wide text-gray-400 mb-1">{{ $achievementsTitle }}</h4>
                 <ul class="list-disc list-inside space-y-1 text-gray-200">
                     {{ range . }}<li>{{ . }}</li>{{ end }}
                 </ul>

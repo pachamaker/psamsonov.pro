@@ -1,5 +1,10 @@
 <div class="language-switcher">
   {{ $profile := partial "context/profile.html" . }}
+  {{ $ui := partial "context/ui-labels.html" . }}
+  {{ $actions := default (dict) $ui.actions }}
+  {{ $pdfButton := default (dict) (index $actions "pdf_button") }}
+  {{ $shareButton := default (dict) (index $actions "share_button") }}
+  {{ $themeLabels := default (dict) $ui.theme }}
   {{ $currentLang := $.Site.Language.Lang }}
   {{ range .Site.Languages }}
     {{ if ne .Lang $currentLang }}
@@ -36,8 +41,8 @@
     id="pdf-download"
     class="pdf-button"
     type="button"
-    title="Скачать резюме в PDF"
-    aria-label="Скачать резюме в PDF"
+    title="{{ default "Download CV in PDF" $pdfButton.title }}"
+    aria-label="{{ default "Download CV in PDF" $pdfButton.aria }}"
     data-name="{{ $profile.name }}"
     data-description="{{ $profile.description }}"
     data-location="{{ $profile.location }}"
@@ -51,8 +56,8 @@
     id="share-button"
     class="share-button"
     type="button"
-    title="Поделиться страницей"
-    aria-label="Поделиться страницей"
+    title="{{ default "Share page" $shareButton.title }}"
+    aria-label="{{ default "Share page" $shareButton.aria }}"
     data-share-url="{{ .Permalink }}"
     data-share-title="{{ .Title }}"
   >
@@ -66,8 +71,8 @@
     id="theme-toggle"
     class="theme-button"
     type="button"
-    title="{{ if eq .Site.Language.Lang "ru" }}Сменить тему{{ else }}Toggle theme{{ end }}"
-    aria-label="{{ if eq .Site.Language.Lang "ru" }}Сменить тему{{ else }}Toggle theme{{ end }}"
+    title="{{ default "Toggle theme" $themeLabels.toggle_label }}"
+    aria-label="{{ default "Toggle theme" $themeLabels.toggle_label }}"
   >
     <svg data-theme-icon="moon" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
       <path d="M21 12.79A9 9 0 0 1 11.21 3 7 7 0 1 0 21 12.79Z"/>

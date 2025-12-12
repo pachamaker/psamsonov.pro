@@ -1,9 +1,14 @@
 {{ $homeData := partial "context/home-data.html" . }}
-{{ with .Site.Params.usefulness_title }}
+{{ $ui := partial "context/ui-labels.html" . }}
+{{ $sections := default (dict) $ui.sections }}
+{{ $usefulnessLabels := default (dict) (index $sections "usefulness") }}
+{{ $usefulnessTitle := default "" $usefulnessLabels.title }}
+{{ $usefulnessSubtitle := default "" $usefulnessLabels.subtitle }}
+{{ with $usefulnessTitle }}
 <section class="space-y-4">
     <div class="space-y-1">
         <h2 class="text-xl font-semibold text-white">{{ . }}</h2>
-        {{ with $.Site.Params.usefulness_subtitle }}<p class="text-sm text-gray-400">{{ . }}</p>{{ end }}
+        {{ with $usefulnessSubtitle }}<p class="text-sm text-gray-400">{{ . }}</p>{{ end }}
     </div>
     <div class="space-y-3">
         {{ range $homeData.usefulness_cases }}

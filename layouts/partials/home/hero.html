@@ -1,8 +1,14 @@
+{{ $profile := partial "context/profile.html" . }}
 <div class="bg-[#181818] border border-gray-800 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row gap-6 items-center shadow-lg">
     <div class="w-28 h-28 md:w-32 md:h-32 rounded-full overflow-hidden flex-shrink-0 border border-gray-700">
-        <img src="{{ .Site.Params.profile_image | absURL }}" alt="{{ .Site.Params.name }}" class="w-full h-full object-cover" width="128" height="128" loading="eager" decoding="async">
+        <img src="{{ $profile.image | absURL }}" alt="{{ $profile.name }}" class="w-full h-full object-cover" width="128" height="128" loading="eager" decoding="async">
     </div>
-    {{ $profile := partial "context/profile.html" . }}
+    {{ $ui := partial "context/ui-labels.html" . }}
+    {{ $uiLinks := default (dict) $ui.links }}
+    {{ $managerReadme := default (dict) (index $uiLinks "manager_readme") }}
+    {{ $managerHref := "/readme" | relURL }}
+    {{ with $managerReadme.url }}{{ $managerHref = . | relURL }}{{ end }}
+    {{ $managerLabel := default "Read my \"Manager README\" →" $managerReadme.label }}
     <div class="flex-1 w-full space-y-3">
         <div class="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
             <h1 class="text-3xl md:text-3xl font-extrabold text-white">{{ $profile.name }}</h1>
@@ -26,25 +32,16 @@
         <div class="flex flex-wrap gap-2">
             {{ range . }}
             <div class="badge-pill inline-flex items-center gap-1.5 bg-gray-800 text-gray-100 px-2 py-1 rounded border border-gray-700 text-xs shadow-sm">
-                {{ $txt := lower . }}
-                {{ if or (in $txt "moscow") (in $txt "моск") }}
-                    <span class="text-sm">📍</span>
-                {{ else if or (in $txt "remote") (in $txt "удал") (in $txt "гибрид") }}
-                    <span class="text-sm">🌐</span>
-                {{ else if or (in $txt "mtuci") (in $txt "мтуси") }}
-                    <span class="text-sm">🎓</span>
-                {{ else if or (in $txt "russian") (in $txt "рус") (in $txt "англ") (in $txt "english") }}
-                    <span class="text-sm">💬</span>
-                {{ end }}
-                <span class="whitespace-nowrap">{{ . }}</span>
+                {{ with .icon }}<span class="text-sm">{{ . }}</span>{{ end }}
+                <span class="whitespace-nowrap">{{ .label }}</span>
             </div>
             {{ end }}
         </div>
         {{ end }}
         <div class="mt-2">
-            <a href="{{ if eq .Site.Language.Lang "ru" }}{{ "/ru/readme" | relURL }}{{ else }}{{ "/readme" | relURL }}{{ end }}" class="inline-flex items-center gap-2 text-blue-400 hover:text-blue-300 text-sm font-semibold" target="_blank">
+            <a href="{{ $managerHref }}" class="inline-flex items-center gap-2 text-blue-400 hover:text-blue-300 text-sm font-semibold" target="_blank">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M7 7h10M7 12h6m-6 5h10"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Z"/></svg>
-                {{ if eq .Site.Language.Lang "ru" }}Прочитать мой "Manager README" →{{ else }}Read my "Manager README" →{{ end }}
+                {{ $managerLabel }}
             </a>
         </div>
     </div>
