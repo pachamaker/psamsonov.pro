@@ -77,9 +77,9 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="text-3xl text-gray-400 dark:text-gray-500/70">
           <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 mx-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H5v6h4v8h4V9a4 4 0 0 0-4-4Zm10 0h-4v6h4v8h4V9a4 4 0 0 0-4-4Z"/></svg>
         </div>
-        <p class="text-md md:text-xl leading-relaxed font-normal">"${t.quote}"</p>
+        <p class="text-gray-300 text-sm font-semibold">"${t.quote}"</p>
         <div class="flex flex-col items-center gap-1.5">
-          <div class="text-sm text-gray-400 dark:text-gray-400 font-normal">${t.author}, ${t.role}</div>
+          <div class="text-sm text-gray-400">${t.author}, ${t.role}</div>
           <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-mono border ${tagClass(t.type)}">${t.tag}</span>
         </div>
       </div>
@@ -101,8 +101,8 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <p class="text-sm text-gray-300 dark:text-gray-200 leading-relaxed font-normal flex-1">${t.quote}</p>
             <div class="border-t border-gray-200 dark:border-gray-800 pt-3">
-              <div class="text-sm text-gray-400 dark:text-gray-400 font-normal">${t.author}</div>
-              <div class="text-sm text-gray-400 dark:text-gray-400 font-normal">${t.role}</div>
+              <div class="text-sm text-gray-400">${t.author}</div>
+              <div class="text-sm text-gray-400">${t.role}</div>
             </div>
           </div>
         `,

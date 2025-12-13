@@ -67,6 +67,35 @@
     <link rel="stylesheet" href="{{ $customCSS.RelPermalink }}" integrity="{{ $customCSS.Data.Integrity }}" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="{{ $customCSS.RelPermalink }}" integrity="{{ $customCSS.Data.Integrity }}"></noscript>
 
+    <style>
+        [data-lazy-block] {
+            opacity: 0;
+            visibility: hidden;
+        }
+        [data-lazy-block].lazy-loaded {
+            opacity: 1;
+            visibility: visible;
+        }
+    </style>
+
+    <noscript>
+        <style>
+            #language-switcher {
+                opacity: 1 !important;
+                visibility: visible !important;
+            }
+            #floating-island {
+                opacity: 1 !important;
+                visibility: visible !important;
+            }
+            [data-lazy-block] {
+                opacity: 1 !important;
+                visibility: visible !important;
+                transform: none !important;
+            }
+        </style>
+    </noscript>
+
     {{ $themeInit := resources.Get "js/theme-init.js" | minify }}
     <script>{{ $themeInit.Content | safeJS }}</script>
 </head>

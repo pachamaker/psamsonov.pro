@@ -13,6 +13,8 @@ sections:
   experience:
     title: "Опыт работы"
     achievements_title: "Достижения"
+    mobile_toggle_expand: "Показать детали"
+    mobile_toggle_collapse: "Скрыть"
 
 floating_bar:
   status_label: "Открыт к предложениям"

@@ -13,6 +13,8 @@ sections:
   experience:
     title: "Experience"
     achievements_title: "Achievements"
+    mobile_toggle_expand: "Show details"
+    mobile_toggle_collapse: "Hide details"
 
 floating_bar:
   status_label: "Open to offers"

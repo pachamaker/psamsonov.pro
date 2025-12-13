@@ -1,4 +1,4 @@
-<div id="floating-island" class="floating-island">
+<div id="floating-island" class="floating-island" data-floating-lazy style="opacity:0;visibility:hidden;">
     {{ $profile := partial "context/profile.html" . }}
     {{ $ui := partial "context/ui-labels.html" . }}
     {{ $floatingLabels := default (dict) $ui.floating_bar }}
@@ -25,7 +25,7 @@
             </div>
         </div>
         <div class="flex items-center gap-2 md:gap-3">
-            <div class="hidden md:flex items-center gap-2 pr-3 border-r border-gray-700/70">
+            <div class="flex items-center gap-2 pr-3 border-r border-gray-700/70">
                 {{ range $profile.socialLinks }}
                     {{- $link := . -}}
                     {{ if or (eq $link.name "telegram") (eq $link.name "email") }}

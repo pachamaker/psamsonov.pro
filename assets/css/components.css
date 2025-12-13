@@ -5,6 +5,8 @@
   width: min(420px, 92%);
   transform: translate(-50%, 150%);
   opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
   transition: transform 0.45s ease, opacity 0.45s ease;
   bottom: 18px;
 }
@@ -21,6 +23,8 @@
 .floating-island.visible {
   transform: translate(-50%, 0);
   opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
 }
 
 .floating-shell {
@@ -48,6 +52,16 @@
   box-shadow: 0 0 20px rgba(37, 99, 235, 0.45);
 }
 
+.floating-cta {
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.floating-island.visible .floating-cta {
+  opacity: 1;
+  transform: translateY(0);
+}
 .floating-status {
   flex-shrink: 0;
 }
@@ -95,6 +109,10 @@
   font-size: 0.9rem;
 }
 
+.accordion-case {
+  margin-bottom: 1.75rem;
+}
+
 .accordion-trigger {
   padding: 11px 14px !important;
 }
@@ -121,6 +139,7 @@
 .skills-mask {
   mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
   -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  min-height: 140px;
 }
 
 .skill-pill {
@@ -147,6 +166,79 @@
 .badge-pill svg {
   width: 16px;
   height: 16px;
+}
+
+.lazy-block {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.lazy-block.lazy-loaded {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.experience-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .experience-details {
+    display: none;
+  }
+  .experience-details.open {
+    display: block;
+  }
+  .experience-toggle {
+    display: inline-flex;
+    margin-top: 0.5rem;
+    padding: 0.35rem 0.7rem;
+    border-radius: 9999px;
+    background: rgba(15, 23, 42, 0.1);
+    border: 1px solid rgba(15, 23, 42, 0.15);
+    color: #0f172a;
+    align-self: flex-start;
+  }
+  html.dark .experience-toggle {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.12);
+    color: #f8fafc;
+  }
+}
+
+@media (min-width: 641px) {
+  .experience-details {
+    display: block !important;
+  }
+  .experience-toggle {
+    display: none !important;
+  }
+}
+
+.experience-toggle svg {
+  transition: transform 0.2s ease;
+}
+
+.experience-toggle[aria-expanded='true'] svg {
+  transform: rotate(180deg);
+}
+
+.experience-toggle-text {
+  color: inherit;
+}
+
+html.light .experience-toggle-text {
+  color: #0f172a !important;
+}
+
+html.dark .experience-toggle-text {
+  color: #f8fafc !important;
 }
 
 .markdown {
@@ -274,4 +366,11 @@ html.dark .bg-white-800\/80 {
   background: rgba(31, 41, 55, 0.8) !important;
   border-color: rgba(75, 85, 99, 0.7) !important;
   color: #e5e7eb !important;
+}
+.icon-pill {
+  color: #e2e8f0;
+}
+
+html.light .icon-pill {
+  color: #1e293b;
 }

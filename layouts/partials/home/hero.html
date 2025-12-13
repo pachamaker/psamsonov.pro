@@ -14,7 +14,7 @@
             <h1 class="text-3xl md:text-3xl font-extrabold text-white">{{ $profile.name }}</h1>
             <div class="flex justify-start md:justify-end gap-2 flex-wrap">
                 {{ range $profile.socialLinks }}
-                    <a href="{{ .href }}" target="_blank" rel="noopener noreferrer" class="p-2 bg-gray-800 rounded-md hover:bg-gray-700 transition" aria-label="{{ .name }}">
+                    <a href="{{ .href }}" target="_blank" rel="noopener noreferrer" class="icon-pill p-2 bg-gray-800 rounded-md hover:bg-gray-700 transition text-gray-200" aria-label="{{ .name }}">
                         {{ partial "components/social-icon.html" (dict "name" .name) }}
                     </a>
                 {{ end }}

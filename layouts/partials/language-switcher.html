@@ -1,4 +1,4 @@
-<div class="language-switcher">
+<div id="language-switcher" class="language-switcher" data-lazy-switcher style="opacity:0;visibility:hidden;">
   {{ $profile := partial "context/profile.html" . }}
   {{ $ui := partial "context/ui-labels.html" . }}
   {{ $actions := default (dict) $ui.actions }}
