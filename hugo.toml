@@ -5,7 +5,7 @@ title = 'Pavel Samsonov'
 relativeURLs = true
 canonifyURLs = true
 
-defaultContentLanguage = 'ru'
+defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = false
 disableDefaultLanguageRedirect = false
 disableLanguages = []
