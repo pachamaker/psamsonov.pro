@@ -55,17 +55,15 @@
     <!-- External assets -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap">
     {{ $langCss := resources.Get "css/language-switcher.css" | minify | fingerprint }}
     <link rel="preload" href="{{ $langCss.RelPermalink }}" as="style" integrity="{{ $langCss.Data.Integrity }}">
-    <link rel="stylesheet" href="{{ $langCss.RelPermalink }}" integrity="{{ $langCss.Data.Integrity }}" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="{{ $langCss.RelPermalink }}" integrity="{{ $langCss.Data.Integrity }}"></noscript>
+    <link rel="stylesheet" href="{{ $langCss.RelPermalink }}" integrity="{{ $langCss.Data.Integrity }}">
 
     {{ $cssFiles := slice (resources.Get "css/base.css") (resources.Get "css/components.css") (resources.Get "css/testimonials.css") (resources.Get "css/theme-light.css") (resources.Get "css/print.css") }}
     {{ $customCSS := $cssFiles | resources.Concat "css/custom.css" | minify | fingerprint }}
     <link rel="preload" href="{{ $customCSS.RelPermalink }}" as="style" integrity="{{ $customCSS.Data.Integrity }}">
-    <link rel="stylesheet" href="{{ $customCSS.RelPermalink }}" integrity="{{ $customCSS.Data.Integrity }}" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="{{ $customCSS.RelPermalink }}" integrity="{{ $customCSS.Data.Integrity }}"></noscript>
+    <link rel="stylesheet" href="{{ $customCSS.RelPermalink }}" integrity="{{ $customCSS.Data.Integrity }}">
 
     <style>
         [data-lazy-block] {
