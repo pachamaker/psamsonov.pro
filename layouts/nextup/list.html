@@ -1,0 +1,55 @@
+{{ define "main" }}
+{{ $d := .Site.Data.nextup }}
+<section class="nx-hero">
+  <div class="nx-hero-copy">
+    <span class="nx-badge">{{ $d.hero.badge }}</span>
+    <h1>{{ $d.hero.h1 }}</h1>
+    <p class="nx-sub">{{ $d.hero.subhead }}</p>
+    <div class="nx-cta-row">
+      <a class="nx-btn" href="{{ $d.appStoreURL }}">{{ $d.hero.cta }}</a>
+      <span class="nx-price">{{ $d.hero.price }}</span>
+    </div>
+  </div>
+  <div class="nx-hero-media">
+    <img src="{{ $d.hero.media | relURL }}" alt="{{ $d.hero.mediaAlt }}">
+  </div>
+</section>
+
+<section class="nx-features" id="features">
+  {{ range $d.features }}
+  <div class="nx-feature">
+    <h3>{{ .title }}</h3>
+    <p>{{ .body }}</p>
+  </div>
+  {{ end }}
+</section>
+
+<section class="nx-mini">
+  <h2>NextUp vs InYourFace</h2>
+  <div class="nx-table-wrap">
+    <table class="nx-table">
+      <thead><tr><th></th><th class="nx-col">NextUp</th><th>InYourFace</th></tr></thead>
+      <tbody>
+        {{ range $d.comparison }}
+          {{ if in $d.miniComparison .label }}
+          <tr>
+            <td class="nx-rowlabel">{{ .label }}</td>
+            <td class="nx-col {{ if .win }}nx-win{{ end }}">{{ .nextup }}</td>
+            <td>{{ .rival }}</td>
+          </tr>
+          {{ end }}
+        {{ end }}
+      </tbody>
+    </table>
+  </div>
+  <a class="nx-link" href="{{ "nextup/vs-inyourface/" | relLangURL }}">Full comparison →</a>
+</section>
+
+<section class="nx-email">
+  <h2>Get notified about updates &amp; the iOS app</h2>
+  <form action="{{ $d.formspreeEndpoint }}" method="POST" class="nx-form">
+    <input type="email" name="email" placeholder="you@example.com" required>
+    <button type="submit" class="nx-btn">Notify me</button>
+  </form>
+</section>
+{{ end }}
