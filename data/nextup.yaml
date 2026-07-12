@@ -5,7 +5,6 @@ formspreeEndpoint: "#"     # → https://formspree.io/f/XXXXXXXX after creating 
 # ───────────────────────────────────────────────────────────
 
 hero:
-  badge: "The InYourFace alternative"
   h1: "Buy once. Never miss a meeting."
   subhead: "A fullscreen overlay that makes it impossible to miss your next call. No subscription. No network. Just $14.99, forever."
   cta: "Download on the App Store"
