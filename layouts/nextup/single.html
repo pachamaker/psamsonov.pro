@@ -1,25 +1,8 @@
 {{ define "main" }}
-{{ $d := .Site.Data.nextup }}
-<section class="nx-vs">
-  <h1>{{ .Title }}</h1>
-  <div class="nx-table-wrap">
-    <table class="nx-table">
-      <thead><tr><th></th><th class="nx-col">⏰ NextUp</th><th>InYourFace</th></tr></thead>
-      <tbody>
-        {{ range $d.comparison }}
-        <tr>
-          <td class="nx-rowlabel">{{ .label }}</td>
-          <td class="nx-col {{ if .win }}nx-win{{ end }}">{{ .nextup }}</td>
-          <td>{{ .rival }}</td>
-        </tr>
-        {{ end }}
-      </tbody>
-    </table>
-  </div>
-  <div class="nx-prose">{{ .Content }}</div>
-  <div class="nx-cta-row nx-center">
-    <a class="nx-btn" href="{{ $d.appStoreURL }}">{{ $d.hero.cta }}</a>
-    <span class="nx-price">{{ $d.hero.price }}</span>
-  </div>
+<section class="nx-doc-wrap">
+  <article class="nx-doc">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+  </article>
 </section>
 {{ end }}

@@ -9,7 +9,7 @@ body.nx{margin:0;background:var(--nx-bg);color:var(--nx-text);line-height:1.55;
   font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;
   -webkit-font-smoothing:antialiased}
 body.nx a{color:inherit;text-decoration:none}
-.nx-btn{display:inline-block;background:var(--nx-white);color:#0b1220;font-weight:600;
+body.nx .nx-btn{display:inline-block;background:var(--nx-white);color:#000;font-weight:600;
   border-radius:10px;padding:12px 20px;font-size:15px;border:none;cursor:pointer;
   transition:transform .15s ease}
 .nx-btn:hover{transform:translateY(-1px)}
@@ -83,3 +83,16 @@ body.nx a{color:inherit;text-decoration:none}
   .nx-nav nav{gap:14px}
 }
 .nx-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* document pages (privacy, support) */
+.nx-doc-wrap{max-width:760px;margin:0 auto;padding:48px 24px 32px}
+.nx-doc h1{color:var(--nx-white);font-size:32px;letter-spacing:-.02em;margin:0 0 20px}
+.nx-doc h2{color:var(--nx-white);font-size:20px;margin:30px 0 8px}
+.nx-doc h3{color:var(--nx-white);font-size:16px;margin:22px 0 6px}
+.nx-doc p{color:var(--nx-muted);font-size:16px;margin:10px 0}
+.nx-doc ul,.nx-doc ol{color:var(--nx-muted);font-size:16px;padding-left:20px;margin:10px 0}
+.nx-doc li{margin:6px 0}
+.nx-doc strong{color:var(--nx-white)}
+.nx-doc em{color:var(--nx-muted)}
+.nx-doc a{color:var(--nx-accent)}
+.nx-doc a:hover{text-decoration:underline}

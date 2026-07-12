@@ -2,6 +2,7 @@
 title: "NextUp vs InYourFace"
 seo_title: "NextUp vs InYourFace: lifetime meeting reminder for Mac"
 description: "InYourFace went subscription. NextUp is a one-time $14.99 alternative with the same unmissable overlay and zero network."
+layout: "comparison"
 ---
 
 InYourFace pioneered the fullscreen meeting alert — then moved to a subscription
