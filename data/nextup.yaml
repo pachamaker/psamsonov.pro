@@ -1,0 +1,60 @@
+# NextUp landing content. EN-only.
+# ── Swap these two before sending traffic ──────────────────
+appStoreURL: "#"           # → real App Store product URL when the app is approved
+formspreeEndpoint: "https://formspree.io/f/xzdnpozz"     # → https://formspree.io/f/XXXXXXXX after creating the form
+# ───────────────────────────────────────────────────────────
+
+hero:
+  h1: "Buy once. Never miss a meeting."
+  subhead: "A fullscreen overlay that makes it impossible to miss your next call. No subscription. No network. Just $14.99, forever."
+  cta: "Download on the App Store"
+  price: "$14.99 · lifetime"
+  media: "images/nextup/overlay.gif"
+  mediaAlt: "NextUp fullscreen meeting overlay on macOS"
+
+features:
+  - title: "Overlay on every monitor"
+    body: "One panel per display — the alert covers them all, so you can't miss it."
+  - title: "One-tap Join"
+    body: "NextUp finds the meeting link (Zoom, Meet, Teams, Webex) and joins in a click."
+  - title: "Zero network"
+    body: "No account, no analytics, no tracking. Your calendar never leaves your Mac."
+  - title: "Five languages"
+    body: "English, Russian, German, French, and Japanese out of the box."
+
+# Full comparison — used on both pages. `win: true` = NextUp is objectively better.
+comparison:
+  - label: "Price"
+    nextup: "$14.99 one-time"
+    rival: "$69 lifetime · $3.99/mo · $24.99/yr"
+    win: true
+  - label: "Pricing model"
+    nextup: "Buy once, own forever"
+    rival: "Subscription or $69 lifetime"
+    win: false
+  - label: "Built for"
+    nextup: "The unmissable fullscreen overlay"
+    rival: "Fullscreen alerts"
+    win: false
+  - label: "Overlay on every monitor"
+    nextup: "✓"
+    rival: "✓"
+    win: false
+  - label: "Privacy"
+    nextup: "Zero network · no account · no tracking"
+    rival: "License activation, cross-device"
+    win: true
+  - label: "One-tap Join"
+    nextup: "✓"
+    rival: "✓"
+    win: false
+  - label: "Platforms"
+    nextup: "Mac"
+    rival: "Mac, Windows, iOS, Watch"
+    win: false
+
+# Subset of comparison labels shown in the landing mini-table
+miniComparison:
+  - "Price"
+  - "Pricing model"
+  - "Privacy"
