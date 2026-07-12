@@ -307,7 +307,6 @@ This task produces the first rendering page at `/nextup/`.
 {{ $d := .Site.Data.nextup }}
 <section class="nx-hero">
   <div class="nx-hero-copy">
-    <span class="nx-badge">{{ $d.hero.badge }}</span>
     <h1>{{ $d.hero.h1 }}</h1>
     <p class="nx-sub">{{ $d.hero.subhead }}</p>
     <div class="nx-cta-row">
