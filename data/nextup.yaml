@@ -1,6 +1,6 @@
 # NextUp landing content. EN-only.
 # ── Swap these two before sending traffic ──────────────────
-appStoreURL: "#"           # → real App Store product URL when the app is approved
+appStoreURL: "https://apps.apple.com/kg/app/nextup-never-miss-a-meeting/id6790138982?mt=12"           # → real App Store product URL when the app is approved
 formspreeEndpoint: "https://formspree.io/f/xzdnpozz"     # → https://formspree.io/f/XXXXXXXX after creating the form
 # ───────────────────────────────────────────────────────────
 
