@@ -121,6 +121,18 @@ projects_sections:
         description: ""
   - title: Pet projects
     items:
+      - subtitle: "Here Goes: Meeting Reminder"
+        description: ""
+        link:
+          url: https://heregoes.app
+          icon_url: /images/heregoes.png
+          icon_plain: true
+      - subtitle: "Poyasni: Explain the words. Guess with your team. Win."
+        description: ""
+        link:
+          url: https://poyasni.ru
+          icon_url: /images/poyasni.svg
+          icon_plain: true
       - subtitle: psamsonov.pro – CV website
         description: ""
         link:
