@@ -113,6 +113,18 @@ projects_sections:
         description: Синхронизировал discovery/delivery и on-call с чёткими зонами ответственности.
   - title: Пет-проекты
     items:
+      - subtitle: "Here Goes: напоминание о встречах"
+        description: ""
+        link:
+          url: https://heregoes.app
+          icon_url: /images/heregoes.png
+          icon_plain: true
+      - subtitle: "Поясни: объясняй слова. Угадывай с командой. Побеждай."
+        description: ""
+        link:
+          url: https://poyasni.ru
+          icon_url: /images/poyasni.svg
+          icon_plain: true
       - subtitle: psamsonov.pro – сайт-визитка
         description: ""
         link:
